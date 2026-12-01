@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg34" version="1.1" class="st3" xml:space="preserve" viewBox="-0.0001907348633 -0.007266998291 56.69657898 56.69657898" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata38">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:32.2475}
+		.st2 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:32.2475}
+		.st3 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.99272215,1.0073312)" y2="65.784188" x2="56.269521" y1="65.784188" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#b3b2b3" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#afaeaf" offset="0.215"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#a2a2a2" offset="0.44"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#979797" offset="0.575"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-32.249405,-32.250766)" id="g32">
+		<title id="title14">Page-1</title>
+		<g transform="translate(32.2475,-34.0157)" id="group21317-1">
+			<title id="title16">Time Series Insights Environment.21317</title>
+			<g id="group21318-2">
+				<title id="title18">a96c4dc0-0b65-4066-a8fa-5efc74b</title>
+				<g transform="translate(0.406366)" id="shape21319-3">
+					<title id="title20">path15</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:32.24750137;stroke-linecap:butt" id="path22" class="st1" d="m 0,87.05 a 28.9788,28.3385 0 0 1 55.86,0 h -5.53 a 23.709,23.1852 -180 0 0 -44.82,0 z m 50.23,15.46 a 23.7155,23.1915 0 0 1 -44.6,0 H 0.1 a 28.9788,28.3385 -180 0 0 55.66,0 z"/>
+				</g>
+				<g transform="translate(0,-15.1803)" id="shape21320-7">
+					<title id="title25">path17</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:32.24750137;stroke-linecap:butt" id="path27" class="st2" d="m 30.42,122.96 -6.95,-15.3 -2.93,4.95 H 2.64 a 2.6382895,2.58 0 0 1 0,-5.16 H 17.5 l 6.59,-11.13 7.58,16.68 4.47,-5.61 17.92,0.04 a 2.6382895,2.58 0 0 1 0,5.16 l -15.33,-0.04 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

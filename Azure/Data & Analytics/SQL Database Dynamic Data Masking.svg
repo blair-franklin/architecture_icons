@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg59" version="1.1" class="st8" xml:space="preserve" viewBox="-2.832752228 0 56.68969727 56.68969727" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata65">image/svg+xml</metadata><defs id="defs63"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#3999c6;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st2 {fill:#5ab4d9;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st3 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st4 {fill:#bebec0;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st5 {fill:#ffffff;fill-opacity:0.25;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st6 {fill:#b8d433;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st7 {fill:#111111;fill-opacity:0.25;stroke:none;stroke-linecap:butt;stroke-width:29.1429}
+		.st8 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-29.143605,-29.1446)" id="g57">
+		<title id="title4">Page-1</title>
+		<g transform="translate(29.1429,-34.0157)" id="group21626-1">
+			<title id="title6">SQL Database Dynamic Data Masking.21626</title>
+			<g id="group21627-2">
+				<title id="title8">Sheet.21627</title>
+				<g transform="translate(0,-4.25197)" id="shape21628-3">
+					<title id="title10">Sheet.21628</title>
+					<path style="fill:#3999c6;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path12" class="st1" d="m 0,74.5 v 38.26 c 0,3.97 8.89,7.09 20.07,7.09 V 74.5 Z"/>
+				</g>
+				<g transform="translate(19.7788,-3.9685)" id="shape21629-5">
+					<title id="title15">Sheet.21629</title>
+					<path style="fill:#5ab4d9;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path17" class="st2" d="m 0,119.85 c 11.47,0 20.35,-3.12 20.35,-7.09 V 74.21 H 0 Z"/>
+				</g>
+				<g transform="translate(0.28665,-42.5197)" id="shape21630-7">
+					<title id="title20">Sheet.21630</title>
+					<path style="fill:#ffffff;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path22" class="st3" d="m 40.13,112.76 c 0,3.97 -8.89,7.09 -20.06,7.09 C 8.89,119.85 0,116.73 0,112.76 c 0,-3.96 8.89,-7.08 20.07,-7.08 11.17,0 20.06,3.12 20.06,7.08 z"/>
+				</g>
+				<g transform="translate(4.29974,-45.0709)" id="shape21631-9">
+					<title id="title25">Sheet.21631</title>
+					<path style="fill:#bebec0;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path27" class="st4" d="m 31.82,115.03 c 0,2.55 -7.17,4.82 -16.05,4.82 -8.89,0 -15.77,-2.27 -15.77,-4.82 0,-2.55 7.17,-4.82 16.05,-4.82 8.89,0 15.77,2.27 15.77,4.82 z"/>
+				</g>
+				<g transform="translate(4.29974,-47.0551)" id="shape21632-11">
+					<title id="title30">Sheet.21632</title>
+					<path style="fill:#ffffff;fill-opacity:0.25;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path32" class="st5" d="m 28.66,119.85 c 2.01,-0.85 3.44,-1.7 3.44,-2.83 0,-2.55 -7.16,-4.82 -16.05,-4.82 -8.88,0 -16.05,2.27 -16.05,4.82 0,1.13 1.15,1.98 3.44,2.83 2.87,-1.13 7.45,-1.98 12.61,-1.98 4.88,0.28 9.46,0.85 12.61,1.98 z"/>
+				</g>
+				<g transform="translate(18.3456)" id="shape21633-13">
+					<title id="title35">Sheet.21633</title>
+					<path style="fill:#bebec0;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path37" class="st4" d="m 32.68,94.62 c 0,0 -4.02,-2.26 -16.34,-2.26 C 4.01,92.36 0,94.62 0,94.62 l 13.19,13.04 0.57,11.34 c 0,0 1.15,0.85 2.87,0.85 1.43,0 2.86,-0.85 2.86,-0.85 l 0.58,-11.34 z"/>
+				</g>
+				<g transform="translate(34.6846)" id="shape21634-15">
+					<title id="title40">Sheet.21634</title>
+					<path style="fill:#ffffff;fill-opacity:0.25;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path42" class="st5" d="m 16.34,94.62 c 0,0 -4.01,-2.26 -16.34,-2.26 v 27.49 c 1.43,0 2.87,-0.85 2.87,-0.85 l 0.57,-11.34 z"/>
+				</g>
+				<g transform="translate(0,-26.0787)" id="shape21635-17">
+					<title id="title45">Sheet.21635</title>
+					<path style="fill:#b8d433;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path47" class="st6" d="M 0,106.81 19.49,89.24 c 4.59,0 8.89,0.28 12.9,1.41 L 0,119.85 Z"/>
+				</g>
+				<g transform="translate(0,-24.9449)" id="shape21636-19">
+					<title id="title50">Sheet.21636</title>
+					<path style="fill:#111111;fill-opacity:0.25;stroke:none;stroke-width:29.14290047;stroke-linecap:butt" id="path52" class="st7" d="m 0,119.85 v -1.13 l 32.39,-29.2 0.86,0.28 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

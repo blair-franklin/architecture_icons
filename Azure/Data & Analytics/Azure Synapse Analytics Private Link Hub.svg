@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg60" version="1.1" class="st5" xml:space="preserve" viewBox="-4.250461578 -3.814697266e-06 56.69001007 56.69001007" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata64">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:url(#grad0-10);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:url(#grad0-16);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.1641759,0.85897674)" y2="125.77756" x2="19.363457" y1="125.77756" x1="-0.043355251" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0.23"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#5b9fee" offset="0.32"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#509aeb" offset="0.48"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#3f92e6" offset="0.57"/>
+			<stop id="stop12" stop-opacity="1" stop-color="#2688df" offset="0.75"/>
+			<stop id="stop14" stop-opacity="1" stop-color="#127fd9" offset="0.93"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.1645252,0.85871906)" y2="125.82695" x2="19.355934" y1="125.82695" x1="-0.045056429" id="grad0-10">
+			<stop id="stop17" stop-opacity="1" stop-color="#50e6ff" offset="0.2"/>
+			<stop id="stop19" stop-opacity="1" stop-color="#32bedd" offset="0.65"/>
+			<stop id="stop21" stop-opacity="1" stop-color="#198ab3" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.6861399,0.59307059)" y2="181.69844" x2="28.580072" y1="181.69844" x1="0" id="grad0-16">
+			<stop id="stop24" stop-opacity="1" stop-color="#005ba1" offset="0.2"/>
+			<stop id="stop26" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.000457,-34.0043)" id="g58">
+		<title id="title30">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group22110-1">
+			<title id="title32">Azure Synapse Analytics Private Link Hub.22110</title>
+			<g id="group22111-2">
+				<title id="title34">Sheet.22111</title>
+				<g transform="translate(8.75508,-23.4803)" id="shape22112-3">
+					<title id="title36">Sheet.22112</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path38" class="st1" d="m 14.53,108.04 h -6.5 a 8.11539,8.32756 -180 0 0 -1.25,16.55 8.66788,8.89449 0 0 1 0.08,-3.09 5.12583,5.25984 0 0 1 1.17,-10.4 h 6.5 a 5.14118,5.27559 0 0 1 0,10.55 h -1.79 a 3.91344,4.01575 -180 0 0 -0.38,1.67 3.78759,3.88661 -180 0 0 0.26,1.39 h 1.91 a 8.11846,8.33071 -180 0 0 0,-16.66 z"/>
+				</g>
+				<g transform="translate(16.9442,-16.5543)" id="shape22113-7">
+					<title id="title41">Sheet.22113</title>
+					<path style="fill:url(#grad0-10);stroke:none;stroke-width:34;stroke-linecap:butt" id="path43" class="st2" d="m 15.71,108.17 a 9.337,9.5811 0 0 1 0.1,1.28 8.3548,8.57323 0 0 1 -0.18,1.81 5.1289,5.26299 0 0 1 -1.17,10.4 h -6.5 a 5.14118,5.27559 0 0 1 0,-10.55 h 1.79 a 3.66789,3.76378 -180 0 0 0.12,-3.06 H 7.96 a 8.11846,8.33071 -180 0 0 0,16.66 h 6.5 a 8.11539,8.32756 -180 0 0 1.25,-16.55 z"/>
+				</g>
+				<g id="shape22114-11">
+					<title id="title46">Sheet.22114</title>
+					<path style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt" id="path48" class="st3" d="M 24.09,68.02 0,82.16 v 28.25 l 24.09,14.3 24.1,-14.14 V 82.22 Z M 43.74,107.61 24.09,119.26 4.45,107.73 V 84.96 L 24.09,73.31 43.74,84.99 Z"/>
+				</g>
+				<g transform="translate(0,-39.6693)" id="shape22115-13">
+					<title id="title51">Sheet.22115</title>
+					<path style="fill:url(#grad0-16);stroke:none;stroke-width:34;stroke-linecap:butt" id="path53" class="st4" d="M 24.09,107.76 0,121.91 l 4.45,2.8 19.64,-11.65 19.65,11.65 4.45,-2.8 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg55" version="1.1" class="st5" xml:space="preserve" viewBox="0 -0.0002174377441 56.68999863 56.68999863" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata59">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:22.1803}
+		.st2 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:22.1803}
+		.st3 {fill:url(#grad0-12);stroke:none;stroke-linecap:butt;stroke-width:22.1803}
+		.st4 {fill:url(#grad0-16);stroke:none;stroke-linecap:butt;stroke-width:22.1803}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" y2="56.2" x2="56.69" y1="56.2" x1="-9.552185e-09" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.94543598,1.0577131)" y2="88.52117" x2="18.207016" y1="88.52117" x1="-3.4232682e-06" id="grad0-12">
+			<stop id="stop9" stop-opacity="1" stop-color="#ffffff" offset="0"/>
+			<stop id="stop11" stop-opacity="1" stop-color="#ffffff" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.94480479,1.0584197)" y2="88.458222" x2="18.448258" y1="88.458222" x1="0.24746759" id="grad0-16">
+			<stop id="stop14" stop-opacity="1" stop-color="#ffffff" offset="0"/>
+			<stop id="stop16" stop-opacity="1" stop-color="#ffffff" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-22.1803,-22.184516)" id="g53">
+		<title id="title20">Page-1</title>
+		<g transform="translate(22.1803,-34.0157)" id="group20860-1">
+			<title id="title22">Cognitive Services Text Translator.20860</title>
+			<g id="group20861-2">
+				<title id="title24">g12</title>
+				<g id="shape20862-3">
+					<title id="title26">rect2</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:22.18029976;stroke-linecap:butt" id="path28" class="st1" d="m 0,111 a 1.88981,1.88981 -180 0 0 1.89,1.89 H 54.8 A 1.88981,1.88981 -180 0 0 56.69,111 V 58.09 A 1.88981,1.88981 -180 0 0 54.8,56.2 H 1.89 A 1.88981,1.88981 -180 0 0 0,58.09 Z"/>
+				</g>
+				<g transform="translate(33.9402,-6.86614)" id="shape20863-7">
+					<title id="title31">path4</title>
+					<path style="fill:#ffffff;stroke:none;stroke-width:22.18029976;stroke-linecap:butt" id="path33" class="st2" d="m 7.89,94 a 11.178,11.178 -180 0 0 -6.13,1.69 v 2.96 a 8.87874,8.87874 0 0 1 5.88,-2.21 c 2.48,0 3.72,1.54 3.72,4.6 L 5.95,101.8 C 1.98,102.35 0,104.31 0,107.68 a 4.93858,4.93858 -180 0 0 1.52,3.78 5.92756,5.92756 -180 0 0 4.22,1.43 6.05039,6.05039 -180 0 0 5.55,-3.24 h 0.07 v 2.82 h 2.89 V 100.73 C 14.25,96.24 12.13,94 7.89,94 Z m 3.46,11.13 a 5.37323,5.37323 0 0 1 -1.4,3.81 4.62992,4.62992 0 0 1 -3.54,1.51 3.6378,3.6378 0 0 1 -2.52,-0.84 2.75276,2.75276 0 0 1 -0.95,-2.15 2.87559,2.87559 0 0 1 1.02,-2.52 7.07717,7.07717 0 0 1 3.04,-1.01 l 4.35,-0.6 z"/>
+				</g>
+				<g transform="translate(31.3291,-28.442)" id="shape20864-9">
+					<title id="title36">path6</title>
+					<path style="fill:url(#grad0-12);stroke:none;stroke-width:22.18029976;stroke-linecap:butt" id="path38" class="st3" d="m 12.08,112.64 4.84,-4.98 c 0.53,-0.52 0.33,-0.97 -0.5,-0.97 h -2.16 a 0.629921,0.629921 0 0 1 -0.629921,-0.62992 C 13.7,102.85 12.8,93.94 0.63,93.63 A 0.629921,0.629921 -180 0 0 7.9e-5,94.259921 L 0,97.41 A 0.629921,0.629921 -180 0 0 0.680315,98.039921 7.47402,7.47402 0 0 1 9.7,106.06 0.629921,0.629921 0 0 1 9.070079,106.68992 L 7.1,106.69 c -1.02,0 -1.19,0.31 -0.51,0.97 l 4.49,4.98 a 0.629921,0.629921 -180 0 0 1.00157,0 z"/>
+				</g>
+				<g transform="translate(8.86614,-6.40315)" id="shape20865-13">
+					<title id="title41">path8</title>
+					<path style="fill:url(#grad0-16);stroke:none;stroke-width:22.18029976;stroke-linecap:butt" id="path43" class="st4" d="M 5.37,93.88 0.53,98.86 C 0,99.38 0.19,99.84 1.03,99.84 h 2.15 a 0.629921,0.629921 0 0 1 0.629921,0.62992 C 3.73,103.68 4.63,112.59 16.8,112.89 a 0.629921,0.629921 -180 0 0 0.629921,-0.62992 L 17.43,109.11 A 0.629921,0.629921 -180 0 0 16.752835,108.48008 7.47402,7.47402 0 0 1 7.74,100.44 0.629921,0.629921 0 0 1 8.369921,99.810079 L 10.36,99.81 c 1.01,0 1.18,-0.31 0.5,-0.97 L 6.38,93.88 a 0.629921,0.629921 -180 0 0 -1.01102,0 z"/>
+				</g>
+				<g transform="translate(7.06457,-29.0142)" id="shape20866-17">
+					<title id="title46">path10</title>
+					<path style="fill:#ffffff;stroke:none;stroke-width:22.18029976;stroke-linecap:butt" id="path48" class="st2" d="m 13.82,99.07 a 8.25197,8.25197 0 0 1 4.46,2.35 6.29921,6.29921 0 0 1 -0.05,9.13 9.5622,9.5622 0 0 1 -6.03,2.34 l -0.89,-2.03 a 8.60157,8.60157 -180 0 0 5.04,-1.45 4.09449,4.09449 -180 0 0 1.78,-3.39 4.46614,4.46614 -180 0 0 -1.38,-3.23 6.44409,6.44409 -180 0 0 -3.45,-1.8 20.4315,20.4315 0 0 1 -3.58,7.24 6.94488,6.94488 -180 0 0 0.82,1.44 l -1.68,1.17 a 6.99528,6.99528 0 0 1 -0.69,-1.04 7.28504,7.28504 0 0 1 -4.55,2 3.5874,3.5874 0 0 1 -2.58,-1 3.92441,3.92441 0 0 1 -1.04,-2.95 7.50551,7.50551 0 0 1 1.68,-4.59 10.4472,10.4472 0 0 1 4.3,-3.34 C 6.03,98.24 6.09,97.06 6.15,96.39 4.4,96.46 3.01,96.49 2,96.49 L 1.66,94.54 C 2.75,94.58 4.3,94.57 6.3,94.49 A 38.2677,38.2677 0 0 1 6.96,90.2 l 1.95,0.28 -0.54,3.86 a 76,76 -180 0 0 8.16,-0.97 l 0.41,1.89 a 85.0772,85.0772 0 0 1 -8.75,1.01 22.1858,22.1858 -180 0 0 -0.18,2.92 12.7811,12.7811 0 0 1 2.94,-0.38 c 0.26,0 0.51,0 0.77,0.02 a 7.55906,7.55906 -180 0 0 0.36,-1.61 l 2,0.29 a 11.9433,11.9433 0 0 1 -0.26,1.56 z m -6.55,8.73 a 21.8898,21.8898 0 0 1 -1.2,-5.74 7.77323,7.77323 -180 0 0 -2.87,2.52 5.54646,5.54646 -180 0 0 -1.06,3.15 2.16693,2.16693 -180 0 0 0.45,1.6 1.36693,1.36693 -180 0 0 0.92,0.41 5.03937,5.03937 -180 0 0 1.65,-0.43 6.14803,6.14803 -180 0 0 2.11,-1.51 z m 3.91,-6.96 a 11.6535,11.6535 -180 0 0 -3.07,0.46 18.0535,18.0535 -180 0 0 0.72,4.61 18.8976,18.8976 -180 0 0 2.35,-5.07 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

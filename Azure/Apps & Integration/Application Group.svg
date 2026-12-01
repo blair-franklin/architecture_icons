@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-0.0004425048828 -1.744836426e-05 56.6930395 56.6930395" xml:space="preserve" class="st3" version="1.1" id="svg34" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" preserveAspectRatio="xMidYMid meet"><metadata id="metadata38">image/svg+xml</metadata>
+	<style type="text/css" id="style2">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-6" x1="0" y1="68.015697" x2="56.693001" y2="68.015697" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#005ba1" stop-opacity="1" id="stop4"/>
+			<stop offset="0.17" stop-color="#0063ae" stop-opacity="1" id="stop6"/>
+			<stop offset="0.575" stop-color="#0072ca" stop-opacity="1" id="stop8"/>
+			<stop offset="0.815" stop-color="#0078d4" stop-opacity="1" id="stop10"/>
+		</linearGradient>
+	</defs>
+	<g id="g32" transform="translate(-34.000441,-33.999997)">
+		<title id="title14">Page-1</title>
+		<g id="group17085-1" transform="translate(34,-34.0157)">
+			<title id="title16">Application Group.17085</title>
+			<g id="group17086-2">
+				<title id="title18">Application group</title>
+				<g id="shape17087-3">
+					<title id="title20">Sheet.17087</title>
+					<circle cx="28.3465" cy="96.362198" class="st1" id="ellipse22" r="28.3465" style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17088-7" transform="translate(14.7402,-14.7402)">
+					<title id="title25">Sheet.17088</title>
+					<path d="m 9.52,116.54 h 8.17 v 8.17 H 9.52 Z M 0,105.66 H 8.16 V 97.5 H 1.14 A 1.13719,1.13719 -180 0 0 0,98.64 Z m 1.14,19.05 h 7.02 v -8.17 H 0 v 7.03 a 1.13719,1.13719 -180 0 0 1.14,1.14 z M 0,115.18 h 8.16 v -8.16 H 0 Z m 19.05,9.53 h 7.02 a 1.13719,1.13719 -180 0 0 1.14,-1.14 v -7.03 h -8.16 z m -9.53,-9.53 h 8.17 v -8.16 H 9.52 Z m 9.53,0 h 8.16 v -8.16 h -8.16 z m 0,-17.67 v 8.15 h 8.16 V 98.64 A 1.13719,1.13719 -180 0 0 26.07,97.5 Z m -9.53,8.15 h 8.17 V 97.5 H 9.52 Z" class="st2" id="path27" style="fill:#ffffff;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

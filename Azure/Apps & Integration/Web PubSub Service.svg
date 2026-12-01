@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 56.69000244 56.69000244" xml:space="preserve" class="st7" version="1.1" id="svg93" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" preserveAspectRatio="xMidYMid meet"><metadata id="metadata97">image/svg+xml</metadata>
+	<style type="text/css" id="style2">
+	
+		.st1 {fill:#0078d7;stroke:none;stroke-linecap:butt;stroke-width:36}
+		.st2 {fill:#ffffff;fill-opacity:0.8;stroke:none;stroke-linecap:butt;stroke-width:36}
+		.st3 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:36}
+		.st4 {fill:url(#grad0-16);stroke:none;stroke-linecap:butt;stroke-width:36}
+		.st5 {fill:url(#grad0-20);stroke:none;stroke-linecap:butt;stroke-width:36}
+		.st6 {fill:url(#grad0-24);stroke:none;stroke-linecap:butt;stroke-width:36}
+		.st7 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-16" x1="0" y1="109.79518" x2="18.89764" y2="109.79518" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#cccccc" stop-opacity="1" id="stop4"/>
+			<stop offset="0.12" stop-color="#d7d7d7" stop-opacity="1" id="stop6"/>
+			<stop offset="0.42" stop-color="#ebebeb" stop-opacity="1" id="stop8"/>
+			<stop offset="0.72" stop-color="#f8f8f8" stop-opacity="1" id="stop10"/>
+			<stop offset="1" stop-color="#fcfcfc" stop-opacity="1" id="stop12"/>
+		</linearGradient>
+		<linearGradient id="grad0-20" x1="0" y1="117.35471" x2="11.33858" y2="117.35471" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#cccccc" stop-opacity="1" id="stop15"/>
+			<stop offset="0.12" stop-color="#d7d7d7" stop-opacity="1" id="stop17"/>
+			<stop offset="0.42" stop-color="#ebebeb" stop-opacity="1" id="stop19"/>
+			<stop offset="0.72" stop-color="#f8f8f8" stop-opacity="1" id="stop21"/>
+			<stop offset="1" stop-color="#fcfcfc" stop-opacity="1" id="stop23"/>
+		</linearGradient>
+		<linearGradient id="grad0-24" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(-90.422255,0.5,0.5)">
+			<stop offset="0" stop-color="#cccccc" stop-opacity="1" id="stop26"/>
+			<stop offset="0.12" stop-color="#d7d7d7" stop-opacity="1" id="stop28"/>
+			<stop offset="0.42" stop-color="#ebebeb" stop-opacity="1" id="stop30"/>
+			<stop offset="0.72" stop-color="#f8f8f8" stop-opacity="1" id="stop32"/>
+			<stop offset="1" stop-color="#fcfcfc" stop-opacity="1" id="stop34"/>
+		</linearGradient>
+	<linearGradient xlink:href="#grad0-24" id="linearGradient4607" x1="0" y1="117.35471" x2="11.33858" y2="117.35471" gradientUnits="userSpaceOnUse"/><linearGradient xlink:href="#grad0-24" id="linearGradient4609" x1="0" y1="117.35471" x2="11.33858" y2="117.35471" gradientUnits="userSpaceOnUse"/></defs>
+	<g id="g91" transform="translate(-36,-36)">
+		<title id="title38">Page-1</title>
+		<g id="group16144-1" transform="translate(36,-36)">
+			<title id="title40">Web PubSub Service.16144</title>
+			<g id="group16145-2">
+				<title id="title42">g24</title>
+				<g id="shape16146-3">
+					<title id="title44">path4</title>
+					<path d="M 0,75.78 C 0,73.69 1.69,72 3.78,72 h 49.13 c 2.09,0 3.78,1.69 3.78,3.78 v 49.13 c 0,2.09 -1.69,3.78 -3.78,3.78 H 3.78 C 1.69,128.69 0,127 0,124.91 Z" class="st1" id="path46" style="fill:#0078d7;stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16147-5">
+					<title id="title49">path6</title>
+					<path d="M 30.24,98.46 V 72 H 26.46 V 98.46 H 0 v 3.78 h 26.46 v 26.45 h 3.78 v -26.45 h 26.45 v -3.78 z" class="st2" id="path51" style="fill:#ffffff;fill-opacity:0.8;stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16148-7" transform="translate(11.3386,-11.3386)">
+					<title id="title54">path8</title>
+					<path d="M 0,128.69 V 94.68 h 3.78 v 34.01 z" class="st3" id="path56" style="fill:#ffffff;stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16149-9" transform="translate(12.8353,-12.8353)">
+					<title id="title59">path10</title>
+					<path d="m 0,100.35 2.68,-2.68 28.34,28.35 -2.67,2.67 z" class="st3" id="path61" style="fill:#ffffff;stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16150-11" transform="translate(15.1181,-41.5748)">
+					<title id="title64">path12</title>
+					<path d="M 30.24,128.69 H 0 v -3.78 h 30.24 z" class="st3" id="path66" style="fill:#ffffff;stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16151-13" transform="translate(3.77953,-34.0157)">
+					<title id="title69">circle14</title>
+					<circle cx="9.4488201" cy="119.244" class="st4" id="ellipse71" r="9.4488201" style="fill:url(#grad0-16);stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16152-17" transform="translate(37.7953,-37.7953)">
+					<title id="title74">circle16</title>
+					<circle cx="5.6692901" cy="123.024" class="st5" id="ellipse76" r="5.6692901" style="fill:url(#grad0-20);stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16153-21" transform="translate(7.55906,-7.55906)">
+					<title id="title79">circle18</title>
+					<circle cx="5.6692901" cy="123.024" class="st6" id="ellipse81" r="5.6692901" style="fill:url(#linearGradient4607);stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16154-25" transform="translate(37.7953,-7.55906)">
+					<title id="title84">circle20</title>
+					<circle cx="5.6692901" cy="123.024" class="st6" id="ellipse86" r="5.6692901" style="fill:url(#linearGradient4609);stroke:none;stroke-width:36;stroke-linecap:butt"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

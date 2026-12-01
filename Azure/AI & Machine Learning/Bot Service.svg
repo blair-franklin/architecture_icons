@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg53" version="1.1" class="st4" xml:space="preserve" viewBox="3.814697266e-06 -0.05548667908 62.05920029 62.05920029" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata57">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad7-5);stroke:none;stroke-linecap:butt;stroke-width:33.2033}
+		.st2 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:33.2033}
+		.st3 {fill:#32bedd;stroke:none;stroke-linecap:butt;stroke-width:33.2033}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<radialGradient gradientUnits="userSpaceOnUse" fy="75.547593" fx="-9.0810676" gradientTransform="scale(1.0008955,0.99910529)" r="86.805144" cy="75.547593" cx="-9.0810676" id="grad7-5">
+			<stop id="stop4" stop-opacity="1" stop-color="#6bb9f2" offset="0.67"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#61b4f1" offset="0.74"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#47a8ef" offset="0.85"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#1d94eb" offset="0.99"/>
+			<stop id="stop12" stop-opacity="1" stop-color="#1b93eb" offset="1"/>
+		</radialGradient>
+	</defs>
+	<g transform="translate(-33.20246,-33.20454)" id="g51">
+		<title id="title16">Page-1</title>
+		<g transform="translate(38.5696,-38.4586)" id="group21188-1">
+			<title id="title18">Bot Service.21188</title>
+			<g transform="translate(3.72206,-3.81686)" id="shape21189-2">
+				<title id="title20">f6a29e1b-194b-4d8d-8529-49edea7</title>
+				<path style="fill:url(#grad7-5);stroke:none;stroke-width:33.20330048;stroke-linecap:butt" id="path22" class="st1" d="M 21.94,75.48 A 31.0296,30.9741 -180 1 0 52.97,106.45 31.0296,30.9741 -180 0 0 21.94,75.48 Z"/>
+			</g>
+			<g id="shape21190-6">
+				<title id="title25">circle18</title>
+				<ellipse style="fill:#ffffff;stroke:none;stroke-width:33.20330048;stroke-linecap:butt" id="ellipse27" class="st2" ry="25.617399" rx="25.6633" cy="102.737" cx="25.6633"/>
+			</g>
+			<g transform="translate(16.7121,-23.4202)" id="shape21191-8">
+				<title id="title30">circle20</title>
+				<ellipse style="fill:#32bedd;stroke:none;stroke-width:33.20330048;stroke-linecap:butt" id="ellipse32" class="st3" ry="2.8058901" rx="2.81092" cy="125.549" cx="2.81092"/>
+			</g>
+			<g transform="translate(9.08243,-10.1924)" id="shape21192-10">
+				<title id="title35">path22</title>
+				<path style="fill:#32bedd;stroke:none;stroke-width:33.20330048;stroke-linecap:butt" id="path37" class="st3" d="M 2.45,104.3 H 1.06 A 1.05866,1.05676 -180 0 0 0,105.36 v 20.84 a 2.15382,2.14997 -180 0 0 2.15,2.15 h 20.34 a 1.05866,1.05676 -180 0 0 1.06,-1.09 v -1.38 a 1.05866,1.05676 -180 0 0 -1.06,-1.06 H 4.23 A 0.511076,0.510161 0 0 1 3.718922,124.27343 L 3.72,105.36 A 1.05866,1.05676 -180 0 0 2.45,104.3 Z"/>
+			</g>
+			<g transform="translate(28.0288,-23.4202)" id="shape21193-12">
+				<title id="title40">circle24</title>
+				<ellipse style="fill:#32bedd;stroke:none;stroke-width:33.20330048;stroke-linecap:butt" id="ellipse42" class="st3" ry="2.8058901" rx="2.81092" cy="125.549" cx="2.81092"/>
+			</g>
+			<g transform="translate(17.6612,-18.2092)" id="shape21194-14">
+				<title id="title45">path26</title>
+				<path style="fill:#32bedd;stroke:none;stroke-width:33.20330048;stroke-linecap:butt" id="path47" class="st3" d="M 20,104.3 H 1.06 A 1.05866,1.05676 -180 0 0 0,105.4 v 1.38 a 1.05866,1.05676 -180 0 0 1.06,1.06 h 18.25 a 0.547581,0.546601 0 0 1 0.547588,0.54661 L 19.86,127.3 a 1.05866,1.05676 -180 0 0 1.06,1.05 h 1.38 a 1.05866,1.05676 -180 0 0 1.06,-1.05 v -20.85 a 2.15382,2.14997 -180 0 0 -2.11,-2.15 z"/>
+			</g>
+		</g>
+	</g>
+</svg>

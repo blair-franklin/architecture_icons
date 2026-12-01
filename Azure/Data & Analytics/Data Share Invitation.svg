@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg46" version="1.1" class="st5" xml:space="preserve" viewBox="0 -9.920251846 56.68999863 56.68999863" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata50">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:63.4475}
+		.st2 {fill:#32bedd;stroke:none;stroke-linecap:butt;stroke-width:63.4475}
+		.st3 {fill:#198ab3;stroke:none;stroke-linecap:butt;stroke-width:63.4475}
+		.st4 {fill:url(#grad0-12);stroke:none;stroke-linecap:butt;stroke-width:63.4475}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.7557744,0.56954927)" y2="255.25448" x2="32.253575" y1="255.25448" x1="0" id="grad0-12">
+			<stop id="stop4" stop-opacity="1" stop-color="#005ba1" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#00589d" offset="0.26"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#004f90" offset="0.53"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#003f7c" offset="0.8"/>
+			<stop id="stop12" stop-opacity="1" stop-color="#003067" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-63.4475,-63.452749)" id="g44">
+		<title id="title16">Page-1</title>
+		<g transform="translate(63.4475,-63.4475)" id="group21976-1">
+			<title id="title18">Data Share Invitation.21976</title>
+			<g id="group21977-2">
+				<title id="title20">Icon-integration-214</title>
+				<g id="shape21978-3">
+					<title id="title22">path4</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:63.44749832;stroke-linecap:butt" id="path24" class="st1" d="M 56.69,127.02 H 56.63 V 126.9 H 56.5 L 27.12,127.04 0.13,126.9 H 0 v 36.85 h 56.63 v -36.73 z"/>
+				</g>
+				<g id="shape21979-5">
+					<title id="title27">path6</title>
+					<path style="fill:#32bedd;stroke:none;stroke-width:63.44749832;stroke-linecap:butt" id="path29" class="st2" d="m 0,127.02 v 36.73 l 28.35,-18.37 z"/>
+				</g>
+				<g transform="translate(28.3465)" id="shape21980-7">
+					<title id="title32">path8</title>
+					<path style="fill:#198ab3;stroke:none;stroke-width:63.44749832;stroke-linecap:butt" id="path34" class="st3" d="M 28.28,127.02 0,145.38 28.28,163.75 Z"/>
+				</g>
+				<g transform="translate(0,-3.393e-6)" id="shape21981-9">
+					<title id="title37">path10</title>
+					<path style="fill:url(#grad0-12);stroke:none;stroke-width:63.44749832;stroke-linecap:butt" id="path39" class="st4" d="M 28.28,145.38 0,163.68 v 0.07 h 56.63 v -0.07 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

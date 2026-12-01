@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg40" version="1.1" class="st5" xml:space="preserve" viewBox="0 -8.496641159 56.68999863 56.68999863" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata44">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:44.097}
+		.st2 {fill:#83b9f9;stroke:none;stroke-linecap:butt;stroke-width:10.9882}
+		.st3 {fill:#9cebff;stroke:none;stroke-linecap:butt;stroke-width:10.9882}
+		.st4 {fill:#c3f1ff;stroke:none;stroke-linecap:butt;stroke-width:10.9882}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.1950165,0.83680856)" y2="105.39725" x2="47.438677" y1="105.39725" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0.18"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-44.097,-44.096105)" id="g38">
+		<title id="title10">Page-1</title>
+		<g transform="translate(44.097,-44.1014)" id="group21286-1">
+			<title id="title12">Video Analyzer.21286</title>
+			<g id="group21287-2">
+				<title id="title14">g12</title>
+				<g id="shape21288-3">
+					<title id="title16">path10</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:44.09700012;stroke-linecap:butt" id="path18" class="st1" d="M 56.69,115.4 A 12.8923,12.4816 -180 0 0 45.66,103.4 16.2393,15.722 -180 0 0 29.13,88.2 16.5285,16.002 -180 0 0 13.31,98.84 15.2889,14.8019 -180 0 0 0,113.2 15.5782,15.0819 -180 0 0 15.95,127.89 H 43.92 A 13.0162,12.6016 -180 0 0 56.69,115.4 Z"/>
+				</g>
+				<g transform="translate(12.3602,-6.87784)" id="shape21289-7">
+					<title id="title21">path6</title>
+					<path style="fill:#83b9f9;stroke:none;stroke-width:10.98820019;stroke-linecap:butt" id="path23" class="st2" d="m 30.93,118.85 -14.37,-5.17 -0.37,0.9 0.23,-0.82 -12.76,-2.72 -0.61,2.07 10.77,2.26 -13.82,5.53 1.06,1.84 14.27,-5.74 2.55,10.89 2.21,-0.27 -2.6,-11.23 12.6,4.46 z"/>
+				</g>
+				<g transform="translate(10.6046,-5.19416)" id="shape21290-9">
+					<title id="title26">path8</title>
+					<path style="fill:#9cebff;stroke:none;stroke-width:10.98820019;stroke-linecap:butt" id="path28" class="st3" d="m 3.2,112.22 a 2.82228,2.73238 -180 1 0 0.5,-3.84 l -0.06,0.05 A 2.80272,2.71344 -180 0 0 3.2,112.22 Z M 0,121.88 a 2.83875,2.74833 -180 1 0 4.46,-3.4 2.83875,2.74833 -180 0 0 -4.46,3.4 z m 29.67,-2.39 a 2.80992,2.72041 -180 1 0 0.5,-3.8 2.778,2.68951 -180 0 0 -0.52,3.76 z m -11.15,8.4 a 2.80889,2.71942 -180 1 0 0.5,-3.82 2.778,2.68951 -180 0 0 -0.54,3.78 z"/>
+				</g>
+				<g transform="translate(23.0243,-12.5549)" id="shape21291-11">
+					<title id="title31">path10-4</title>
+					<path style="fill:#c3f1ff;stroke:none;stroke-width:10.98820019;stroke-linecap:butt" id="path33" class="st4" d="m 13.7,120.93 a 0.846375,0.819414 -180 0 0 0,-1.41952 L 7.5,116.04 1.28,112.57 a 0.846375,0.819414 -180 0 0 -1.28089,0.70976 L 0,127.17 a 0.846375,0.819414 -180 0 0 1.28089,0.70976 L 7.5,124.41 Z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

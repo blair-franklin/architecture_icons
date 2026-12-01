@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Cloud Composer" preserveAspectRatio="xMidYMid meet">
+<title>Cloud Composer — custom architecture symbol, not official Google artwork</title>
+<rect x="2" y="2" width="44" height="44" rx="10" fill="#ffffff" stroke="#34A853" stroke-opacity=".32" stroke-width="1"/>
+<g fill="none" stroke="#34A853" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="10" rx="2"/><rect x="28" y="29" width="12" height="10" rx="2"/><path d="M21 14h12v15m-5-5 5 5 5-5"/></g>
+</svg>

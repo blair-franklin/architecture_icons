@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg45" version="1.1" class="st4" xml:space="preserve" viewBox="-5.73131752 9.536743164e-07 56.61641693 56.61641693" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata49">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:7.89395}
+		.st2 {fill:url(#grad0-10);stroke:none;stroke-linecap:butt;stroke-width:6.83093}
+		.st3 {fill:url(#grad0-14);stroke:none;stroke-linecap:butt;stroke-width:5.59174}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.59054283,1.6933573)" y2="24.832326" x2="33.353859" y1="24.832326" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#e6ad10" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#c87e0e" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.68238357,1.4654515)" y2="38.370428" x2="28.864825" y1="38.370428" x1="0" id="grad0-10">
+			<stop id="stop9" stop-opacity="1" stop-color="#f6d751" offset="0"/>
+			<stop id="stop11" stop-opacity="1" stop-color="#e6ad10" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.83367893,1.1995026)" y2="58.515924" x2="23.626461" y1="58.515924" x1="0" id="grad0-14">
+			<stop id="stop14" stop-opacity="1" stop-color="#f9e589" offset="0"/>
+			<stop id="stop16" stop-opacity="1" stop-color="#f6d751" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-5.59166,-7.897879)" id="g43">
+		<title id="title20">Page-1</title>
+		<g transform="translate(5.59166,-34.0157)" id="group20750-1">
+			<title id="title22">Power BI Embedded.20750</title>
+			<g id="group20751-2">
+				<title id="title24">layer1</title>
+				<g transform="translate(25.4569,-0.136421)" id="shape20752-3">
+					<title id="title26">path2-9-0-3-4</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:7.89394999;stroke-linecap:butt" id="path28" class="st1" d="m 19.68,42.83 -0.03,51.91 c 0,0 0.08,3.74 -1.84,3.69 l -15.97,0.1 c 0,0 -1.8,-0.47 -1.78,-3.25 L 0,45.83 c 0,0 0,-3.77 1.75,-3.78 L 18,42.07 c 1.9,-0.1 1.69,3.32 1.69,3.32 z"/>
+				</g>
+				<g transform="translate(12.5964,-0.0743802)" id="shape20753-7">
+					<title id="title31">path2-9-0-3</title>
+					<path style="fill:url(#grad0-10);stroke:none;stroke-width:6.83093023;stroke-linecap:butt" id="path33" class="st2" d="m 19.68,56.82 -0.03,38.87 c 0,0 0.08,2.8 -1.84,2.76 L 1.84,98.53 c 0,0 -1.8,-0.35 -1.78,-2.43 L 0,59.06 c 0,0 0,-2.82 1.75,-2.83 L 18,56.25 c 1.9,-0.07 1.69,2.49 1.69,2.49 z"/>
+				</g>
+				<g id="shape20754-11">
+					<title id="title36">path2-9-0</title>
+					<path style="fill:url(#grad0-14);stroke:none;stroke-width:5.59174013;stroke-linecap:butt" id="path38" class="st3" d="m 19.68,70.58 -0.03,26.05 c 0,0 0.08,1.87 -1.84,1.85 L 1.84,98.53 c 0,0 -1.8,-0.24 -1.78,-1.63 L 0,72.08 c 0,0 0,-1.89 1.75,-1.89 L 18,70.2 c 1.9,-0.05 1.69,1.67 1.69,1.67 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

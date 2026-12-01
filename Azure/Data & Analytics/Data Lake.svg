@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg67" version="1.1" class="st8" xml:space="preserve" viewBox="-7.085063457 -1.907348633e-06 56.6924057 56.6924057" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata73">image/svg+xml</metadata><defs id="defs71"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#3e3e3e;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st2 {fill:#a0a1a2;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st3 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st4 {fill:#7fba00;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st5 {fill:#b8d432;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st6 {fill:#3999c6;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st7 {fill:#59b4d9;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st8 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-4.25203,-5.6719)" id="g65">
+		<title id="title4">Page-1</title>
+		<g transform="translate(4.25197,-34.0157)" id="group21991-1">
+			<title id="title6">Data Lake.21991</title>
+			<g id="group21992-2">
+				<title id="title8">g12</title>
+				<g transform="translate(0,-0.113386)" id="shape21993-3">
+					<title id="title10">path2</title>
+					<path style="fill:#3e3e3e;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path12" class="st1" d="m 0,47.51 v 41.16 c 0,4.31 9.45,7.71 21.26,7.71 V 47.51 Z"/>
+				</g>
+				<g transform="translate(20.9224)" id="shape21994-5">
+					<title id="title15">path4</title>
+					<path style="fill:#a0a1a2;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path17" class="st2" d="m 0,96.38 h 0.34 c 11.7,0 21.26,-3.52 21.26,-7.71 V 47.4 H 0 Z"/>
+				</g>
+				<g transform="translate(0,-41.2724)" id="shape21995-7">
+					<title id="title20">path6</title>
+					<path style="fill:#ffffff;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path22" class="st3" d="m 42.52,88.67 c 0,4.31 -9.45,7.71 -21.26,7.71 C 9.45,96.38 0,92.98 0,88.67 c 0,-4.2 9.56,-7.71 21.26,-7.71 11.7,0 21.26,3.51 21.26,7.71 z"/>
+				</g>
+				<g transform="translate(4.38695,-44.3339)" id="shape21996-9">
+					<title id="title25">path8</title>
+					<path style="fill:#7fba00;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path27" class="st4" d="m 33.75,91.28 c 0,2.83 -7.54,5.1 -16.88,5.1 C 7.54,96.38 0,94.11 0,91.28 c 0,-2.84 7.54,-5.11 16.87,-5.11 9.34,0 16.88,2.27 16.88,5.11 z"/>
+				</g>
+				<g transform="translate(4.38695,-46.2614)" id="shape21997-11">
+					<title id="title30">path10</title>
+					<path style="fill:#b8d432;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path32" class="st5" d="m 30.26,96.38 c 2.25,-0.91 3.49,-1.93 3.49,-3.18 0,-2.83 -7.54,-5.1 -16.88,-5.1 C 7.54,88.1 0,90.37 0,93.2 c 0,1.14 1.35,2.27 3.49,3.18 3.03,-1.25 7.87,-2.04 13.38,-2.04 5.4,0 10.24,0.79 13.39,2.04 z"/>
+				</g>
+			</g>
+			<g id="group21998-13">
+				<title id="title36">g24</title>
+				<g id="shape21999-14">
+					<title id="title38">path14</title>
+					<path style="fill:#3999c6;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path40" class="st6" d="M 20.92,96.38 V 75.97 c -3.15,0 -5.85,-1.7 -7.42,-4.2 -1.58,2.5 -4.16,4.2 -7.31,4.2 -2.48,0 -4.62,-1.02 -6.19,-2.72 v 15.42 c 0,4.19 9.34,7.59 20.92,7.71 z"/>
+				</g>
+				<g transform="translate(21.2598)" id="shape22000-16">
+					<title id="title43">path16</title>
+					<path style="fill:#3999c6;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path45" class="st6" d="m 0,96.38 c 0,0 0,0 0,0 z"/>
+				</g>
+				<g transform="translate(20.9224)" id="shape22001-18">
+					<title id="title48">path18</title>
+					<path style="fill:#59b4d9;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path50" class="st7" d="m 0,96.38 h 0.34 c -0.12,0 -0.23,0 -0.34,0 z"/>
+				</g>
+				<g transform="translate(21.1474)" id="shape22002-20">
+					<title id="title53">path20</title>
+					<path style="fill:#59b4d9;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path55" class="st7" d="m 14.85,75.97 c -3.15,0 -5.96,-1.7 -7.54,-4.2 -1.46,2.5 -4.16,4.09 -7.31,4.2 v 20.41 c 11.7,0 21.26,-3.52 21.26,-7.71 V 73.13 c -1.57,1.7 -3.82,2.84 -6.41,2.84 z"/>
+				</g>
+				<g transform="translate(20.9224)" id="shape22003-22">
+					<title id="title58">path22</title>
+					<path style="fill:#59b4d9;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path60" class="st7" d="m 0.11,75.97 c 0,0 0,0 0,0 L 0,96.38 c 0.11,0 0.11,0 0.22,0 V 75.97 c 0,0 0,0 -0.11,0 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg35" version="1.1" class="st4" xml:space="preserve" viewBox="-0.0004425048828 -1.800914764 58.30502319 58.30502319" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata39">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:32.5406}
+		.st2 {fill:#e6e6e6;stroke:none;stroke-linecap:butt;stroke-width:32.5406}
+		.st3 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:32.5406}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.99618727,1.0038273)" y2="69.305842" x2="51.491524" y1="69.305842" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="0.815"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-32.544427,-32.541101)" id="g33">
+		<title id="title10">Page-1</title>
+		<g transform="translate(34.1529,-34.0157)" id="group21222-1">
+			<title id="title12">Azure Percept Studio.21222</title>
+			<g id="group21223-2">
+				<title id="title14">layer1</title>
+				<g transform="translate(3.90191,-1.50754)" id="shape21224-3">
+					<title id="title16">circle2</title>
+					<ellipse style="fill:url(#grad0-6);stroke:none;stroke-width:32.54059982;stroke-linecap:butt" id="ellipse18" class="st1" ry="25.844299" rx="25.6476" cy="95.415398" cx="25.6476"/>
+				</g>
+				<g transform="translate(10.3561)" id="shape21225-7">
+					<title id="title21">path4-9</title>
+					<path style="fill:#e6e6e6;stroke:none;stroke-width:32.54059982;stroke-linecap:butt" id="path23" class="st2" d="M 19.19,121.26 A 27.3516,27.1435 90 1 1 46.34,93.91 27.381,27.1726 90 0 1 19.19,121.26 Z m 0,-51.69 A 24.3369,24.1516 -90 1 0 43.34,93.91 24.3597,24.1743 -90 0 0 19.19,69.57 Z"/>
+				</g>
+				<g transform="translate(0,-3.1091)" id="shape21226-9">
+					<title id="title26">path6</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:32.54059982;stroke-linecap:butt" id="path28" class="st3" d="m 46.78,99.37 a 7.80124,7.74186 -90 0 0 -6.72,-7.51 9.83393,9.75909 -90 0 0 -10.04,-9.4 10.0884,10.0116 -90 0 0 -9.59,6.58 9.30537,9.23454 -90 0 0 -8.1,8.96 9.46198,9.38996 -90 0 0 9.72,9.08 c 0.29,0 0.57,0 0.85,-0.04 h 15.72 a 1.4715,1.4603 -90 0 0 0.41,-0.06 7.88933,7.82929 -90 0 0 7.75,-7.61 z M 9.4,97.02 A 5.54668,5.50446 90 1 1 3.89,91.47 5.54668,5.50446 90 0 1 9.4,97.02 Z M 44.78,70.51 a 5.54668,5.50446 -90 1 0 5.5,5.55 5.54668,5.50446 -90 0 0 -5.5,-5.55 z m 0,41.28 a 5.54668,5.50446 -90 1 0 5.5,5.55 5.54668,5.50446 -90 0 0 -5.5,-5.55 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

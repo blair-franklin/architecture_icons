@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg80" version="1.1" class="st8" xml:space="preserve" viewBox="-2.82462883 0 56.69470978 56.69470978" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata84">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#ffffff;fill-opacity:0.8;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:url(#grad0-12);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:url(#grad0-16);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st6 {fill:#f2f2f2;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st7 {fill:#5ea0ef;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st8 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.2877929,0.77652238)" y2="120.96239" x2="39.619897" y1="120.96239" x1="-0.018507997" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#32d4f5" offset="0.22"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#31d1f3" offset="0.47"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#198ab3" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.0008614,0.99913936)" y2="96.244529" x2="28.57119" y1="96.244529" x1="0" id="grad0-12">
+			<stop id="stop11" stop-opacity="1" stop-color="#32d4f5" offset="0.22"/>
+			<stop id="stop13" stop-opacity="1" stop-color="#31d1f3" offset="0.47"/>
+			<stop id="stop15" stop-opacity="1" stop-color="#198ab3" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.55047149,1.8166245)" y2="56.146992" x2="12.501483" y1="56.146992" x1="0" id="grad0-16">
+			<stop id="stop18" stop-opacity="1" stop-color="#b4ec36" offset="0.22"/>
+			<stop id="stop20" stop-opacity="1" stop-color="#b1eb36" offset="0.52"/>
+			<stop id="stop22" stop-opacity="1" stop-color="#a9e735" offset="0.71"/>
+			<stop id="stop24" stop-opacity="1" stop-color="#9ae034" offset="0.86"/>
+			<stop id="stop26" stop-opacity="1" stop-color="#86d633" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-33.999571,-33.999597)" id="g78">
+		<title id="title30">Page-1</title>
+		<g transform="translate(34.0231,-34.0157)" id="group21167-1">
+			<title id="title32">Cognitive Services Bot Profile.21167</title>
+			<g id="group21168-2">
+				<title id="title34">Sheet.21168</title>
+				<g transform="translate(0,-0.600278)" id="shape21169-3">
+					<title id="title36">Sheet.21169</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path38" class="st1" d="m 46.47,124.71 a 4.50986,4.50208 -180 0 0 4.54,-4.4 3.34064,3.33488 -180 0 0 0,-0.57 C 49.24,105.5 40.99,93.93 25.56,93.93 10.12,93.93 1.57,103.63 0,119.67 a 4.57667,4.56878 -180 0 0 4.08,5.01 h 42.39 z"/>
+				</g>
+				<g transform="translate(17.7388,-11.1385)" id="shape21170-7">
+					<title id="title41">Sheet.21170</title>
+					<path style="fill:#ffffff;fill-opacity:0.8;stroke:none;stroke-width:34;stroke-linecap:butt" id="path43" class="st2" d="M 7.75,107.5 A 14.8658,14.8402 0 0 1 0,105.33 l 7.75,19.38 7.62,-19.14 a 14.465,14.44 0 0 1 -7.62,1.93 z"/>
+				</g>
+				<g transform="translate(11.2245,-28.1464)" id="shape21171-9">
+					<title id="title46">Sheet.21171</title>
+					<ellipse style="fill:url(#grad0-12);stroke:none;stroke-width:34;stroke-linecap:butt" id="ellipse48" class="st3" ry="14.2733" rx="14.2979" cy="110.435" cx="14.2979"/>
+				</g>
+				<g transform="rotate(31.8,27.920654,176.95641)" id="shape21172-13">
+					<title id="title51">Sheet.21172</title>
+					<rect style="fill:url(#grad0-16);stroke:none;stroke-width:34;stroke-linecap:butt" id="rect53" class="st4" height="22.710501" width="6.8817101" y="101.998" x="0"/>
+				</g>
+				<g transform="translate(42.7568,-21.2932)" id="shape21173-17">
+					<title id="title56">Sheet.21173</title>
+					<path style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt" id="path58" class="st5" d="m 1.51,118.66 5.83,3.65 -1.51,2.4 L 0,121.06 Z"/>
+				</g>
+				<g transform="translate(30.9343)" id="shape21174-19">
+					<title id="title61">Sheet.21174</title>
+					<path style="fill:#f2f2f2;stroke:none;stroke-width:34;stroke-linecap:butt" id="path63" class="st6" d="m 0,119.91 0.23,4.8 4.35,-1.9 a 3.34064,3.33488 -180 0 0 1.7,-1.44 L 0.57,117.71 A 3.90855,3.90181 -180 0 0 0,119.91 Z"/>
+				</g>
+				<g transform="translate(44.4472,-23.6943)" id="shape21175-21">
+					<title id="title66">Sheet.21175</title>
+					<path style="fill:#5ea0ef;stroke:none;stroke-width:34;stroke-linecap:butt" id="path68" class="st7" d="M 4.55,119.67 5.09,120 a 3.11347,3.10811 0 0 1 1,4.28 L 5.82,124.71 0,121.08 0.27,120.66 a 3.11347,3.10811 0 0 1 4.28,-0.99 z"/>
+				</g>
+				<g transform="translate(31.0345)" id="shape21176-23">
+					<title id="title71">Sheet.21176</title>
+					<path style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt" id="path73" class="st5" d="m 0,122.14 2.51,1.57 -2.38,1 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

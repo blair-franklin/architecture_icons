@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg39" version="1.1" class="st6" xml:space="preserve" viewBox="0 -1.417654037 56.69290543 56.69290543" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata45">image/svg+xml</metadata><defs id="defs43"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#b3ecfc;stroke:none;stroke-linecap:butt;stroke-width:0.0190405}
+		.st2 {fill:#00bcf2;stroke:none;stroke-linecap:butt;stroke-width:0.0190405}
+		.st3 {fill:#66d7f7;stroke:none;stroke-linecap:butt;stroke-width:0.0190405}
+		.st4 {fill:#fcf37e;stroke:none;stroke-linecap:butt;stroke-width:0.0190405}
+		.st5 {fill:#bfb500;stroke:none;stroke-linecap:butt;stroke-width:0.0190405}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-5.66929,-5.3864267)" id="g37">
+		<title id="title4">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group21574-1">
+			<title id="title6">SQL Database Performance Recommendation.21574</title>
+			<g id="group21575-2">
+				<title id="title8">Sheet.21575</title>
+				<g transform="translate(0,-3.84805)" id="shape21576-3">
+					<title id="title10">Sheet.21576</title>
+					<path style="fill:#b3ecfc;stroke:none;stroke-width:0.0190405;stroke-linecap:butt" id="path12" class="st1" d="M 49.13,50.94 H 22.68 L 17.11,43.25 H 0 V 93.26 H 52.91 V 54.79 h -3.78 z"/>
+				</g>
+				<g transform="translate(3.77635,-3.84805)" id="shape21577-5">
+					<title id="title15">Sheet.21577</title>
+					<rect style="fill:#00bcf2;stroke:none;stroke-width:0.0190405;stroke-linecap:butt" id="rect17" class="st2" height="38.473301" width="49.134899" y="54.786598" x="0"/>
+				</g>
+				<g transform="translate(3.77635,-3.84805)" id="shape21578-7">
+					<title id="title20">Sheet.21578</title>
+					<path style="fill:#66d7f7;stroke:none;stroke-width:0.0190405;stroke-linecap:butt" id="path22" class="st3" d="M 0,93.26 34.02,54.79 H 0 Z"/>
+				</g>
+				<g transform="translate(26.4556)" id="shape21579-9">
+					<title id="title25">Sheet.21579</title>
+					<rect style="fill:#fcf37e;stroke:none;stroke-width:0.0190405;stroke-linecap:butt" id="rect27" class="st4" height="38.476898" width="30.237301" y="54.783001" x="0"/>
+				</g>
+				<g transform="translate(30.2355,-3.84805)" id="shape21580-11">
+					<title id="title30">Sheet.21580</title>
+					<path style="fill:#bfb500;stroke:none;stroke-width:0.0190405;stroke-linecap:butt" id="path32" class="st5" d="m 7.56,66.33 h 15.12 v 3.85 H 7.56 Z m -7.56,0 h 3.78 v 3.85 H 0 Z m 7.56,7.69 h 15.12 v 3.85 H 7.56 Z m -7.56,0 h 3.78 v 3.85 H 0 Z m 7.56,7.7 h 15.12 v 3.84 H 7.56 Z m -7.56,0 h 3.78 v 3.84 H 0 Z m 7.56,7.7 h 15.12 v 3.84 H 7.56 Z m -7.56,0 h 3.78 v 3.84 H 0 Z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

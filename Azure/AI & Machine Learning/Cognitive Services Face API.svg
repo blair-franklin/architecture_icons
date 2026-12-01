@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg30" version="1.1" class="st3" xml:space="preserve" viewBox="-0.0004577636719 -7.629394531e-06 56.69004059 56.69004059" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata34">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.9063658,1.1033073)" y2="68.309518" x2="45.513873" y1="68.309518" x1="0.79051181" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0.225"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.00044,-34.004286)" id="g28">
+		<title id="title10">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group21024-1">
+			<title id="title12">Cognitive Services Face API.21024</title>
+			<g id="group21025-2">
+				<title id="title14">Sheet.21025</title>
+				<g transform="translate(7.558,-3.26614)" id="shape21026-3">
+					<title id="title16">Sheet.21026</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path18" class="st1" d="M 41.03,101.83 C 40.48,100.57 37.87,99.94 38.43,97 A 20.7695,20.7118 -180 0 0 37.98,84.34 16.0604,16.0157 -180 0 0 24.49,75.52 39.9535,39.8425 -180 0 0 17.48,75.52 16.0667,16.022 -180 0 0 3.99,84.34 20.7442,20.6866 -180 0 0 3.54,97 c 0.56,2.94 -2.05,3.57 -2.59,4.83 -0.95,2.18 1.26,7.23 1.96,9.36 0.7,2.13 3.95,1.02 4.77,2.89 2.61,5.9 5.94,10.15 12.44,10.58 a 4.36172,4.34961 -180 0 0 0.61,0.05 h 0.51 a 4.29224,4.28031 -180 0 0 0.61,-0.05 c 6.51,-0.43 9.83,-4.68 12.44,-10.58 0.82,-1.87 4.08,-0.76 4.78,-2.89 0.69,-2.14 2.88,-7.19 1.96,-9.36 z"/>
+				</g>
+				<g id="shape21027-7">
+					<title id="title21">Sheet.21027</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:34;stroke-linecap:butt" id="path23" class="st2" d="M 1.82,83.47 A 1.81291,1.80787 0 0 1 0,81.67 V 69.82 a 1.81291,1.80787 0 0 1 1.82,-1.8 h 11.11 a 1.81607,1.81102 0 0 1 0,3.61 H 3.64 v 10.04 a 1.81291,1.80787 0 0 1 -1.82,1.8 z m 53.06,0 a 1.81291,1.80787 0 0 1 -1.82,-1.8 V 71.63 h -9.31 a 1.81607,1.81102 0 0 1 0,-3.61 h 11.13 a 1.81291,1.80787 0 0 1 1.81,1.8 v 11.85 a 1.81291,1.80787 0 0 1 -1.81,1.8 z M 12.94,124.71 H 1.82 A 1.81291,1.80787 0 0 1 0,122.9 v -11.84 a 1.81607,1.81102 0 0 1 3.63,0 v 10.03 h 9.31 a 1.81607,1.81102 0 0 1 0,3.62 z m 41.94,0 H 43.76 a 1.81607,1.81102 0 0 1 0,-3.62 h 9.3 v -10.03 a 1.81607,1.81102 0 0 1 3.63,0 v 11.84 a 1.81291,1.80787 0 0 1 -1.81,1.81 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture Icons</title>
+<style>
+  :root {
+    --bg: #fbfbfa; --fg: #1d1d1f; --muted: #5f6368; --line: #e3e3e0;
+    --card: #ffffff; --accent: #2f6feb; --code: #f2f2ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161618; --fg: #ececec; --muted: #a0a0a6; --line: #2e2e33;
+      --card: #1e1e21; --accent: #6ea0ff; --code: #26262a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2.2rem; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.35rem; margin: 48px 0 12px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+  p, li { color: var(--fg); }
+  .lede { color: var(--muted); font-size: 1.1rem; margin: 0 0 24px; max-width: 70ch; }
+  a { color: var(--accent); }
+  code { background: var(--code); padding: 1px 6px; border-radius: 4px; font-size: 0.9em; }
+  nav ul { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 0; list-style: none; margin: 0; }
+
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 24px 0; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 0.9rem; }
+
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.total td { font-weight: 700; border-bottom: none; }
+
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; margin: 12px 0 8px; }
+  .gallery figure {
+    margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 14px 8px 10px; text-align: center;
+  }
+  .gallery img { width: 48px; height: 48px; object-fit: contain; display: block; margin: 0 auto 8px; }
+  .gallery figcaption { font-size: 0.78rem; color: var(--muted); line-height: 1.3; }
+  /* GitHub octicons are drawn in solid black; lift them on dark backgrounds */
+  @media (prefers-color-scheme: dark) { .gallery img.mono { filter: invert(1); } }
+
+  .note { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+          border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Architecture Icons</h1>
+<p class="lede">
+  A curated library of SVG icons for drawing cloud, data platform, DevOps and on-premises architecture diagrams.
+  Icons are organised by vendor and then by category, so you can find the right shape quickly and drop it
+  into draw.io, Visio, PowerPoint, Excalidraw, Figma or any tool that accepts SVG.
+</p>
+
+<nav aria-label="Contents">
+  <ul>
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#structure">Folder structure</a></li>
+    <li><a href="#preview">Icon previews</a></li>
+    <li><a href="#usage">Using the icons</a></li>
+    <li><a href="#conventions">Conventions</a></li>
+    <li><a href="#contributing">Adding icons</a></li>
+    <li><a href="#licensing">Trademarks &amp; licensing</a></li>
+  </ul>
+</nav>
+
+<section id="overview">
+<h2>Overview</h2>
+<div class="stats">
+  <div class="stat"><b>2,947</b><span>SVG icons</span></div>
+  <div class="stat"><b>7</b><span>top-level collections</span></div>
+  <div class="stat"><b>1,861</b><span>Azure icons (largest set)</span></div>
+  <div class="stat"><b>100%</b><span>scalable vector (.svg)</span></div>
+</div>
+<p>
+  Every file is a standalone SVG named after the service or concept it represents
+  (for example <code>Azure/Data &amp; Analytics/Apache Spark Pool.svg</code>). There is no build step
+  and no dependencies: browse the folders, pick an icon, and use it.
+</p>
+</section>
+
+<section id="structure">
+<h2>Folder structure</h2>
+<table>
+  <thead><tr><th>Collection</th><th>Sub-folders</th><th class="num">Icons</th></tr></thead>
+  <tbody>
+    <tr><td><b>AWS</b></td>
+        <td>Compute &amp; Networking (7) · Data &amp; Analytics (30) · Management &amp; Migration (11) · Storage &amp; Backup (14)</td>
+        <td class="num">62</td></tr>
+    <tr><td><b>Azure</b></td>
+        <td>AI &amp; Machine Learning (161) · Apps &amp; Integration (1,026) · Data &amp; Analytics (271) · Infrastructure &amp; Networking (166) · Security &amp; Management (237)</td>
+        <td class="num">1,861</td></tr>
+    <tr><td><b>Databricks</b></td>
+        <td>Flat folder: platform, workloads and medallion (Bronze / Silver / Gold) layers</td>
+        <td class="num">33</td></tr>
+    <tr><td><b>DevOps</b></td>
+        <td>Azure DevOps (10) · GitHub (408, plus 373 size variants in <code>GitHub/variant</code>)</td>
+        <td class="num">791</td></tr>
+    <tr><td><b>Fabric</b></td>
+        <td>Fabric Experiences (10) · Fabric Items (66) · Fabric Items/Variants (33) · Fabric Items/Legacy (4)</td>
+        <td class="num">113</td></tr>
+    <tr><td><b>GCP</b></td>
+        <td>Compute &amp; Networking (18) · Data &amp; Analytics (15) · Management &amp; Security (12) · Storage &amp; Backup (6)</td>
+        <td class="num">51</td></tr>
+    <tr><td><b>On-Premises</b></td>
+        <td>Data &amp; Storage (10) · Identity &amp; Management (2) · Networking (10) · Servers &amp; Compute (9) · SQL Server &amp; Integration (5)</td>
+        <td class="num">36</td></tr>
+    <tr class="total"><td>Total</td><td></td><td class="num">2,947</td></tr>
+  </tbody>
+</table>
+
+<pre><code>architecture_icons/
+├── AWS/            Amazon Web Services
+├── Azure/          Microsoft Azure
+├── Databricks/     Databricks / Azure Databricks
+├── DevOps/         Azure DevOps and GitHub
+├── Fabric/         Microsoft Fabric
+├── GCP/            Google Cloud Platform
+├── On-Premises/    Generic servers, networking, storage, SQL Server
+└── README.html     This file</code></pre>
+</section>
+
+<section id="preview">
+<h2>Icon previews</h2>
+<p>A small sample from each collection. Open this file from inside the repo so the images resolve.</p>
+
+<h3>AWS</h3>
+<div class="gallery">
+  <figure><img src="AWS/Data%20%26%20Analytics/Athena.svg" alt=""><figcaption>Athena</figcaption></figure>
+  <figure><img src="AWS/Data%20%26%20Analytics/Aurora.svg" alt=""><figcaption>Aurora</figcaption></figure>
+  <figure><img src="AWS/Data%20%26%20Analytics/DynamoDB.svg" alt=""><figcaption>DynamoDB</figcaption></figure>
+  <figure><img src="AWS/Compute%20%26%20Networking/Virtual%20Private%20Cloud.svg" alt=""><figcaption>Virtual Private Cloud</figcaption></figure>
+  <figure><img src="AWS/Storage%20%26%20Backup/Elastic%20Block%20Store.svg" alt=""><figcaption>Elastic Block Store</figcaption></figure>
+  <figure><img src="AWS/Storage%20%26%20Backup/AWS%20Backup.svg" alt=""><figcaption>AWS Backup</figcaption></figure>
+</div>
+
+<h3>Azure</h3>
+<div class="gallery">
+  <figure><img src="Azure/Data%20%26%20Analytics/Apache%20Spark%20Pool.svg" alt=""><figcaption>Apache Spark Pool</figcaption></figure>
+  <figure><img src="Azure/Data%20%26%20Analytics/Analytics.svg" alt=""><figcaption>Analytics</figcaption></figure>
+  <figure><img src="Azure/Data%20%26%20Analytics/Activator.svg" alt=""><figcaption>Activator</figcaption></figure>
+  <figure><img src="Azure/Infrastructure%20%26%20Networking/Adaptive%20Network%20Hardening.svg" alt=""><figcaption>Adaptive Network Hardening</figcaption></figure>
+  <figure><img src="Azure/Infrastructure%20%26%20Networking/Application%20Gateway%20Backend%20Pool.svg" alt=""><figcaption>App Gateway Backend Pool</figcaption></figure>
+  <figure><img src="Azure/AI%20%26%20Machine%20Learning/Apache%20Airflow.svg" alt=""><figcaption>Apache Airflow</figcaption></figure>
+</div>
+
+<h3>GCP</h3>
+<div class="gallery">
+  <figure><img src="GCP/Compute%20%26%20Networking/App%20Engine.svg" alt=""><figcaption>App Engine</figcaption></figure>
+  <figure><img src="GCP/Compute%20%26%20Networking/Cloud%20Functions.svg" alt=""><figcaption>Cloud Functions</figcaption></figure>
+  <figure><img src="GCP/Compute%20%26%20Networking/Cloud%20Load%20Balancing.svg" alt=""><figcaption>Cloud Load Balancing</figcaption></figure>
+  <figure><img src="GCP/Data%20%26%20Analytics/BigQuery.svg" alt=""><figcaption>BigQuery</figcaption></figure>
+  <figure><img src="GCP/Data%20%26%20Analytics/Bigtable.svg" alt=""><figcaption>Bigtable</figcaption></figure>
+  <figure><img src="GCP/Data%20%26%20Analytics/AlloyDB.svg" alt=""><figcaption>AlloyDB</figcaption></figure>
+</div>
+
+<h3>Databricks</h3>
+<div class="gallery">
+  <figure><img src="Databricks/Azure%20Databricks.svg" alt=""><figcaption>Azure Databricks</figcaption></figure>
+  <figure><img src="Databricks/Bronze.svg" alt=""><figcaption>Bronze</figcaption></figure>
+  <figure><img src="Databricks/DLT.svg" alt=""><figcaption>DLT</figcaption></figure>
+  <figure><img src="Databricks/Data%20Engineering.svg" alt=""><figcaption>Data Engineering</figcaption></figure>
+  <figure><img src="Databricks/Data%20Governance.svg" alt=""><figcaption>Data Governance</figcaption></figure>
+  <figure><img src="Databricks/Databricks%20Assistant.svg" alt=""><figcaption>Databricks Assistant</figcaption></figure>
+</div>
+
+<h3>Microsoft Fabric</h3>
+<div class="gallery">
+  <figure><img src="Fabric/Fabric%20Experiences/Microsoft%20Fabric.svg" alt=""><figcaption>Microsoft Fabric</figcaption></figure>
+  <figure><img src="Fabric/Fabric%20Experiences/OneLake.svg" alt=""><figcaption>OneLake</figcaption></figure>
+  <figure><img src="Fabric/Fabric%20Experiences/Data%20Factory.svg" alt=""><figcaption>Data Factory</figcaption></figure>
+  <figure><img src="Fabric/Fabric%20Experiences/Data%20Warehouse.svg" alt=""><figcaption>Data Warehouse</figcaption></figure>
+  <figure><img src="Fabric/Fabric%20Experiences/Real%20Time%20Intelligence.svg" alt=""><figcaption>Real Time Intelligence</figcaption></figure>
+  <figure><img src="Fabric/Fabric%20Experiences/Copilot.svg" alt=""><figcaption>Copilot</figcaption></figure>
+</div>
+
+<h3>DevOps</h3>
+<div class="gallery">
+  <figure><img src="DevOps/Azure%20DevOps/Azure%20DevOps.svg" alt=""><figcaption>Azure DevOps</figcaption></figure>
+  <figure><img src="DevOps/Azure%20DevOps/Pipelines.svg" alt=""><figcaption>Pipelines</figcaption></figure>
+  <figure><img src="DevOps/Azure%20DevOps/Repos.svg" alt=""><figcaption>Repos</figcaption></figure>
+  <figure><img src="DevOps/Azure%20DevOps/Boards.svg" alt=""><figcaption>Boards</figcaption></figure>
+  <figure><img class="mono" src="DevOps/GitHub/GitHub.svg" alt=""><figcaption>GitHub</figcaption></figure>
+  <figure><img class="mono" src="DevOps/GitHub/agent.svg" alt=""><figcaption>agent</figcaption></figure>
+</div>
+
+<h3>On-Premises</h3>
+<div class="gallery">
+  <figure><img src="On-Premises/Servers%20%26%20Compute/Rack%20Server.svg" alt=""><figcaption>Rack Server</figcaption></figure>
+  <figure><img src="On-Premises/Servers%20%26%20Compute/Windows%20Server%20(Generic).svg" alt=""><figcaption>Windows Server</figcaption></figure>
+  <figure><img src="On-Premises/Servers%20%26%20Compute/Linux%20Server%20(Generic).svg" alt=""><figcaption>Linux Server</figcaption></figure>
+  <figure><img src="On-Premises/Servers%20%26%20Compute/Virtual%20Machine.svg" alt=""><figcaption>Virtual Machine</figcaption></figure>
+  <figure><img src="On-Premises/Networking/Firewall%20Appliance.svg" alt=""><figcaption>Firewall Appliance</figcaption></figure>
+  <figure><img src="On-Premises/Networking/Load%20Balancer.svg" alt=""><figcaption>Load Balancer</figcaption></figure>
+</div>
+</section>
+
+<section id="usage">
+<h2>Using the icons</h2>
+<ul>
+  <li><b>draw.io / diagrams.net</b> – drag SVG files onto the canvas, or use <i>File → Import</i>. To build a reusable library, open
+      <i>File → New Library</i> and drop a folder's icons into it.</li>
+  <li><b>PowerPoint / Word</b> – <i>Insert → Pictures</i> and pick the SVG. Office keeps it as a vector, so it stays sharp at any size.</li>
+  <li><b>Visio</b> – <i>Insert → Pictures</i>, or drag files in from Explorer.</li>
+  <li><b>Figma / Excalidraw / Lucidchart</b> – drag and drop, or paste the SVG.</li>
+  <li><b>Web pages and Markdown</b> – reference the file directly, URL-encoding spaces and ampersands:
+      <code>&lt;img src="Azure/Data%20%26%20Analytics/Analytics.svg"&gt;</code></li>
+</ul>
+<div class="note">
+  <b>Tip:</b> use your operating system's file search (or <code>git ls-files | grep -i "spark"</code>)
+  to find an icon by name across all collections.
+</div>
+</section>
+
+<section id="conventions">
+<h2>Conventions</h2>
+<ul>
+  <li><b>File names</b> are the human-readable service name, with spaces, e.g. <code>Elastic Block Store.svg</code>.</li>
+  <li><b>Categories</b> follow a shared scheme across clouds where possible: <i>Compute &amp; Networking</i>,
+      <i>Data &amp; Analytics</i>, <i>Storage &amp; Backup</i>, <i>Management / Security</i>.</li>
+  <li><b>GitHub icons</b> use lower-case, hyphenated names (Octicon style). The base set lives in <code>DevOps/GitHub</code>;
+      sized alternatives (for example <code>alert-16.svg</code>, <code>alert-fill-12.svg</code>) live in <code>DevOps/GitHub/variant</code>.
+      They are single-colour, so they may need recolouring on dark backgrounds.</li>
+  <li><b>Fabric</b> separates <i>Experiences</i> (workloads such as Data Factory, OneLake) from <i>Items</i> (artefacts you create).
+      <code>Variants</code> holds alternative renderings; <code>Legacy</code> holds retired items such as Datamart and the former Reflex name for Activator.</li>
+  <li><b>On-Premises</b> icons are generic and vendor-neutral, for hybrid diagrams that show data centres, servers and networks alongside cloud services.</li>
+</ul>
+</section>
+
+<section id="contributing">
+<h2>Adding icons</h2>
+<ol>
+  <li>Place the <code>.svg</code> in the matching vendor and category folder; create a new category folder only when none fits.</li>
+  <li>Name the file after the service as the vendor writes it, avoiding duplicates of existing icons.</li>
+  <li>Prefer clean, self-contained SVGs (a <code>viewBox</code>, no external references or embedded scripts).</li>
+  <li>Update the counts in this README if you add a new folder.</li>
+</ol>
+</section>
+
+<section id="licensing">
+<h2>Trademarks &amp; licensing</h2>
+<p>
+  The product icons in this repository are the property of their respective owners, including Amazon Web Services,
+  Microsoft, Google, Databricks and GitHub. They are collected here for convenience when drawing architecture diagrams.
+  Check each vendor's icon usage guidelines before redistributing them or using them outside of diagrams.
+</p>
+</section>
+
+<footer>Architecture Icons · README</footer>
+</main>
+</body>
+</html>

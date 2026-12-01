@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 -0.002122054321 56.6942 56.6942" xml:space="preserve" class="st5" version="1.1" id="svg52" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" preserveAspectRatio="xMidYMid meet"><metadata id="metadata56">image/svg+xml</metadata>
+	<style type="text/css" id="style2">
+	
+		.st1 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:31.5833}
+		.st2 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:31.5833}
+		.st3 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:31.5833}
+		.st4 {fill:url(#grad0-12);stroke:none;stroke-linecap:butt;stroke-width:31.5833}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-12" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(-90,0.5,0.5)">
+			<stop offset="0" stop-color="#76bc2d" stop-opacity="1" id="stop4"/>
+			<stop offset="0.6" stop-color="#81ce31" stop-opacity="1" id="stop6"/>
+			<stop offset="0.82" stop-color="#86d633" stop-opacity="1" id="stop8"/>
+		</linearGradient>
+	<linearGradient xlink:href="#grad0-12" id="linearGradient4566" gradientTransform="scale(1.0128141,0.98734801)" x1="0" y1="108.54328" x2="15.313768" y2="108.54328" gradientUnits="userSpaceOnUse"/><linearGradient xlink:href="#grad0-12" id="linearGradient4568" gradientTransform="scale(1.0128141,0.98734801)" x1="0" y1="108.54328" x2="15.313768" y2="108.54328" gradientUnits="userSpaceOnUse"/><linearGradient xlink:href="#grad0-12" id="linearGradient4570" gradientTransform="scale(1.0128141,0.98734801)" x1="0" y1="108.54328" x2="15.313768" y2="108.54328" gradientUnits="userSpaceOnUse"/></defs>
+	<g id="g50" transform="translate(-31.5833,-31.584278)">
+		<title id="title12">Page-1</title>
+		<g id="group17095-1" transform="translate(31.5833,-34.0157)">
+			<title id="title14">App Task.17095</title>
+			<g id="group17096-2">
+				<title id="title16">MsPortalFx.base.images-46</title>
+				<g id="shape17097-3" transform="translate(5.39025,-14.8661)">
+					<title id="title18">path4</title>
+					<path d="M 43.98,105.25 H 26.35 a 0.946281,0.922835 0 0 1 -0.946281,-0.92284 L 25.41,97.76 h -4.74 v 6.56 a 0.949511,0.925984 0 0 1 -0.946281,0.92283 L 1.9,105.25 A 1.89579,1.84882 -180 0 0 0,107.1 v 8.5 h 4.73 v -4.73 a 0.949511,0.925984 0 0 1 0.949511,-0.92284 L 20.67,109.95 v 12.34 h 4.74 v -12.32 h 14.78 a 0.946281,0.922835 0 0 1 0.946281,0.92284 L 41.14,115.71 h 4.75 v -8.61 a 1.89579,1.84882 -180 0 0 -1.91,-1.85 z" class="st1" id="path20" style="fill:#50e6ff;stroke:none;stroke-width:31.58329964;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17098-5" transform="translate(18.7512,-38.1701)">
+					<title id="title23">rect6</title>
+					<path d="m 0,120.62 a 1.7182,1.67563 -180 0 0 1.72,1.67 h 15.56 a 1.7182,1.67563 -180 0 0 1.71,-1.67 v -15.18 a 1.7182,1.67563 -180 0 0 -1.71,-1.67 H 1.72 A 1.7182,1.67563 -180 0 0 0,105.44 Z" class="st2" id="path25" style="fill:#0078d4;stroke:none;stroke-width:31.58329964;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17099-7" transform="translate(22.3975,-41.726)">
+					<title id="title28">rect8</title>
+					<path d="m 0,121.26 a 1.05934,1.03309 -180 0 0 1.06,1.03 h 9.58 a 1.05934,1.03309 -180 0 0 1.06,-1.03 v -9.34 a 1.05934,1.03309 -180 0 0 -1.06,-1.04 H 1.06 A 1.05934,1.03309 -180 0 0 0,111.92 Z" class="st3" id="path30" style="fill:#ffffff;stroke:none;stroke-width:31.58329964;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17100-9" transform="translate(0,-6.39685)">
+					<title id="title33">rect10</title>
+					<path d="m 0,120.92 a 1.40492,1.37011 -180 0 0 1.4,1.37 h 12.7 a 1.40492,1.37011 -180 0 0 1.41,-1.37 V 108.54 A 1.40492,1.37011 -180 0 0 14.1,107.17 H 1.4 A 1.40492,1.37011 -180 0 0 0,108.54 Z" class="st4" id="path35" style="fill:url(#linearGradient4566);stroke:none;stroke-width:31.58329964;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17101-13" transform="translate(20.6729)">
+					<title id="title38">rect12</title>
+					<path d="m 0,120.92 a 1.40492,1.37011 -180 0 0 1.4,1.37 h 12.7 a 1.40492,1.37011 -180 0 0 1.41,-1.37 V 108.54 A 1.40492,1.37011 -180 0 0 14.1,107.17 H 1.4 A 1.40492,1.37011 -180 0 0 0,108.54 Z" class="st4" id="path40" style="fill:url(#linearGradient4568);stroke:none;stroke-width:31.58329964;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17102-16" transform="translate(41.1842,-6.29606)">
+					<title id="title43">rect14</title>
+					<path d="m 0,120.92 a 1.40492,1.37011 -180 0 0 1.4,1.37 h 12.7 a 1.40492,1.37011 -180 0 0 1.41,-1.37 V 108.54 A 1.40492,1.37011 -180 0 0 14.1,107.17 H 1.4 A 1.40492,1.37011 -180 0 0 0,108.54 Z" class="st4" id="path45" style="fill:url(#linearGradient4570);stroke:none;stroke-width:31.58329964;stroke-linecap:butt"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

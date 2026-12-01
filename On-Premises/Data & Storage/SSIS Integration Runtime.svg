@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" class="st13" color-interpolation-filters="sRGB" xml:space="preserve" viewBox="5.668744564 5.668197632 56.69409943 56.69409943" height="48" width="48" preserveAspectRatio="xMidYMid meet">
+	<style type="text/css">
+	
+		.st1 {fill:none;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st2 {fill:url(#grad0-7);stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st3 {fill:#e8e8e8;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st4 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st5 {fill:#198ab3;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st6 {fill:url(#grad0-17);stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st7 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st8 {fill:#ffffff}
+		.st9 {stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st10 {fill:#212121;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st11 {fill:#76bc2d;stroke:none;stroke-linecap:butt;stroke-width:0.48}
+		.st12 {fill:#76bc2d}
+		.st13 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientTransform="rotate(0 0.5 0.5)" y2="0" x2="1" y1="0" x1="0" id="grad0-7">
+			<stop stop-opacity="1" stop-color="#005ba1" offset="0"/>
+			<stop stop-opacity="1" stop-color="#0060a9" offset="0.07"/>
+			<stop stop-opacity="1" stop-color="#0071c8" offset="0.36"/>
+			<stop stop-opacity="1" stop-color="#0078d4" offset="0.52"/>
+			<stop stop-opacity="1" stop-color="#0074cd" offset="0.64"/>
+			<stop stop-opacity="1" stop-color="#006abb" offset="0.82"/>
+			<stop stop-opacity="1" stop-color="#005ba1" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientTransform="rotate(-90 0.5 0.5)" y2="0" x2="1" y1="0" x1="0" id="grad0-17">
+			<stop stop-opacity="1" stop-color="#5e9624" offset="0"/>
+			<stop stop-opacity="1" stop-color="#619c25" offset="0.255"/>
+			<stop stop-opacity="1" stop-color="#76bc2d" offset="0.51"/>
+			<stop stop-opacity="1" stop-color="#86d633" offset="0.91"/>
+			<stop stop-opacity="1" stop-color="#86d633" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g>
+		<title>Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group14387-1">
+			<title>SSIS Integration Runtime.14387</title>
+			<g id="shape14388-2">
+				<title>Sheet.14388</title>
+				<rect class="st1" height="56.4109" width="56.6929" y="39.9671" x="0"/>
+			</g>
+			<g transform="translate(7.13991,-0.282054)" id="shape14389-4">
+				<title>Sheet.14389</title>
+				<path class="st2" d="M21.38 55.36 C9.57 55.36 0 52.05 0 47.67 L0 88.68 C0 92.89 9.4 96.31 21.08 96.38 L21.38 96.38 C33.18 96.38&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 42.75 93.06 42.75 88.68 L42.75 47.67 C42.75 51.95 33.18 55.36 21.38 55.36 Z"/>
+			</g>
+			<g transform="translate(7.13764,-41.2961)" id="shape14390-8">
+				<title>Sheet.14390</title>
+				<path class="st3" d="M42.75 88.68 C42.75 92.96 33.18 96.38 21.38 96.38 C9.58 96.38 0 93.06 0 88.68 C0 84.3 9.57 80.98 21.38 80.98&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; C33.19 80.98 42.75 84.3 42.75 88.68 Z"/>
+			</g>
+			<g transform="translate(12.1068,-44.7141)" id="shape14391-10">
+				<title>Sheet.14391</title>
+				<path class="st4" d="M32.81 91.47 C32.81 94.19 25.44 96.38 16.41 96.38 C7.37 96.38 0 94.19 0 91.47 C0 88.75 7.37 86.59 16.41&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 86.59 C25.44 86.59 32.81 88.78 32.81 91.47 Z"/>
+			</g>
+			<g transform="translate(15.5441,-44.7141)" id="shape14392-12">
+				<title>Sheet.14392</title>
+				<path class="st5" d="M12.97 92.69 A38.5211 38.3295 -180 0 0 -0 94.59 A38.0772 37.8878 -180 0 0 12.97 96.38 A37.1792 36.9942 -180&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 0 0 25.94 94.45 A39.4651 39.2687 -180 0 0 12.97 92.69 Z"/>
+			</g>
+			<g transform="translate(35.1496,-0.988882)" id="shape14393-14">
+				<title>Sheet.14393</title>
+				<ellipse class="st6" ry="10.7181" rx="10.7717" cy="85.6599" cx="10.7717"/>
+			</g>
+			<g transform="translate(37.7274,-10.9533)" id="shape14394-18">
+				<title>Sheet.14394</title>
+				<rect class="st7" height="1.5073" width="2.03924" y="94.8707" x="0"/>
+			</g>
+			<g transform="translate(52.0764,-10.9533)" id="shape14395-20">
+				<title>Sheet.14395</title>
+				<rect class="st7" height="1.5073" width="2.03924" y="94.8707" x="0"/>
+			</g>
+			<g transform="translate(39.7474,-7.11172)" id="shape14396-22">
+				<title>Sheet.14396</title>
+				<path class="st8" d="M6.69 96.33 L6.69 93.13 L3.4 93.13 L3.4 87.24 L1.52 87.25 A1.53071 1.52309 -180 0 0 0 88.78 L0.04 94.87&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53071 1.52309 -180 0 0 1.57 96.38 L1.58 96.38 L6.69 96.33 Z"/>
+				<path class="st9" d="M6.69 96.33 L6.69 93.13 L3.4 93.13 L3.4 87.24 L1.52 87.25 A1.53071 1.52309 -180 0 0 0 88.78 L0.04 94.87&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53071 1.52309 -180 0 0 1.57 96.38 L1.58 96.38"/>
+			</g>
+			<g transform="translate(45.504,-7.15741)" id="shape14397-25">
+				<title>Sheet.14397</title>
+				<path class="st8" d="M0 87.28 L0 90.83 L3.3 90.83 L3.3 96.38 L5.07 96.37 A1.53071 1.52309 -180 0 0 6.59 94.83 L6.55 88.75 A1.53071&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 1.52309 -180 0 0 5.02 87.24 L5.01 87.24 L0 87.28 Z"/>
+				<path class="st9" d="M0 87.28 L0 90.83 L3.3 90.83 L3.3 96.38 L5.07 96.37 A1.53071 1.52309 -180 0 0 6.59 94.83 L6.55 88.75 A1.53071&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 1.52309 -180 0 0 5.02 87.24 L5.01 87.24"/>
+			</g>
+			<g transform="translate(35.1496,-0.988882)" id="shape14398-28">
+				<title>Sheet.14398</title>
+				<ellipse class="st6" ry="10.7181" rx="10.7717" cy="85.6599" cx="10.7717"/>
+			</g>
+			<g transform="translate(37.7274,-10.9533)" id="shape14399-31">
+				<title>Sheet.14399</title>
+				<rect class="st7" height="1.5073" width="2.03924" y="94.8707" x="0"/>
+			</g>
+			<g transform="translate(52.0764,-10.9533)" id="shape14400-33">
+				<title>Sheet.14400</title>
+				<rect class="st7" height="1.5073" width="2.03924" y="94.8707" x="0"/>
+			</g>
+			<g transform="translate(39.7474,-7.11172)" id="shape14401-35">
+				<title>Sheet.14401</title>
+				<path class="st8" d="M6.69 96.33 L6.69 93.13 L3.4 93.13 L3.4 87.24 L1.52 87.25 A1.53071 1.52309 -180 0 0 0 88.78 L0.04 94.87&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53071 1.52309 -180 0 0 1.57 96.38 L1.58 96.38 L6.69 96.33 Z"/>
+				<path class="st9" d="M6.69 96.33 L6.69 93.13 L3.4 93.13 L3.4 87.24 L1.52 87.25 A1.53071 1.52309 -180 0 0 0 88.78 L0.04 94.87&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53071 1.52309 -180 0 0 1.57 96.38 L1.58 96.38"/>
+			</g>
+			<g transform="translate(45.504,-7.15741)" id="shape14402-38">
+				<title>Sheet.14402</title>
+				<path class="st8" d="M0 87.28 L0 90.83 L3.3 90.83 L3.3 96.38 L5.07 96.37 A1.53071 1.52309 -180 0 0 6.59 94.83 L6.55 88.75 A1.53071&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 1.52309 -180 0 0 5.02 87.24 L5.01 87.24 L0 87.28 Z"/>
+				<path class="st9" d="M0 87.28 L0 90.83 L3.3 90.83 L3.3 96.38 L5.07 96.37 A1.53071 1.52309 -180 0 0 6.59 94.83 L6.55 88.75 A1.53071&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9; 1.52309 -180 0 0 5.02 87.24 L5.01 87.24"/>
+			</g>
+			<g transform="translate(32.5134,-1.70756)" id="group14403-41">
+				<title>Sheet.14403</title>
+				<g id="shape14404-42">
+					<title>Sheet.14404</title>
+					<ellipse class="st7" ry="11.1502" rx="11.2059" cy="85.2278" cx="11.2059"/>
+				</g>
+				<g transform="translate(1.70135,-2.06859)" id="shape14405-44">
+					<title>Sheet.14405</title>
+					<path class="st10" d="M9.51 77.84 A9.50513 9.45784 0 1 1 0 87.3 A9.50457 9.45728 0 0 1 9.51 77.84 ZM9.51 74.45 A12.9067 12.8425&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9; -180 1 0 22.41 87.3 A12.9209 12.8566 -180 0 0 9.51 74.45 Z"/>
+				</g>
+			</g>
+			<g transform="translate(35.6984,-8.17563)" id="group14406-46">
+				<title>Sheet.14406</title>
+				<g transform="translate(1.64868E-14,-3.85343)" id="shape14407-47">
+					<title>Sheet.14407</title>
+					<rect class="st11" height="1.51181" width="2.04491" y="94.8661" x="0"/>
+				</g>
+				<g transform="translate(14.3887,-3.85343)" id="shape14408-49">
+					<title>Sheet.14408</title>
+					<rect class="st11" height="1.51181" width="2.04491" y="94.8661" x="0"/>
+				</g>
+				<g transform="translate(2.0245,4.26326E-14)" id="shape14409-51">
+					<title>Sheet.14409</title>
+					<path class="st12" d="M6.71 96.33 L6.71 93.12 L3.4 93.12 L3.4 87.21 L1.52 87.22 A1.53071 1.52309 -180 0 0 0 88.76 L0.04 94.86&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53468 1.52704 -180 0 0 1.57 96.38 L1.58 96.38 L6.71 96.33 Z"/>
+					<path class="st9" d="M6.71 96.33 L6.71 93.12 L3.4 93.12 L3.4 87.21 L1.52 87.22 A1.53071 1.52309 -180 0 0 0 88.76 L0.04 94.86&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53468 1.52704 -180 0 0 1.57 96.38 L1.58 96.38"/>
+				</g>
+				<g transform="translate(7.79868,-0.0490774)" id="shape14410-54">
+					<title>Sheet.14410</title>
+					<path class="st12" d="M0 87.25 L0 90.82 L3.31 90.82 L3.31 96.38 L5.09 96.37 A1.53071 1.52309 -180 0 0 6.61 94.83 L6.57 88.73&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53524 1.52761 -180 0 0 5.04 87.21 L5.03 87.21 L0 87.25 Z"/>
+					<path class="st9" d="M0 87.25 L0 90.82 L3.31 90.82 L3.31 96.38 L5.09 96.37 A1.53071 1.52309 -180 0 0 6.61 94.83 L6.57 88.73&#10;&#9;&#9;&#9;&#9;&#9;&#9;&#9;&#9; A1.53524 1.52761 -180 0 0 5.04 87.21 L5.03 87.21"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

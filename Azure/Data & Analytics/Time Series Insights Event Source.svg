@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg49" version="1.1" class="st5" xml:space="preserve" viewBox="-8.010864258e-05 -0.0002021789551 56.69039154 56.69039154" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata53">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-5);stroke:none;stroke-linecap:butt;stroke-width:33.0461}
+		.st2 {fill:#c3f1ff;stroke:none;stroke-linecap:butt;stroke-width:33.0461}
+		.st3 {fill:#949494;stroke:none;stroke-linecap:butt;stroke-width:33.0461}
+		.st4 {fill:#767676;stroke:none;stroke-linecap:butt;stroke-width:33.0461}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.004671,0.99535068)" y2="95.353329" x2="28.974686" y1="95.353329" x1="-2.7339704e-05" id="grad0-5">
+			<stop id="stop4" stop-opacity="1" stop-color="#198ab3" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#25aed3" offset="0.4"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#2fcaec" offset="0.78"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#32d4f5" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-33.046175,-33.0443)" id="g47">
+		<title id="title14">Page-1</title>
+		<g transform="translate(33.0461,-34.0157)" id="group21310-1">
+			<title id="title16">Time Series Insights Event Source.21310</title>
+			<g transform="translate(13.8738,-13.9095)" id="shape21311-2">
+				<title id="title18">rect15</title>
+				<path style="fill:url(#grad0-5);stroke:none;stroke-width:33.04610062;stroke-linecap:butt" id="path20" class="st1" d="m 0,122.4 a 1.36412,1.35143 -180 0 0 1.36,1.35 h 26.39 a 1.36412,1.35143 -180 0 0 1.36,-1.35 V 96.27 A 1.36412,1.35143 -180 0 0 27.75,94.91 H 1.36 A 1.36412,1.35143 -180 0 0 0,96.27 Z"/>
+			</g>
+			<g transform="translate(22.7237,-16.7112)" id="shape21312-6">
+				<title id="title23">path17</title>
+			</g>
+			<g transform="translate(13.8738,-17.8549)" id="shape21313-7">
+				<title id="title26">path19</title>
+				<path style="fill:#c3f1ff;stroke:none;stroke-width:33.04610062;stroke-linecap:butt" id="path28" class="st2" d="m 23.72,123.74 14.57,-10.11 a 0.432516,0.428493 -180 0 0 0,-0.72514 L 23.72,102.81 a 0.432516,0.428493 -180 0 0 -0.69868,0.36257 L 23.02,108.98 H 0 v 8.57 h 23.02 v 5.83 a 0.465787,0.461454 -180 0 0 0.69868,0.36257 z"/>
+			</g>
+			<g id="shape21314-9">
+				<title id="title31">path21</title>
+				<path style="fill:#949494;stroke:none;stroke-width:33.04610062;stroke-linecap:butt" id="path33" class="st3" d="M 54.96,123.75 H 1.73 A 1.73007,1.71397 0 0 1 0,122.04 V 68.78 a 1.73007,1.71397 0 0 1 1.73,-1.72 h 53.23 a 1.73007,1.71397 0 0 1 1.73,1.72 v 16.74 a 0.865033,0.856986 0 0 1 -1.36409,0.725142 L 52,83.94 A 0.898303,0.889947 0 0 1 51.634024,83.214857 L 51.64,72.34 H 5.26 v 46.14 h 46.18 v -10.55 a 0.865033,0.856986 0 0 1 0.365976,-0.69218 L 55.13,104.84 a 0.865033,0.856986 0 0 1 1.36409,0.72514 L 56.49,122.04 a 1.73007,1.71397 0 0 1 -1.53,1.71 z"/>
+			</g>
+			<g transform="translate(51.4362,-37.4574)" id="shape21315-11">
+				<title id="title36">path23</title>
+				<path style="fill:#767676;stroke:none;stroke-width:33.04610062;stroke-linecap:butt" id="path38" class="st4" d="m 0,109.79 v 10.72 a 0.898303,0.889947 -180 0 0 0.365976,0.72514 L 3.69,123.54 a 0.865033,0.856986 -180 0 0 1.49717,-0.56034 L 5.19,109.79 Z"/>
+			</g>
+			<g transform="translate(51.4362,-5.10895)" id="shape21316-13">
+				<title id="title41">path25</title>
+				<path style="fill:#767676;stroke:none;stroke-width:33.04610062;stroke-linecap:butt" id="path43" class="st4" d="m 0,123.59 v -10.71 a 0.831762,0.824025 0 0 1 0.365976,-0.69218 L 3.69,109.85 a 0.898303,0.889947 0 0 1 1.36409,0.72514 L 5.06,123.75 Z"/>
+			</g>
+		</g>
+	</g>
+</svg>

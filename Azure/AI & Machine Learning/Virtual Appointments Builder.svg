@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg66" version="1.1" class="st8" xml:space="preserve" viewBox="0 -7.081550598 56.68941498 56.68941498" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata70">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#773adc;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#f2f2f2;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:#b796f9;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:#32bedd;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st6 {fill:url(#grad0-18);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st7 {fill:#c3f1ff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st8 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.3079379,0.76456229)" y2="107.05472" x2="37.524728" y1="107.05472" x1="-1.0468441e-05" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#773adc" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#7b3fde" offset="0.23"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#864ee4" offset="0.505"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#9867ed" offset="0.81"/>
+			<stop id="stop12" stop-opacity="1" stop-color="#a67af4" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.07569,0.92963588)" y2="97.339177" x2="21.567578" y1="97.339177" x1="-2.5459711e-05" id="grad0-18">
+			<stop id="stop15" stop-opacity="1" stop-color="#50e6ff" offset="0"/>
+			<stop id="stop17" stop-opacity="1" stop-color="#32bedd" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-33.999986,-33.997999)" id="g64">
+		<title id="title21">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group20699-1">
+			<title id="title23">Virtual Appointments Builder.20699</title>
+			<g id="group20700-2">
+				<title id="title25">Sheet.20700</title>
+				<g transform="translate(0,-3.4996)" id="shape20701-3">
+					<title id="title27">Sheet.20701</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path29" class="st1" d="m 0,81.85 h 49.08 v 27.06 a 1.64144,1.62337 0 0 1 -1.64,1.63 H 1.64 A 1.64144,1.62337 0 0 1 0,108.91 Z"/>
+				</g>
+				<g transform="translate(0,-32.1863)" id="shape20702-7">
+					<title id="title32">Sheet.20702</title>
+					<path style="fill:#773adc;stroke:none;stroke-width:34;stroke-linecap:butt" id="path34" class="st2" d="m 1.65,100.2 h 45.78 a 1.63829,1.62024 0 0 1 1.64,1.63 v 8.71 H 0 v -8.71 a 1.64144,1.62337 0 0 1 1.64,-1.63 z"/>
+				</g>
+				<g transform="translate(5.76715,-15.3127)" id="shape20703-9">
+					<title id="title37">Sheet.20703</title>
+					<path style="fill:#f2f2f2;stroke:none;stroke-width:34;stroke-linecap:butt" id="path39" class="st3" d="M 0,109.97 V 98.01 C 0,97.7 0.19,97.44 0.42,97.44 h 16.85 c 0.24,0 0.43,0.25 0.43,0.57 v 11.96 c 0,0.31 -0.19,0.57 -0.43,0.57 H 0.42 C 0.19,110.54 0,110.28 0,109.97 Z"/>
+				</g>
+				<g transform="translate(5.76715,-7.25519)" id="shape20704-11">
+					<title id="title42">Sheet.20704</title>
+					<path style="fill:#b796f9;stroke:none;stroke-width:34;stroke-linecap:butt" id="path44" class="st4" d="M 16.73,110.54 H 0.97 C 0.43,110.54 0,110.28 0,109.97 v -3.98 c 0,-0.31 0.43,-0.57 0.97,-0.57 h 15.76 c 0.53,0 0.97,0.26 0.97,0.57 v 3.96 c 0,0.32 -0.44,0.59 -0.97,0.59 z M 38.36,94.11 H 22.03 c -0.55,0 -1,-0.25 -1,-0.56 v -3.93 c 0,-0.31 0.45,-0.57 1,-0.57 h 16.33 c 0.56,0 1.01,0.26 1.01,0.57 v 3.93 c -0.01,0.31 -0.46,0.56 -1.01,0.56 z"/>
+				</g>
+				<g transform="translate(44.5494,-3.01571)" id="shape20705-13">
+					<title id="title47">Sheet.20705</title>
+					<path style="fill:#32bedd;stroke:none;stroke-width:34;stroke-linecap:butt" id="path49" class="st5" d="M 11.08,110.4 0.74,105.64 A 1.20267,1.18943 0 0 1 0,104.42 v -1.64 a 1.21846,1.20504 0 0 1 0.74,-1.22 l 10.34,-4.75 c 0.55,-0.14 1.06,0.44 1.06,1.21 v 11.16 c 0,0.77 -0.51,1.36 -1.06,1.22 z"/>
+				</g>
+				<g transform="translate(26.907)" id="shape20706-15">
+					<title id="title52">Sheet.20706</title>
+					<path style="fill:url(#grad0-18);stroke:none;stroke-width:34;stroke-linecap:butt" id="path54" class="st6" d="m 0,109.33 a 1.21533,1.20194 -180 0 0 1.22,1.21 h 20.77 a 1.21533,1.20194 -180 0 0 1.21,-1.21 V 91.69 a 1.21533,1.20194 -180 0 0 -1.21,-1.2 H 1.22 A 1.21533,1.20194 -180 0 0 0,91.69 Z"/>
+				</g>
+				<g transform="translate(33.9968,-4.61098)" id="shape20707-19">
+					<title id="title57">Sheet.20707</title>
+					<path style="fill:#c3f1ff;stroke:none;stroke-width:34;stroke-linecap:butt" id="path59" class="st7" d="m 0,105.2 v -4.31 a 1.20583,1.19255 0 0 1 1.81,-1.03 l 3.79,2.15 3.77,2.15 a 1.20899,1.19567 0 0 1 0,2.07 l -3.77,2.15 -3.79,2.16 A 1.20583,1.19255 0 0 1 0,109.5 Z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

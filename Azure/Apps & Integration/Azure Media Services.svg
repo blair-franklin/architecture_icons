@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg87" version="1.1" class="st8" xml:space="preserve" viewBox="-0.1657485962 7.629394531e-06 57.02107239 57.02107239" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata91">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#5ea0ef;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:url(#grad0-14);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:#c3f1ff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st6 {fill:url(#grad0-24);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st7 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st8 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.4880521,0.67201949)" y2="155.94324" x2="30.093033" y1="155.94324" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#005ba1" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#004e8f" offset="0.365"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#003067" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.4848475,0.67346984)" y2="156.42868" x2="29.599" y1="156.42868" x1="0" id="grad0-14">
+			<stop id="stop11" stop-opacity="1" stop-color="#005ba1" offset="0"/>
+			<stop id="stop13" stop-opacity="1" stop-color="#004685" offset="0.45"/>
+			<stop id="stop15" stop-opacity="1" stop-color="#003067" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.7582229,1.3188734)" y2="75.458343" x2="19.334684" y1="75.458343" x1="0" id="grad0-24">
+			<stop id="stop18" stop-opacity="1" stop-color="#50e6ff" offset="0.26"/>
+			<stop id="stop20" stop-opacity="1" stop-color="#79eaff" offset="0.42"/>
+			<stop id="stop22" stop-opacity="1" stop-color="#99edff" offset="0.58"/>
+			<stop id="stop24" stop-opacity="1" stop-color="#b0efff" offset="0.735"/>
+			<stop id="stop26" stop-opacity="1" stop-color="#bef1ff" offset="0.875"/>
+			<stop id="stop28" stop-opacity="1" stop-color="#c3f1ff" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.000281,-33.997496)" id="g85">
+		<title id="title32">Page-1</title>
+		<g transform="translate(34,-34.0786)" id="group22146-1">
+			<title id="title34">Azure Media Services.22146</title>
+			<g id="group22147-2">
+				<title id="title36">Sheet.22147</title>
+				<g transform="translate(8.14951,-36.7208)" id="shape22148-3">
+					<title id="title38">Sheet.22148</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path40" class="st1" d="m 20.92,116.87 14.06,8.15 9.8,-5.7 A 28.2645,28.485 -180 0 0 0,113.3 a 32.209,32.4603 0 0 1 20.92,3.57 z"/>
+				</g>
+				<g transform="translate(36.0539,-14.4142)" id="shape22149-7">
+					<title id="title43">Sheet.22149</title>
+					<path style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt" id="path45" class="st2" d="m 6.89,102.72 -0.22,19.54 10.18,2.76 A 28.2645,28.485 -180 0 0 0,83.58 33.5689,33.8308 0 0 1 6.89,102.72 Z"/>
+				</g>
+				<g transform="translate(28.2902)" id="shape22150-9">
+					<title id="title48">Sheet.22150</title>
+					<path style="fill:#5ea0ef;stroke:none;stroke-width:34;stroke-linecap:butt" id="path50" class="st3" d="M 14.63,105.16 0,113.68 0.23,125.02 A 28.2902,28.5109 -180 0 0 28.4,96.51 27.1072,27.3186 -180 0 0 27.48,89.74 30.7752,31.0153 0 0 1 14.63,105.16 Z"/>
+				</g>
+				<g transform="translate(3.93812,-0.186853)" id="shape22151-11">
+					<title id="title53">Sheet.22151</title>
+					<path style="fill:url(#grad0-14);stroke:none;stroke-width:34;stroke-linecap:butt" id="path55" class="st4" d="M 24.35,113.87 9.71,105.35 0,111.22 a 28.2259,28.4461 -180 0 0 43.95,6.09 31.8522,32.1007 0 0 1 -19.6,-3.44 z"/>
+				</g>
+				<g transform="translate(0,-0.894206)" id="shape22152-15">
+					<title id="title58">Sheet.22152</title>
+					<path style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt" id="path60" class="st2" d="M 13.64,106.06 13.86,85.85 3.84,83.19 A 28.1102,28.3295 -180 0 0 0,97.48 28.4413,28.6632 -180 0 0 21.01,125.02 32.762,33.0176 0 0 1 13.64,106.06 Z"/>
+				</g>
+				<g transform="translate(0,-20.9166)" id="shape22153-17">
+					<title id="title63">Sheet.22153</title>
+					<path style="fill:#5ea0ef;stroke:none;stroke-width:34;stroke-linecap:butt" id="path65" class="st3" d="m 14.15,108.76 14.14,-8.24 A 34.0093,34.2746 -180 0 0 9.19,96.48 28.1552,28.3748 -180 0 0 0,117.51 a 28.9749,29.201 -180 0 0 1.01,7.51 32.9517,33.2087 0 0 1 13.14,-16.26 z"/>
+				</g>
+				<g transform="translate(13.6372,-11.3396)" id="shape22154-19">
+					<title id="title68">Sheet.22154</title>
+					<path style="fill:#c3f1ff;stroke:none;stroke-width:34;stroke-linecap:butt" id="path70" class="st5" d="M 29.29,116.5 V 99.46 L 14.64,90.94 0,99.46 v 17.04 l 14.64,8.52 z"/>
+				</g>
+				<g transform="translate(13.6372,-11.3396)" id="shape22155-21">
+					<title id="title73">Sheet.22155</title>
+					<path style="fill:url(#grad0-24);stroke:none;stroke-width:34;stroke-linecap:butt" id="path75" class="st6" d="m 14.66,108.16 v 16.86 L 0,116.5 V 99.52 Z"/>
+				</g>
+				<g transform="translate(28.2806,-11.3396)" id="shape22156-25">
+					<title id="title78">Sheet.22156</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:34;stroke-linecap:butt" id="path80" class="st7" d="m 0,108.16 v 16.86 L 14.66,116.5 V 99.52 Z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg37" version="1.1" class="st4" xml:space="preserve" viewBox="-2.834999084 -0.0002746582031 56.68999863 56.68999863" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata43">image/svg+xml</metadata><defs id="defs41"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#59b4d9;stroke:none;stroke-linecap:butt;stroke-width:25.5}
+		.st2 {fill:#ffffff;fill-opacity:0.8;stroke:none;stroke-linecap:butt;stroke-width:25.5}
+		.st3 {fill:#804998;stroke:none;stroke-linecap:butt;stroke-width:25.5}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-25.5,-25.504572)" id="g35">
+		<title id="title4">Page-1</title>
+		<g transform="translate(25.5,-34.0157)" id="group22265-1">
+			<title id="title6">Azure Cosmos DB Notification.22265</title>
+			<g id="group22266-2">
+				<title id="title8"> E-Icons/COMMON24x24/Notificati</title>
+				<g id="group22267-3">
+					<title id="title10">Sheet.22267</title>
+					<g id="shape22268-4">
+						<title id="title12">Sheet.22268</title>
+						<path style="fill:#59b4d9;stroke:none;stroke-width:25.5;stroke-linecap:butt" id="path14" class="st1" d="M 48.7,67.23 43.14,61.78 40.82,59.52 H 0 v 56.69 H 51.02 V 69.49 Z"/>
+					</g>
+					<g transform="translate(2.31926,-2.26772)" id="shape22269-6">
+						<title id="title17">Sheet.22269</title>
+						<path style="fill:#ffffff;fill-opacity:0.8;stroke:none;stroke-width:25.5;stroke-linecap:butt" id="path19" class="st2" d="M 38.27,64.05 H 0 v 52.16 H 46.39 V 71.99 h -8.12 z"/>
+					</g>
+					<g transform="translate(9.85684,-10.9984)" id="shape22270-8">
+						<title id="title22">Sheet.22270</title>
+						<path style="fill:#59b4d9;stroke:none;stroke-width:25.5;stroke-linecap:butt" id="path24" class="st1" d="m 20.06,114.96 a 1.28848,1.25984 0 0 1 -1.27,1.25 H 1.28 A 1.28848,1.25984 0 0 1 0,114.96 1.28848,1.25984 0 0 1 1.28,113.71 h 17.51 a 1.28848,1.25984 0 0 1 1.27,1.25 z m 11.71,-8.5 A 1.28848,1.25984 0 0 1 30.5,107.7 H 1.28 A 1.28848,1.25984 0 0 1 0,106.46 1.28848,1.25984 0 0 1 1.28,105.21 h 29.1 c 0.81,0 1.39,0.57 1.39,1.25 z"/>
+					</g>
+					<g transform="translate(14.4953,-27.4394)" id="shape22271-10">
+						<title id="title27">Sheet.22271</title>
+						<path style="fill:#804998;stroke:none;stroke-width:25.5;stroke-linecap:butt" id="path29" class="st3" d="m 10.67,111.45 c 0.11,0 0.11,0 0.35,0.11 l 6.26,4.54 -2.44,-7.37 c 0,-0.12 0,-0.46 0.12,-0.57 l 6.26,-4.54 h -7.65 a 0.698998,0.683465 0 0 1 -0.579814,-0.45354 L 10.67,95.91 8.23,103.28 c 0,0.12 -0.34,0.46 -0.58,0.46 H 0 l 6.26,4.53 c 0.12,0.12 0.35,0.46 0.12,0.57 l -2.44,7.37 6.26,-4.54 c 0.12,-0.22 0.35,-0.22 0.47,-0.22 z"/>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

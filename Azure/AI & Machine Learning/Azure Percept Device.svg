@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg70" version="1.1" class="st6" xml:space="preserve" viewBox="-0.0001249313354 -5.667691231 56.69578171 56.69578171" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata74">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st2 {fill:url(#grad0-7);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st3 {fill:url(#grad0-11);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st4 {fill:#f2f2f2;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st5 {fill:url(#grad0-17);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.2710178,0.78677105)" y2="70.117482" x2="36.52978" y1="70.117482" x1="-0.0038410162" id="grad0-7">
+			<stop id="stop4" stop-opacity="1" stop-color="#d2ebff" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#f0fffd" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.81448072,1.2277762)" y2="38.557517" x2="29.779566" y1="38.557517" x1="-0.0059940032" id="grad0-11">
+			<stop id="stop9" stop-opacity="1" stop-color="#0078d4" offset="0"/>
+			<stop id="stop11" stop-opacity="1" stop-color="#1c84dc" offset="0.17"/>
+			<stop id="stop13" stop-opacity="1" stop-color="#3990e4" offset="0.38"/>
+			<stop id="stop15" stop-opacity="1" stop-color="#4d99ea" offset="0.59"/>
+			<stop id="stop17" stop-opacity="1" stop-color="#5a9eee" offset="0.8"/>
+			<stop id="stop19" stop-opacity="1" stop-color="#5ea0ef" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.81838868,1.2219133)" y2="44.610367" x2="24.059473" y1="44.610367" x1="-0.0011547081" id="grad0-17">
+			<stop id="stop22" stop-opacity="1" stop-color="#d2ebff" offset="0"/>
+			<stop id="stop24" stop-opacity="1" stop-color="#f0fffd" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-5.6694121,-4.5339)" id="g68">
+		<title id="title28">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group21239-1">
+			<title id="title30">Azure Percept Device.21239</title>
+			<g transform="translate(0,-11.5804)" id="shape21240-2">
+				<title id="title32">rect25</title>
+				<path style="fill:#0078d4;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path34" class="st1" d="m 0,82.2 a 1.88981,1.70723 -180 0 0 1.89,1.71 H 50.65 A 1.88981,1.70723 -180 0 0 52.54,82.2 V 51.84 A 1.88981,1.70723 -180 0 0 50.65,50.13 H 1.89 A 1.88981,1.70723 -180 0 0 0,51.84 Z"/>
+			</g>
+			<g transform="translate(3.05512,-14.255)" id="shape21241-4">
+				<title id="title37">rect27</title>
+				<path style="fill:url(#grad0-7);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path39" class="st2" d="m 0,83.05 a 0.944904,0.853614 -180 0 0 0.944882,0.853595 L 45.48,83.91 a 0.944904,0.853614 -180 0 0 0.944882,-0.853595 L 46.43,56.02 A 0.944904,0.853614 -180 0 0 45.485118,55.166405 L 0.94,55.17 a 0.944904,0.853614 -180 0 0 -0.944882,0.853595 z"/>
+			</g>
+			<g transform="translate(32.4409)" id="shape21242-8">
+				<title id="title42">rect29</title>
+				<path style="fill:url(#grad0-11);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path44" class="st3" d="m 0,83.05 a 0.944904,0.853614 -180 0 0 0.944882,0.853595 L 23.31,83.91 a 0.944904,0.853614 -180 0 0 0.944882,-0.853595 L 24.25,48.2 A 0.944904,0.853614 -180 0 0 23.305118,47.346405 L 0.94,47.34 a 0.944904,0.853614 -180 0 0 -0.944882,0.853595 z"/>
+			</g>
+			<g transform="translate(41.7953,-34.6559)" id="shape21243-12">
+				<title id="title47">rect31</title>
+				<path style="fill:#f2f2f2;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path49" class="st4" d="m 0,83.59 a 0.346465,0.312992 -180 0 0 0.346457,0.312985 L 5.23,83.91 A 0.346465,0.312992 -180 0 0 5.576457,83.597015 L 5.57,83.54 A 0.346465,0.312992 -180 0 0 5.223543,83.227015 L 0.35,83.22 a 0.346465,0.312992 -180 0 0 -0.346457,0.312985 z"/>
+			</g>
+			<g transform="translate(34.7402,-4.09726)" id="shape21244-14">
+				<title id="title52">rect33</title>
+				<path style="fill:url(#grad0-17);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path54" class="st5" d="m 0,83.51 a 0.440955,0.398353 -180 0 0 0.440945,0.398344 L 19.24,83.91 a 0.440955,0.398353 -180 0 0 0.440945,-0.398344 L 19.69,54.91 A 0.440955,0.398353 -180 0 0 19.249055,54.511656 L 0.44,54.51 a 0.440955,0.398353 -180 0 0 -0.440945,0.398344 z"/>
+			</g>
+			<g transform="translate(23.5591,-43.6187)" id="shape21245-18">
+				<title id="title57">rect35</title>
+				<path style="fill:#f2f2f2;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path59" class="st4" d="m 0,83.59 a 0.346465,0.312992 -180 0 0 0.346457,0.312985 L 5.23,83.91 A 0.346465,0.312992 -180 0 0 5.576457,83.597015 L 5.57,83.54 A 0.346465,0.312992 -180 0 0 5.223543,83.227015 L 0.35,83.22 a 0.346465,0.312992 -180 0 0 -0.346457,0.312985 z"/>
+			</g>
+			<g transform="translate(43.2126,-0.796688)" id="shape21246-20">
+				<title id="title62">rect37</title>
+				<path style="fill:#f2f2f2;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path64" class="st4" d="m 0,83.34 a 0.629936,0.569076 -180 0 0 0.629921,0.569063 L 2.08,83.91 A 0.629936,0.569076 -180 0 0 2.709921,83.340937 L 2.71,82.4 A 0.629936,0.569076 -180 0 0 2.080079,81.830937 L 0.63,81.83 A 0.629936,0.569076 -180 0 0 7.9e-5,82.399063 Z"/>
+			</g>
+		</g>
+	</g>
+</svg>

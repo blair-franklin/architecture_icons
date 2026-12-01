@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-1.418439186 0 56.69762802 56.69762802" xml:space="preserve" class="st5" version="1.1" id="svg39" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" preserveAspectRatio="xMidYMid meet"><metadata id="metadata45">image/svg+xml</metadata><defs id="defs43"/>
+	<style type="text/css" id="style2">
+	
+		.st1 {fill:#b796f9;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#005ba1;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:#5ea0ef;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g id="g37" transform="translate(-34.000611,-33.9967)">
+		<title id="title4">Page-1</title>
+		<g id="group17409-1" transform="translate(34,-34.0157)">
+			<title id="title6">App Metric.17409</title>
+			<g id="group17410-2">
+				<title id="title8">Sheet.17410</title>
+				<g id="shape17411-3" transform="translate(2.1893,-23.6476)">
+					<title id="title10">Sheet.17411</title>
+					<path d="M 45.38,91.66 30.97,117.01 15.74,101.66 0,121.78 3.72,124.64 16.16,108.74 32,124.71 49.48,93.96 Z" class="st1" id="path12" style="fill:#b796f9;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17412-5" transform="translate(14.8518)">
+					<title id="title15">Sheet.17412</title>
+					<path d="m 0,123.7 a 1.02242,1.01048 -180 0 0 1.02,1.01 H 8.28 A 1.02242,1.01048 -180 0 0 9.31,123.7 V 98.65 A 1.02242,1.01048 -180 0 0 8.28,97.64 H 1.02 A 1.02242,1.01048 -180 0 0 0,98.65 Z" class="st2" id="path17" style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17413-7" transform="translate(29.7001)">
+					<title id="title20">Sheet.17413</title>
+					<path d="m 0,123.7 a 1.02242,1.01048 -180 0 0 1.02,1.01 H 8.28 A 1.02242,1.01048 -180 0 0 9.31,123.7 V 108.02 A 1.02242,1.01048 -180 0 0 8.28,107.01 H 1.02 A 1.02242,1.01048 -180 0 0 0,108.02 Z" class="st3" id="path22" style="fill:#005ba1;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17414-9" transform="translate(44.5519)">
+					<title id="title25">Sheet.17414</title>
+					<path d="m 0,123.7 a 1.02242,1.01048 -180 0 0 1.02,1.01 H 8.28 A 1.02242,1.01048 -180 0 0 9.31,123.7 V 89.59 A 1.02242,1.01048 -180 0 0 8.28,88.58 H 1.02 A 1.02242,1.01048 -180 0 0 0,89.59 Z" class="st3" id="path27" style="fill:#005ba1;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="shape17415-11">
+					<title id="title30">Sheet.17415</title>
+					<path d="m 0,123.7 a 1.02242,1.01048 -180 0 0 1.02,1.01 H 8.28 A 1.02242,1.01048 -180 0 0 9.31,123.7 V 108.02 A 1.02242,1.01048 -180 0 0 8.28,107.01 H 1.02 A 1.02242,1.01048 -180 0 0 0,108.02 Z" class="st4" id="path32" style="fill:#5ea0ef;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

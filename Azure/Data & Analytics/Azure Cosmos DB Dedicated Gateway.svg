@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg43" version="1.1" class="st6" xml:space="preserve" viewBox="-0.0005416870117 -0.0006313323975 56.69560623 56.69560623" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata47">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#c6c6c6;stroke:none;stroke-linecap:butt;stroke-width:33.1432}
+		.st2 {fill:url(#grad0-7)}
+		.st3 {stroke:none;stroke-linecap:butt;stroke-width:33.1432}
+		.st4 {fill:#50e6ff}
+		.st5 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:33.1432}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.3020283,0.76803247)" y2="123.23079" x2="38.590213" y1="123.23079" x1="0.55768108" id="grad0-7">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="0.5"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#005ba1" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-33.142237,-33.140857)" id="g41">
+		<title id="title12">Page-1</title>
+		<g transform="translate(33.1432,-34.0157)" id="group22297-1">
+			<title id="title14">Azure Cosmos DB Dedicated Gateway.22297</title>
+			<g id="shape22298-2">
+				<title id="title16">path4</title>
+				<path style="fill:#c6c6c6;stroke:none;stroke-width:33.14319992;stroke-linecap:butt" id="path18" class="st1" d="m 31.43,115.47 h -0.27 a 0.371666,0.379935 0 0 1 -0.368515,-0.37672 L 30.8,106.21 a 25.5662,26.135 0 0 1 -5.38,0 v 8.88 a 0.368517,0.376715 0 0 1 -0.368526,0.37672 L 20.66,115.47 a 0.368517,0.376715 -180 0 0 -0.393715,0.34774 0.359067,0.367055 -180 0 0 0.125989,0.32197 L 27.83,123.74 a 0.365367,0.373495 -180 0 0 0.519703,0 L 35.79,116.14 a 0.365367,0.373495 -180 0 0 -0.267733,-0.64396 z M 17.66,102.54 a 25.0024,25.5586 0 0 1 -5.23,-3.26 v 7.15 a 0.557499,0.569902 0 0 1 -0.557499,0.5699 L 8.25,107 A 0.368517,0.376715 0 0 1 7.881484,106.62329 L 7.88,102.29 a 0.368517,0.376715 -180 0 0 -0.365367,-0.37672 0.359067,0.367055 -180 0 0 -0.264576,0.10947 L 0.16,109.27 a 0.560649,0.573122 -180 0 0 0,0.80495 L 7.25,117.33 a 0.368517,0.376715 -180 0 0 0.519703,0 0.371666,0.379935 -180 0 0 0.11024,-0.27045 L 7.88,112.73 a 0.368517,0.376715 0 0 1 0.368516,-0.37671 L 17.1,112.35 a 0.557499,0.569902 -180 0 0 0.560649,-0.56346 L 17.66,107 Z m 38.87,6.73 -7.09,-7.25 a 0.368517,0.376715 -180 0 0 -0.522851,0 0.355918,0.363836 -180 0 0 -0.10708,0.26725 L 48.81,106.63 a 0.368517,0.376715 0 0 1 -0.368515,0.37672 L 44.82,107.01 a 0.55435,0.566682 0 0 1 -0.560649,-0.56346 L 44.26,98.88 c -0.19,0.16 -0.37,0.34 -0.56,0.49 a 25.3678,25.9321 0 0 1 -4.67,2.92 v 9.49 a 0.557499,0.569902 -180 0 0 0.557502,0.5699 L 48.44,112.35 a 0.368517,0.376715 0 0 1 0.368518,0.37671 L 48.81,117.08 a 0.368517,0.376715 -180 0 0 0.629941,0.26725 L 56.53,110.09 a 0.55435,0.566682 -180 0 0 0,-0.80495 z"/>
+			</g>
+			<g transform="translate(2.86081,-15.7268)" id="shape22299-4">
+				<title id="title21">path6</title>
+				<path style="fill:url(#grad0-7)" id="path23" class="st2" d="M 48.1,105.8 31.12,95.91 a 11.3579,11.6105 -180 0 0 -10.31,0 L 2.83,106.57 c -2.83,1.69 -2.8,4.42 0.06,6.12 l 16.97,9.9 a 11.3106,11.5622 -180 0 0 10.29,0 l 17.97,-10.68 a 3.14971,3.21978 -180 0 0 -0.03,-6.1 z"/>
+				<path style="stroke:none;stroke-width:33.14319992;stroke-linecap:butt" id="path25" class="st3" d="M 48.1,105.8 31.12,95.91 a 11.3579,11.6105 -180 0 0 -10.31,0 L 2.83,106.57 c -2.83,1.69 -2.8,4.42 0.06,6.12 l 16.97,9.9 a 11.3106,11.5622 -180 0 0 10.29,0 l 17.97,-10.68 a 3.14971,3.21978 -180 0 0 -0.03,-6.1"/>
+			</g>
+			<g transform="translate(2.86081,-27.4863)" id="shape22300-9">
+				<title id="title28">path8</title>
+				<path style="fill:#50e6ff" id="path30" class="st4" d="M 48.1,105.82 31.12,95.92 A 11.339,11.5912 -180 0 0 20.81,95.9 L 2.83,106.57 c -2.83,1.69 -2.8,4.42 0.06,6.12 l 16.97,9.89 a 11.2917,11.5429 -180 0 0 10.29,0 l 17.97,-10.67 a 3.14971,3.21978 -180 0 0 -0.03,-6.09 z"/>
+				<path style="stroke:none;stroke-width:33.14319992;stroke-linecap:butt" id="path32" class="st3" d="M 48.1,105.82 31.12,95.92 A 11.339,11.5912 -180 0 0 20.81,95.9 L 2.83,106.57 c -2.83,1.69 -2.8,4.42 0.06,6.12 l 16.97,9.89 a 11.2917,11.5429 -180 0 0 10.29,0 l 17.97,-10.67 a 3.14971,3.21978 -180 0 0 -0.03,-6.09"/>
+			</g>
+			<g transform="translate(21.4959,-31.8255)" id="shape22301-12">
+				<title id="title35">path10</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:33.14319992;stroke-linecap:butt" id="path37" class="st5" d="m 9,102.45 a 0.381115,0.389594 -180 0 0 -0.192133,-0.0515 0.491355,0.502286 -180 0 0 -0.343319,0.19963 L 0.07,115.08 a 0.488206,0.499067 -180 0 0 -0.0440954,0.45077 0.494505,0.505506 -180 0 0 0.390564,0.24792 L 5.44,115.78 3.2,123.31 a 0.374816,0.383154 -180 0 0 0.195284,0.49585 0.314971,0.321978 -180 0 0 0.192133,0.0483 0.491355,0.502286 -180 0 0 0.343319,-0.19962 L 12.57,111.02 c 0.05,-0.1 0.09,-0.14 0.09,-0.24 a 0.434661,0.44433 -180 0 0 -0.4315,-0.45077 L 7.05,110.33 9.21,102.95 a 0.371666,0.379935 -180 0 0 -0.201582,-0.50229 z"/>
+			</g>
+		</g>
+	</g>
+</svg>

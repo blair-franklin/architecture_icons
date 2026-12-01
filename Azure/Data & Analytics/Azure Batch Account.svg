@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg56" version="1.1" class="st6" xml:space="preserve" viewBox="-8.773803711e-05 -0.001103878021 56.69239807 56.69239807" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata62">image/svg+xml</metadata><defs id="defs60"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#59b4d9;stroke:none;stroke-linecap:butt;stroke-width:0.0826977}
+		.st2 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.0826977}
+		.st3 {fill:#57a300;stroke:none;stroke-linecap:butt;stroke-width:0.0826977}
+		.st4 {fill:#3999c6;stroke:none;stroke-linecap:butt;stroke-width:0.0826977}
+		.st5 {fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-linecap:butt;stroke-width:0.0826977}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-5.6693772,-5.6741)" id="g54">
+		<title id="title4">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group22338-1">
+			<title id="title6">Azure Batch Account.22338</title>
+			<g transform="translate(0,-25.07)" id="shape22339-2">
+				<title id="title8">path7</title>
+				<path style="fill:#59b4d9;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path10" class="st1" d="M 26.49,72.64 H 0 v 22.29 c 0,0.35 0.13,0.7 0.36,0.96 L 0.35,95.9 c 0.04,0.03 0.08,0.08 0.12,0.1 0.24,0.23 0.55,0.38 0.93,0.38 h 27.53 c 0.7,0 1.4,-0.6 1.4,-1.46 V 72.64 Z"/>
+			</g>
+			<g transform="translate(5.81726,-30.1538)" id="shape22340-4">
+				<title id="title13">path9</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path15" class="st2" d="m 0,82.69 h 18.93 v 1.82 H 0 Z m 0,5.93 h 18.93 v 1.82 H 0 Z m 0,5.94 h 18.93 v 1.82 H 0 Z"/>
+			</g>
+			<g transform="translate(32.5422,-24.9432)" id="shape22341-6">
+				<title id="title18">path11</title>
+				<path style="fill:#57a300;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path20" class="st3" d="m 11.6,88.26 c 0,0 1.4,-10.78 -8.12,-12.84 0,0 -0.81,-0.12 -1.86,-0.12 C 0.46,75.3 0,75.66 0,75.66 v 4.37 c 0,0 0.34,-0.36 1.85,-0.36 0.94,0 1.63,0.11 1.98,0.11 2.21,0.73 4.3,2.42 3.83,8.36 H 3.6 l 6.38,8.24 6.28,-8.24 H 11.6 Z"/>
+			</g>
+			<g transform="translate(38.2277,-3.49839)" id="shape22342-8">
+				<title id="title23">path13</title>
+				<path style="fill:#59b4d9;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path25" class="st1" d="m 14.06,80.63 h -0.81 v 13.8 H 0 v 1.1 c 0,0.49 0.11,0.85 0.58,0.85 h 13.71 c 0.47,0 0.81,-0.36 0.81,-0.85 V 81.48 c 0,-0.49 -0.58,-0.85 -1.04,-0.85 z"/>
+			</g>
+			<g transform="translate(41.5924)" id="shape22343-10">
+				<title id="title28">path15</title>
+				<path style="fill:#59b4d9;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path30" class="st1" d="m 14.06,80.64 h -0.81 v 13.69 c 0,0.11 -0.12,0.11 -0.12,0.11 H 0 v 1.09 c 0,0.49 0.11,0.85 0.58,0.85 h 13.48 c 0.57,0 1.04,-0.49 1.04,-1.09 v -13.8 c 0,-0.48 -0.58,-0.85 -1.04,-0.85 z"/>
+			</g>
+			<g transform="translate(0,-19.1302)" id="shape22344-12">
+				<title id="title33">path17</title>
+				<path style="fill:#3999c6;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path35" class="st4" d="m 3.84,66.7 h 26.48 v -6.43 c 0,-0.73 -0.57,-1.45 -1.4,-1.45 H 1.4 C 0.7,58.82 0,59.42 0,60.27 V 66.7 Z M 48.68,92.38 H 35.2 c -0.47,0 -0.81,0.36 -0.81,0.85 v 3.15 h 15.09 v -3.15 c 0.02,-0.49 -0.34,-0.85 -0.8,-0.85 z"/>
+			</g>
+			<g transform="translate(34.3968,-7.37727)" id="shape22345-14">
+				<title id="title38">path19</title>
+				<path style="fill:#59b4d9;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path40" class="st1" d="M 13.24,84.51 H 0 v 11.02 c 0,0.49 0.34,0.85 0.81,0.85 h 13.48 c 0.47,0 0.81,-0.36 0.81,-0.85 V 84.51 Z"/>
+			</g>
+			<g transform="translate(37.873,-15.3781)" id="shape22346-16">
+				<title id="title43">path21</title>
+				<rect style="fill:#ffffff;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="rect45" class="st2" height="1.93415" width="7.5502701" y="94.443802" x="0"/>
+			</g>
+			<g transform="translate(0.0202698,-7.66263)" id="shape22347-18">
+				<title id="title48">path23</title>
+				<path style="fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-width:0.0826977;stroke-linecap:butt" id="path50" class="st5" d="M 26.49,55.23 H 0 v 22.29 c 0,0.36 0.14,0.73 0.4,1.01 0.24,0.27 29.92,-23.3 29.92,-23.3 z m 22.99,29.56 h -15.1 v 10.96 c 0,0 -0.04,0.38 0.19,0.63 z"/>
+			</g>
+		</g>
+	</g>
+</svg>

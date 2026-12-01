@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg92" version="1.1" class="st6" xml:space="preserve" viewBox="-8.821487427e-05 -0.7071781158 54.72476196 54.72476196" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata96">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-9);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st2 {fill:url(#grad0-14);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st3 {fill:url(#grad6-19);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st4 {fill:url(#grad6-24);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st5 {fill:url(#grad1-29);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.0190915,0.98126614)" y2="64.097301" x2="34.113457" y1="64.097301" x1="2.252266" id="grad0-9">
+			<stop id="stop4" stop-opacity="1" stop-color="#028fdc" offset="0.2"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="0.51"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#0b315b" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.0264651,0.97421724)" y2="77.635705" x2="21.296116" y1="77.635705" x1="1.0329433" id="grad0-14">
+			<stop id="stop11" stop-opacity="1" stop-color="#028fdc" offset="0.04"/>
+			<stop id="stop13" stop-opacity="1" stop-color="#0078d4" offset="0.46"/>
+			<stop id="stop15" stop-opacity="1" stop-color="#0b315b" offset="1"/>
+		</linearGradient>
+		<radialGradient gradientUnits="userSpaceOnUse" fy="51.904674" fx="47.019045" gradientTransform="scale(1.0263926,0.97428606)" r="65.826662" cy="51.904674" cx="47.019045" id="grad6-19">
+			<stop id="stop18" stop-opacity="1" stop-color="#028fdc" offset="0.18"/>
+			<stop id="stop20" stop-opacity="1" stop-color="#0078d4" offset="0.41"/>
+			<stop id="stop22" stop-opacity="1" stop-color="#1a508b" offset="0.59"/>
+		</radialGradient>
+		<radialGradient gradientUnits="userSpaceOnUse" fy="41.706048" fx="44.769058" gradientTransform="scale(0.84544999,1.1828021)" r="55.68979" cy="41.706048" cx="44.769058" id="grad6-24">
+			<stop id="stop25" stop-opacity="1" stop-color="#40d9fa" offset="0.46"/>
+			<stop id="stop27" stop-opacity="1" stop-color="#0095e6" offset="0.9"/>
+		</radialGradient>
+		<radialGradient gradientUnits="userSpaceOnUse" fy="123.07444" fx="41.922348" gradientTransform="scale(1.3093255,0.76375202)" r="57.79322" cy="123.07444" cx="41.922348" id="grad1-29">
+			<stop id="stop30" stop-opacity="1" stop-color="#bdf5ff" offset="0.1"/>
+			<stop id="stop32" stop-opacity="1" stop-color="#40d9fa" offset="0.47"/>
+		</radialGradient>
+	</defs>
+	<g transform="translate(-7.6398785,-6.672243)" id="g90">
+		<title id="title36">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group21822-1">
+			<title id="title38">Onelake.21822</title>
+			<g id="group21823-2">
+				<title id="title40">Page-1</title>
+				<g id="group21824-3">
+					<title id="title42">Sheet.21824</title>
+					<g id="group21825-4">
+						<title id="title44">g7</title>
+						<g transform="translate(0,-13.4175)" id="group21826-5">
+							<title id="title46">path2</title>
+							<g id="shape21827-6">
+								<title id="title48">Sheet.21827</title>
+								<path style="fill:url(#grad0-9);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path50" class="st1" d="M 26.82,92.16 C 34.53,87.93 37.06,78.4 32.49,70.88 27.9,63.36 17.94,60.67 10.24,64.9 2.53,69.12 0,78.65 4.57,86.17 c 4.59,7.54 14.55,10.21 22.25,5.99 z"/>
+							</g>
+						</g>
+						<g transform="translate(17.9604,-34.9461)" id="group21828-10">
+							<title id="title54">path3</title>
+							<g id="shape21829-11">
+								<title id="title56">Sheet.21829</title>
+								<path style="fill:url(#grad0-14);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path58" class="st2" d="M 18.91,92.59 C 22.92,88.79 22.83,82.53 18.71,78.61 14.59,74.72 8,74.63 4.01,78.42 0,82.22 0.09,88.48 4.21,92.39 c 4.12,3.9 10.71,3.99 14.7,0.2 z"/>
+							</g>
+						</g>
+						<g transform="translate(8.43526,-3.40072)" id="group21830-15">
+							<title id="title62">path4</title>
+							<g id="shape21831-16">
+								<title id="title64">Sheet.21831</title>
+								<path style="fill:url(#grad6-19);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path66" class="st3" d="m 24.12,96.38 c 13.33,0 24.14,-10.24 24.14,-22.9 C 48.26,60.81 37.45,50.57 24.12,50.57 10.81,50.57 0,60.81 0,73.48 c 0,12.66 10.81,22.9 24.12,22.9 z"/>
+							</g>
+						</g>
+						<g transform="translate(3.99572,-6.80544)" id="group21832-20">
+							<title id="title70">path5</title>
+							<g id="shape21833-21">
+								<title id="title72">Sheet.21833</title>
+								<path style="fill:url(#grad6-24);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path74" class="st4" d="M 19.12,49.33 C 4.94,57.65 0,75.15 8.15,89.14 c 0.54,0.94 1.14,1.85 1.77,2.72 l 0.64,0.09 13.99,4.43 13.3,-8.45 C 35.64,87.99 26.37,83.01 20.32,72.09 12.73,58.43 15.86,52.12 19.12,49.33 Z"/>
+							</g>
+						</g>
+						<g transform="translate(1.1306)" id="group21834-25">
+							<title id="title78">path7</title>
+							<g id="shape21835-26">
+								<title id="title80">Sheet.21835</title>
+								<path style="fill:url(#grad1-29);stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path82" class="st5" d="m 49.77,84.94 a 24.2131,22.9915 -180 0 0 5.12,-9.47 C 52.49,68.96 42.85,67.15 37.56,72.23 33.5,76.12 29.29,79.41 26.12,80 7.79,83.42 0,69.07 1.35,62.47 A 27.8226,26.4189 -180 0 0 1.4,72.78 c 3.09,14.35 17.85,23.6 32.96,20.68 a 27.8282,26.4243 -180 0 0 12.25,-5.58 c 0,0 0.06,-0.04 0.07,-0.05 a 27.7524,26.3523 -180 0 0 3.09,-2.89 z"/>
+							</g>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

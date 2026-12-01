@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-4.248955054 0 56.687763 56.687763" xml:space="preserve" class="st4" version="1.1" id="svg44" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" preserveAspectRatio="xMidYMid meet"><metadata id="metadata48">image/svg+xml</metadata>
+	<style type="text/css" id="style2">
+	
+		.st1 {fill:#32bedd;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:url(#grad0-10);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#32bedd;stroke:none;stroke-linecap:butt;stroke-width:16.3124}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-10" x1="-2.4725556e-06" y1="103.32801" x2="13.069985" y2="103.32801" gradientTransform="scale(1.0015316,0.99847076)" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#c69aeb" stop-opacity="1" id="stop4"/>
+			<stop offset="1" stop-color="#6f4bb2" stop-opacity="1" id="stop6"/>
+		</linearGradient>
+	</defs>
+	<g id="g42" transform="translate(-34.00008,-25.5186)">
+		<title id="title10">Page-1</title>
+		<g id="group17335-1" transform="translate(34,-34.0157)">
+			<title id="title12">App Service API.17335</title>
+			<g id="group17336-2">
+				<title id="title14">Page-1</title>
+				<g id="group17337-3">
+					<title id="title16">path2</title>
+					<g id="shape17338-4">
+						<title id="title18">Sheet.17338</title>
+						<path d="M 17.73,102.99 H 6.6 A 6.59234,6.57262 0 0 1 0,96.43 V 68.02 h 6.15 v 28.41 a 0.439099,0.437786 -180 0 0 0.439099,0.437786 L 17.71,96.86 Z M 42.07,68.02 v 28.41 a 0.439099,0.437786 0 0 1 -0.463207,0.437786 L 36.57,96.86 v -0.11 a 16.4516,16.4024 -180 0 0 -16.22,-13.31 2.6889309,2.6808869 -180 0 0 -0.67,5.32 3.17908,3.16957 -180 0 0 0.67,0 11.1238,11.0906 0 0 1 0,22.13 2.68729,2.67925 -180 0 0 -0.67,5.31 2.54677,2.53916 -180 0 0 0.67,0 16.4282,16.379 -180 0 0 16.09,-13.21 h 5.16 a 6.59234,6.57262 -180 0 0 6.59,-6.56 V 68.02 Z" class="st1" id="path20" style="fill:#32bedd;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+				</g>
+				<g id="group17339-6" transform="translate(11.2936,-9.892)">
+					<title id="title24">rect4</title>
+					<g id="shape17340-7">
+						<title id="title26">Sheet.17340</title>
+						<path d="m 0,109.78 a 6.46369,6.44436 -180 0 0 6.46,6.44 h 0.17 a 6.46369,6.44436 -180 0 0 6.46,-6.44 v -0.16 A 6.46369,6.44436 -180 0 0 6.63,103.17 H 6.46 A 6.46369,6.44436 -180 0 0 0,109.62 Z" class="st2" id="path28" style="fill:url(#grad0-10);stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+				</g>
+				<g id="group17341-11" transform="translate(0,-48.1157)">
+					<title id="title32">path1747</title>
+					<g id="shape17342-12">
+						<title id="title34">Sheet.17342</title>
+						<path d="m 1.61,107.65 h 44.97 a 1.6105,1.55584 0 0 1 1.61,1.55 v 7.02 H 0 v -7.02 a 1.6105,1.55584 0 0 1 1.61,-1.55 z" class="st3" id="path36" style="fill:#32bedd;stroke:none;stroke-width:16.31240082;stroke-linecap:butt"/>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

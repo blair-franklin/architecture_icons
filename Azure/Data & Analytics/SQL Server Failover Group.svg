@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg48" version="1.1" class="st6" xml:space="preserve" viewBox="-3.603210449 -0.0001888275146 56.69929504 56.69929504" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata52">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#42e8ca;stroke:none;stroke-linecap:butt;stroke-width:28.8522}
+		.st2 {fill:url(#grad0-8);stroke:none;stroke-linecap:butt;stroke-width:28.9086}
+		.st3 {fill:#000000;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st4 {fill:#ef7100;stroke:none;stroke-linecap:butt;stroke-width:28.9086}
+		.st5 {fill:#f78d1e;stroke:none;stroke-linecap:butt;stroke-width:28.9086}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.0234559,0.97708169)" y2="82.10163" x2="40.324161" y1="82.10163" x1="-1.0847786e-16" id="grad0-8">
+			<stop id="stop4" stop-opacity="1" stop-color="#0078d4" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#5ea0ef" offset="0.82"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-28.8927,-28.905185)" id="g46">
+		<title id="title10">Page-1</title>
+		<g transform="translate(28.8927,-34.0157)" id="group21437-1">
+			<title id="title12">SQL Server Failover Group.21437</title>
+			<g id="group21438-2">
+				<title id="title14">layer1</title>
+				<g transform="translate(0.0396678,-16.0157)" id="shape21439-3">
+					<title id="title16">circle8-3</title>
+					<ellipse style="fill:#42e8ca;stroke:none;stroke-width:28.85219955;stroke-linecap:butt" id="ellipse18" class="st1" ry="20.3386" rx="20.9" cy="99.277496" cx="20.9"/>
+				</g>
+				<g transform="translate(0.0158732,-17.2993)" id="shape21440-5">
+					<title id="title21">circle8-4</title>
+					<path style="fill:url(#grad0-8);stroke:none;stroke-width:28.90859985;stroke-linecap:butt" id="path23" class="st2" d="m 20.94,80.22 a 20.9412,20.3785 0 0 0 -4.74,0.54 l 2.26,2.19 a 4.85964,4.7291 0 0 1 0,6.69 4.85964,4.7291 0 0 1 -6.87,0 L 7.13,85.3 a 20.9412,20.3785 0 0 0 -4.5,5.43 l 0.39,0.38 a 2.89782,2.81998 0 0 1 0,3.99 2.89782,2.81998 0 0 1 -2.45,0.8 20.9412,20.3785 0 0 0 -0.57,4.7 20.9412,20.3785 0 0 0 13.56,19.02 9.04577,8.80279 0 0 1 1.04,-1.23 9.04577,8.80279 0 0 1 12.79,-0.02 l 1.18,1.14 a 20.9412,20.3785 0 0 0 2.88,-1.34 L 27,113.84 a 2.09307,2.03684 0 0 1 0,-2.88 2.09307,2.03684 0 0 1 2.94,0 l -0.01,-0.02 a 1.54044,1.49906 -180 0 0 2.18,0 1.53699,1.4957 -180 0 0 0,-2.12 l 4.93,4.8 h 0.01 l -6.51,-6.34 c -3.11,-3.02 -3.11,-7.89 0,-10.91 v -0.01 c 2.95,-2.87 7.61,-3.02 10.73,-0.44 A 20.9412,20.3785 0 0 0 20.94,80.22 Z m -6.19,15.61 a 2.89782,2.81998 0 0 1 2.13,0.83 2.89782,2.81998 0 0 1 0,3.99 2.90473,2.82671 0 0 1 -4.1,0 2.90473,2.82671 0 0 1 0,-3.99 2.89782,2.81998 0 0 1 1.97,-0.83 z"/>
+				</g>
+				<g transform="translate(0,-15.933)" id="group21441-9">
+					<title id="title26">3b4c7da4-e396-46ab-8eeb-4c87ba1</title>
+					<g id="shape21442-10">
+						<title id="title28">circle27-9</title>
+						<ellipse style="fill:#000000;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="ellipse30" class="st3" ry="20.3785" rx="20.941" cy="99.237503" cx="20.941"/>
+					</g>
+				</g>
+				<g transform="translate(17.938,-3.18641)" id="shape21443-12">
+					<title id="title34">path4</title>
+					<path style="fill:#ef7100;stroke:none;stroke-width:28.90859985;stroke-linecap:butt" id="path36" class="st4" d="m 7.77,113.57 c 0,-0.52 -2.12,-0.52 -2.12,0 A 5.71966,5.56602 0 0 1 0,119.62 h 13.41 a 5.71621,5.56266 0 0 1 -5.64,-6.05 z"/>
+				</g>
+				<g transform="translate(1.3324)" id="shape21444-14">
+					<title id="title39">path6</title>
+					<path style="fill:#f78d1e;stroke:none;stroke-width:28.90859985;stroke-linecap:butt" id="path41" class="st5" d="m 38.31,64.49 a 1.97218,1.9192 0 0 1 2.79,0 l 0.09,0.09 A 28.7365,27.9646 0 0 1 0.65,104.01 1.96872,1.91584 0 0 1 0.48,101.32 l 0.09,-0.09 a 1.97218,1.9192 0 0 1 2.7,-0.1 24.7921,24.1262 -180 0 0 34.96,-34.01 1.97909,1.92593 0 0 1 0.08,-2.63 z m -4.8,55.13 H 13.13 a 1.64406,1.5999 0 0 1 -1.64,-1.6 1.64406,1.5999 0 0 1 1.64,-1.6 h 20.38 a 1.64406,1.5999 0 0 1 1.64,1.6 1.64406,1.5999 0 0 1 -1.64,1.6 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

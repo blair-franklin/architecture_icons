@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg102" version="1.1" class="st7" xml:space="preserve" viewBox="-0.5034503937 -3.814697266e-06 56.79412842 56.79412842" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata106">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#003067;stroke:none;stroke-linecap:butt;stroke-width:2.10576}
+		.st2 {fill:url(#grad0-7);stroke:none;stroke-linecap:butt;stroke-width:2.10576}
+		.st3 {fill:#83b9f9;stroke:none;stroke-linecap:butt;stroke-width:2.10576}
+		.st4 {fill:url(#grad0-13);stroke:none;stroke-linecap:butt;stroke-width:2.10576}
+		.st5 {fill:#c3f1ff;stroke:none;stroke-linecap:butt;stroke-width:2.10576}
+		.st6 {fill:url(#grad0-23);stroke:none;stroke-linecap:butt;stroke-width:2.10576}
+		.st7 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.2930798,0.77334746)" y2="107.82993" x2="16.797107" y1="107.82993" x1="0" id="grad0-7">
+			<stop id="stop4" stop-opacity="1" stop-color="#0078d4" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#5ea0ef" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.2930798,0.77334746)" y2="107.82993" x2="16.797107" y1="107.82993" x1="0" id="grad0-13">
+			<stop id="stop9" stop-opacity="1" stop-color="#0078d4" offset="0"/>
+			<stop id="stop11" stop-opacity="1" stop-color="#5ea0ef" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.2930798,0.77334746)" y2="107.82993" x2="16.797107" y1="107.82993" x1="0" id="grad0-23">
+			<stop id="stop14" stop-opacity="1" stop-color="#0078d4" offset="0"/>
+			<stop id="stop16" stop-opacity="1" stop-color="#5ea0ef" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-5.6693772,-5.669338)" id="g100">
+		<title id="title20">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group22157-1">
+			<title id="title22">Azure Managed Instance for Apache Cassandra.22157</title>
+			<g transform="translate(16.5018,-35.0641)" id="shape22158-2">
+				<title id="title24">path2</title>
+				<path style="fill:#003067;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path26" class="st1" d="m 0,86.86 1.49,-2.8 17.52,9.52 -1.49,2.8 z"/>
+			</g>
+			<g transform="translate(0,-39.6431)" id="shape22159-4">
+				<title id="title29">path4-9</title>
+				<path style="fill:url(#grad0-7);stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path31" class="st2" d="M 21.72,92.16 V 83.39 H 0 v 8.77 c 0,2.32 4.86,4.22 10.86,4.22 6,0 10.86,-1.89 10.86,-4.22 z"/>
+			</g>
+			<g transform="translate(0.00321771,-48.2752)" id="shape22160-8">
+				<title id="title34">ellipse6</title>
+				<ellipse style="fill:#83b9f9;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse36" class="st3" ry="4.2088599" rx="10.8618" cy="92.169098" cx="10.8618"/>
+			</g>
+			<g transform="translate(29.0688,-25.3019)" id="shape22161-10">
+				<title id="title39">path8</title>
+				<path style="fill:url(#grad0-13);stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path41" class="st4" d="M 21.72,92.16 V 83.39 H 0 v 8.77 c 0,2.32 4.86,4.22 10.86,4.22 6,0 10.86,-1.89 10.86,-4.22 z"/>
+			</g>
+			<g transform="translate(29.0688,-33.9404)" id="shape22162-14">
+				<title id="title44">ellipse10</title>
+				<ellipse style="fill:#83b9f9;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse46" class="st3" ry="4.2088599" rx="10.8618" cy="92.169098" cx="10.8618"/>
+			</g>
+			<g transform="translate(9.29814,-18.1117)" id="shape22163-16">
+				<title id="title49">path12</title>
+				<rect style="fill:#003067;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="rect51" class="st1" height="25.857201" width="3.1530001" y="70.520798" x="0"/>
+			</g>
+			<g transform="translate(7.28086,-42.9102)" id="shape22164-18">
+				<title id="title54">circle14</title>
+				<ellipse style="fill:#c3f1ff;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse56" class="st5" ry="3.7574401" rx="3.72247" cy="92.620499" cx="3.72247"/>
+			</g>
+			<g transform="translate(0,-11.6361)" id="shape22165-20">
+				<title id="title59">path16</title>
+				<path style="fill:url(#grad0-23);stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path61" class="st6" d="M 21.72,92.16 V 83.39 H 0 v 8.77 c 0,2.32 4.86,4.22 10.86,4.22 6,0 10.86,-1.89 10.86,-4.22 z"/>
+			</g>
+			<g transform="translate(0.00321771,-20.2779)" id="shape22166-24">
+				<title id="title64">ellipse18</title>
+				<ellipse style="fill:#83b9f9;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse66" class="st3" ry="4.2088599" rx="10.8618" cy="92.169098" cx="10.8618"/>
+			</g>
+			<g transform="translate(11.7755,-17.7577)" id="shape22167-26">
+				<title id="title69">path20</title>
+				<path style="fill:#003067;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path71" class="st1" d="M 0,93.52 28.14,79.59 29.53,82.45 1.39,96.38 Z"/>
+			</g>
+			<g transform="translate(7.12321,-14.9746)" id="shape22168-28">
+				<title id="title74">circle22</title>
+				<ellipse style="fill:#c3f1ff;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse76" class="st5" ry="3.7574401" rx="3.72247" cy="92.620499" cx="3.72247"/>
+			</g>
+			<g transform="translate(36.2145,-29.2347)" id="shape22169-30">
+				<title id="title79">circle24</title>
+				<ellipse style="fill:#c3f1ff;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse81" class="st5" ry="3.7574401" rx="3.72247" cy="92.620499" cx="3.72247"/>
+			</g>
+			<g transform="translate(29.5932)" id="shape22170-32">
+				<title id="title84">path26</title>
+				<path style="fill:#003067;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path86" class="st1" d="M 24.57,89.21 A 0.820424,0.828132 -180 0 0 24.248265,88.609199 54.6949,55.2088 -180 0 0 19.42,84.34 11.4634,11.5711 -180 0 0 10.93,82.05 17.7437,17.9104 -180 0 0 0.19,88.76 0.720686,0.727457 -180 0 0 0.003394,89.21466 0.836511,0.844369 -180 0 0 0.325129,89.818709 55.7213,56.2447 -180 0 0 5.17,94.09 a 11.4795,11.5873 -180 0 0 8.48,2.29 17.7501,17.9169 -180 0 0 10.75,-6.71 0.736773,0.743695 -180 0 0 0.189824,-0.457909 z"/>
+			</g>
+			<g transform="translate(36.0504,-1.16913)" id="shape22171-34">
+				<title id="title89">circle28</title>
+				<ellipse style="fill:#c3f1ff;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="ellipse91" class="st5" ry="5.9950199" rx="5.93923" cy="90.382896" cx="5.93923"/>
+			</g>
+			<g transform="translate(27.2445,-4.74039)" id="shape22172-36">
+				<title id="title94">path30</title>
+				<path style="fill:#003067;stroke:none;stroke-width:2.1057601;stroke-linecap:butt" id="path96" class="st1" d="m 14.77,90.63 a 2.81518,2.84163 -180 0 0 -0.46,0.1 1.72772,1.74395 0 0 1 0.32,0.94 1.7985,1.81539 0 0 1 -1.8,1.82 1.76311,1.77967 0 0 1 -1.18,-0.47 3.16909,3.19886 -180 0 0 -0.2,0.97 3.33961,3.37098 -180 1 0 3.34,-3.37 z m 13.32,-3.27 a 21.1766,21.3755 -180 0 0 -6.21,-3.99 l 1.41,-2.52 a 1.47355,1.48739 -180 0 0 0.14,-1.11 1.41885,1.43218 -180 0 0 -2.59,-0.34 l -1.72,3.09 a 18.5384,18.7125 -180 0 0 -2.94,-0.46 v -3.17 a 1.42207,1.43543 -180 0 0 -2.84,0 v 3.16 a 18.9148,19.0925 -180 0 0 -3.01,0.47 L 8.61,79.4 A 1.42207,1.43543 -180 0 0 6.68,78.89 1.44781,1.46141 -180 0 0 6.16,80.83 l 1.41,2.52 a 21.1766,21.3755 -180 0 0 -6.21,4 C 0,88.59 2,90.6 3.37,89.38 a 16.6755,16.8322 0 0 1 22.73,0 c 1.34,1.25 3.35,-0.77 1.99,-2.02 z"/>
+			</g>
+		</g>
+	</g>
+</svg>

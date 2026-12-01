@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Cloud Resource Manager" preserveAspectRatio="xMidYMid meet">
+<title>Cloud Resource Manager — custom architecture symbol, not official Google artwork</title>
+<rect x="2" y="2" width="44" height="44" rx="10" fill="#ffffff" stroke="#EA4335" stroke-opacity=".32" stroke-width="1"/>
+<g fill="none" stroke="#EA4335" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="19" y="8" width="10" height="9" rx="2"/><rect x="7" y="30" width="12" height="9" rx="2"/><rect x="29" y="30" width="12" height="9" rx="2"/><path d="M24 17v7H13v6m11-6h11v6"/></g>
+</svg>

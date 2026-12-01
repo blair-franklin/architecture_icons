@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg50" version="1.1" class="st6" xml:space="preserve" viewBox="-0.0004444122314 1.14440918e-05 56.69300079 56.69300079" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata54">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:url(#grad0-8);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#5ea0ef;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:#005ba1;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" y2="75.718897" x2="48.9902" y1="75.718897" x1="0" id="grad0-8">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.000441,-33.999997)" id="g48">
+		<title id="title10">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group20850-1">
+			<title id="title12">Cognitive Services Vision.20850</title>
+			<g id="group20851-2">
+				<title id="title14">Sheet.20851</title>
+				<g id="shape20852-3">
+					<title id="title16">Sheet.20852</title>
+					<circle style="fill:#0078d4;stroke:none;stroke-width:34;stroke-linecap:butt" r="28.3465" id="ellipse18" class="st1" cy="96.362198" cx="28.3465"/>
+				</g>
+				<g transform="translate(3.85138,-3.30854)" id="shape20853-5">
+					<title id="title21">Sheet.20853</title>
+					<circle style="fill:url(#grad0-8);stroke:none;stroke-width:34;stroke-linecap:butt" r="24.4951" id="ellipse23" class="st2" cy="100.214" cx="24.4951"/>
+				</g>
+				<g transform="translate(8.34861,-8.21389)" id="shape20854-9">
+					<title id="title26">Sheet.20854</title>
+					<circle style="fill:#5ea0ef;stroke:none;stroke-width:34;stroke-linecap:butt" r="19.997801" id="ellipse28" class="st3" cy="104.711" cx="19.997801"/>
+				</g>
+				<g transform="translate(15.0529,-14.7834)" id="shape20855-11">
+					<title id="title31">Sheet.20855</title>
+					<circle style="fill:#005ba1;stroke:none;stroke-width:34;stroke-linecap:butt" r="13.2936" id="ellipse33" class="st4" cy="111.415" cx="13.2936"/>
+				</g>
+				<g transform="translate(19.978,-28.9804)" id="shape20856-13">
+					<title id="title36">Sheet.20856</title>
+					<circle style="fill:#ffffff;stroke:none;stroke-width:34;stroke-linecap:butt" r="3.99402" id="ellipse38" class="st5" cy="120.715" cx="3.99402"/>
+				</g>
+				<g transform="translate(26.5753,-26.1711)" id="shape20857-15">
+					<title id="title41">Sheet.20857</title>
+					<circle style="fill:#ffffff;stroke:none;stroke-width:34;stroke-linecap:butt" r="1.77116" id="ellipse43" class="st5" cy="122.938" cx="1.77116"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

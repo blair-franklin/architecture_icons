@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg100" version="1.1" class="st5" xml:space="preserve" viewBox="-0.0004425048828 0 56.69290161 56.69290161" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata104">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:url(#grad0-10);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:url(#grad0-14);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:none;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.54029051,1.8508561)" y2="50.074124" x2="17.305505" y1="50.074124" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#712575" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#9a2884" offset="0.09"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#bf2c92" offset="0.18"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#da2e9c" offset="0.27"/>
+			<stop id="stop12" stop-opacity="1" stop-color="#eb30a2" offset="0.34"/>
+			<stop id="stop14" stop-opacity="1" stop-color="#f131a5" offset="0.4"/>
+			<stop id="stop16" stop-opacity="1" stop-color="#ec30a3" offset="0.5"/>
+			<stop id="stop18" stop-opacity="1" stop-color="#df2f9e" offset="0.61"/>
+			<stop id="stop20" stop-opacity="1" stop-color="#c92d96" offset="0.72"/>
+			<stop id="stop22" stop-opacity="1" stop-color="#aa2a8a" offset="0.83"/>
+			<stop id="stop24" stop-opacity="1" stop-color="#83267c" offset="0.95"/>
+			<stop id="stop26" stop-opacity="1" stop-color="#712575" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.8563908,1.1676912)" y2="90.803117" x2="15.99738" y1="90.803117" x1="0" id="grad0-10">
+			<stop id="stop29" stop-opacity="1" stop-color="#da7ed0" offset="0"/>
+			<stop id="stop31" stop-opacity="1" stop-color="#b17bd5" offset="0.08"/>
+			<stop id="stop33" stop-opacity="1" stop-color="#8778db" offset="0.19"/>
+			<stop id="stop35" stop-opacity="1" stop-color="#6276e1" offset="0.3"/>
+			<stop id="stop37" stop-opacity="1" stop-color="#4574e5" offset="0.41"/>
+			<stop id="stop39" stop-opacity="1" stop-color="#2e72e8" offset="0.54"/>
+			<stop id="stop41" stop-opacity="1" stop-color="#1d71eb" offset="0.67"/>
+			<stop id="stop43" stop-opacity="1" stop-color="#1471ec" offset="0.81"/>
+			<stop id="stop45" stop-opacity="1" stop-color="#1171ed" offset="1"/>
+		</linearGradient>
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.79712202,1.2545131)" y2="62.223345" x2="37.422125" y1="62.223345" x1="0.23638114" id="grad0-14">
+			<stop id="stop48" stop-opacity="1" stop-color="#da7ed0" offset="0"/>
+			<stop id="stop50" stop-opacity="1" stop-color="#b77bd4" offset="0.05"/>
+			<stop id="stop52" stop-opacity="1" stop-color="#9079da" offset="0.11"/>
+			<stop id="stop54" stop-opacity="1" stop-color="#6e77df" offset="0.18"/>
+			<stop id="stop56" stop-opacity="1" stop-color="#5175e3" offset="0.25"/>
+			<stop id="stop58" stop-opacity="1" stop-color="#3973e7" offset="0.33"/>
+			<stop id="stop60" stop-opacity="1" stop-color="#2772e9" offset="0.42"/>
+			<stop id="stop62" stop-opacity="1" stop-color="#1a71eb" offset="0.54"/>
+			<stop id="stop64" stop-opacity="1" stop-color="#1371ec" offset="0.68"/>
+			<stop id="stop66" stop-opacity="1" stop-color="#1171ed" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.000441,-34.000001)" id="g98">
+		<title id="title70">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group21250-1">
+			<title id="title72">Azure AI Studio.21250</title>
+			<g id="group21251-2">
+				<title id="title74">Sheet.21251</title>
+				<g transform="translate(33.0079,-19.685)" id="shape21252-3">
+					<title id="title76">Sheet.21252</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path78" class="st1" d="m 3.28,92.71 c 1.38,0 2.61,1.04 3.05,2.55 0.44,1.51 3.02,10.87 3.02,10.87 v 18.58 H 0 L 0.19,92.68 h 3.09 z"/>
+				</g>
+				<g transform="translate(36.315,-19.6535)" id="shape21253-7">
+					<title id="title81">Sheet.21253</title>
+					<path style="fill:url(#grad0-10);stroke:none;stroke-width:34;stroke-linecap:butt" id="path83" class="st2" d="m 13.7,107.2 a 1.16535,1.16535 -180 0 0 -1.16,-1.17 H 7.02 c -3.87,0 -7.02,3.15 -7.02,7.03 v 11.65 h 6.68 c 3.87,0 7.02,-3.15 7.02,-7.02 z"/>
+				</g>
+				<g transform="translate(6.48819,-5.03937)" id="shape21254-11">
+					<title id="title86">Sheet.21254</title>
+					<path style="fill:url(#grad0-14);stroke:none;stroke-width:34;stroke-linecap:butt" id="path88" class="st3" d="m 29.8,78.06 c -1.08,0 -1.93,0.85 -1.93,1.92 l -0.18,35.37 a 9.35433,9.35433 0 0 1 -9.36,9.36 H 1.35 c -0.81,0 -1.35,-0.79 -1.1,-1.54 L 13.86,84.33 a 9.36378,9.36378 0 0 1 8.82,-6.27 h 7.15 z"/>
+				</g>
+				<g id="shape21255-15">
+					<title id="title91">Sheet.21255</title>
+					<rect style="fill:none;stroke:none;stroke-width:34;stroke-linecap:butt" id="rect93" class="st4" height="56.692902" width="56.692902" y="68.015701" x="0"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

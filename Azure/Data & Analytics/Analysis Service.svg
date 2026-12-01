@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg55" version="1.1" class="st4" xml:space="preserve" viewBox="-3.814697266e-06 -7.088739395 56.69936752 56.69936752" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata59">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#773adc;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientTransform="rotate(90,0.5,0.5)" y2="0" x2="1" y1="0" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#32d4f5" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#198ab3" offset="1"/>
+		</linearGradient>
+	<linearGradient gradientUnits="userSpaceOnUse" y2="107.23673" x2="20.043883" y1="107.23673" x1="-0.003270592" gradientTransform="scale(1.1514735,0.86845247)" id="linearGradient4569" xlink:href="#grad0-6"/><linearGradient gradientUnits="userSpaceOnUse" y2="107.23673" x2="20.043883" y1="107.23673" x1="-0.003270592" gradientTransform="scale(1.1514735,0.86845247)" id="linearGradient4571" xlink:href="#grad0-6"/><linearGradient gradientUnits="userSpaceOnUse" y2="107.228" x2="20.045518" y1="107.228" x1="-3.0438286e-06" gradientTransform="scale(1.1513797,0.86852319)" id="linearGradient4573" xlink:href="#grad0-6"/></defs>
+	<g transform="translate(-33.996234,-34.0024)" id="g53">
+		<title id="title10">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group22374-1">
+			<title id="title12">Analysis Service.22374</title>
+			<g id="group22375-2">
+				<title id="title14">Icon-analytics-148</title>
+				<g transform="translate(0,-25.1119)" id="shape22376-3">
+					<title id="title16">Sheet.22376</title>
+					<path style="fill:url(#linearGradient4569);stroke:none;stroke-width:34;stroke-linecap:butt" id="path18" class="st1" d="m 0,109.62 a 0.933787,0.917948 -180 0 0 0.933766,0.91793 L 22.14,110.54 a 0.933787,0.917948 -180 0 0 0.933766,-0.91793 L 23.08,94.05 A 0.933787,0.917948 -180 0 0 22.146234,93.132073 L 0.93,93.13 a 0.933787,0.917948 -180 0 0 -0.933766,0.917927 z"/>
+				</g>
+				<g transform="translate(33.6156,-15.0802)" id="shape22377-7">
+					<title id="title21">Sheet.22377</title>
+					<path style="fill:url(#linearGradient4571);stroke:none;stroke-width:34;stroke-linecap:butt" id="path23" class="st1" d="m 0,109.62 a 0.933787,0.917948 -180 0 0 0.933766,0.91793 L 22.14,110.54 a 0.933787,0.917948 -180 0 0 0.933766,-0.91793 L 23.08,94.05 A 0.933787,0.917948 -180 0 0 22.146234,93.132073 L 0.93,93.13 a 0.933787,0.917948 -180 0 0 -0.933766,0.917927 z"/>
+				</g>
+				<g transform="translate(4.40204)" id="shape22378-10">
+					<title id="title26">Sheet.22378</title>
+					<path style="fill:url(#linearGradient4573);stroke:none;stroke-width:34;stroke-linecap:butt" id="path28" class="st1" d="m 0,109.16 a 1.40068,1.37692 -180 0 0 1.4,1.38 h 20.28 a 1.40068,1.37692 -180 0 0 1.4,-1.38 V 94.5 a 1.40068,1.37692 -180 0 0 -1.4,-1.37 H 1.4 A 1.40068,1.37692 -180 0 0 0,94.5 Z"/>
+				</g>
+				<g transform="translate(10.4715,-6.95002)" id="shape22379-13">
+					<title id="title31">Sheet.22379</title>
+					<path style="fill:#773adc;stroke:none;stroke-width:34;stroke-linecap:butt" id="path33" class="st2" d="M 31.71,95.95 32.48,93.85 3.94,83.52 3.17,85.59 Z m 1.77,-0.3 -1.06,-1.97 -26.92,13.94 1.04,1.96 z M 4.54,110.54 6.77,110.14 2.23,84.87 0,85.26 Z"/>
+				</g>
+				<g transform="rotate(-32.41,-10.471932,25.415653)" id="shape22380-15">
+					<title id="title36">Sheet.22380</title>
+					<ellipse style="fill:#ffffff;stroke:none;stroke-width:34;stroke-linecap:butt" id="ellipse38" class="st3" ry="3.54058" rx="3.60167" cy="106.995" cx="3.60167"/>
+				</g>
+				<g transform="rotate(-32.41,-44.525242,78.17373)" id="shape22381-17">
+					<title id="title41">Sheet.22381</title>
+					<ellipse style="fill:#ffffff;stroke:none;stroke-width:34;stroke-linecap:butt" id="ellipse43" class="st3" ry="3.54058" rx="3.60167" cy="106.995" cx="3.60167"/>
+				</g>
+				<g transform="rotate(-32.41,0.86002197,83.098899)" id="shape22382-19">
+					<title id="title46">Sheet.22382</title>
+					<ellipse style="fill:#ffffff;stroke:none;stroke-width:34;stroke-linecap:butt" id="ellipse48" class="st3" ry="3.54058" rx="3.60167" cy="106.995" cx="3.60167"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-9.536743164e-05 -2.838653684 56.70230937 56.70230937" xml:space="preserve" class="st5" version="1.1" id="svg102" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" preserveAspectRatio="xMidYMid meet"><metadata id="metadata106">image/svg+xml</metadata>
+	<style type="text/css" id="style2">
+	
+		.st1 {fill:#949494;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:url(#grad0-8);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#999999;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:#999999;fill-opacity:0.5;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient id="grad0-8" x1="-0.00019689253" y1="75.788926" x2="21.789987" y2="75.788926" gradientTransform="scale(0.81109825,1.2328963)" gradientUnits="userSpaceOnUse">
+			<stop offset="0" stop-color="#198ab3" stop-opacity="1" id="stop4"/>
+			<stop offset="0" stop-color="#198ab3" stop-opacity="1" id="stop6"/>
+			<stop offset="0.11" stop-color="#22a5cb" stop-opacity="1" id="stop8"/>
+			<stop offset="0.23" stop-color="#29bade" stop-opacity="1" id="stop10"/>
+			<stop offset="0.37" stop-color="#2ec9eb" stop-opacity="1" id="stop12"/>
+			<stop offset="0.53" stop-color="#31d1f3" stop-opacity="1" id="stop14"/>
+			<stop offset="0.78" stop-color="#32d4f5" stop-opacity="1" id="stop16"/>
+		</linearGradient>
+	</defs>
+	<g id="g100" transform="translate(-34.000106,-33.9993)">
+		<title id="title20">Page-1</title>
+		<g id="group16779-1" transform="translate(34.0052,-34.0157)">
+			<title id="title22">Event Grid Domain.16779</title>
+			<g id="group16780-2">
+				<title id="title24">Icon-iot-183</title>
+				<g id="shape16781-3" transform="translate(8.87077,-16.3451)">
+					<title id="title26">Sheet.16781</title>
+					<path d="M 36.02,107.38 H 13.21 l 6.43,-6.54 h 10.77 v -2.53 h -11.8 l -8.94,9.07 H 0 v 2.53 h 1.73 l 8.97,9.13 h 13.38 v -2.53 H 11.74 l -6.5,-6.6 h 30.78 z" class="st1" id="path28" style="fill:#949494;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="shape16782-5" transform="translate(30.1473,-14.5397)">
+					<title id="title31">Sheet.16782</title>
+					<path d="m 5.17,93.44 a 4.30199,4.34746 0 1 1 -4.3,4.31 4.26864,4.31375 0 0 1 4.3,-4.31 z m 3.9,13.48 a 4.30199,4.34746 -180 1 0 4.3,-4.31 4.30199,4.34746 -180 0 0 -4.3,4.24 z m -9.07,9 a 4.30199,4.34746 -180 1 0 4.3,-4.31 4.26864,4.31375 -180 0 0 -4.3,4.31 z" class="st2" id="path33" style="fill:url(#grad0-8);stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="group16783-9" transform="translate(0,-38.015)">
+					<title id="title36">Sheet.16783</title>
+					<g id="shape16784-10">
+						<title id="title38">Sheet.16784</title>
+						<path d="m 1.9,106.03 h 4.3 v 12.03 a 0.967114,0.977335 0 0 1 -0.967114,0.97733 L 0.97,119.04 A 0.967114,0.977335 0 0 1 0.002886,118.06267 L 0,107.95 a 1.90088,1.92097 0 0 1 1.9,-1.92 z" class="st3" id="path40" style="fill:#999999;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+					<g id="shape16785-12">
+						<title id="title43">Sheet.16785</title>
+						<path d="m 1.9,106.03 h 4.3 v 12.03 a 0.967114,0.977335 0 0 1 -0.967114,0.97733 L 0.97,119.04 A 0.967114,0.977335 0 0 1 0.002886,118.06267 L 0,107.95 a 1.90088,1.92097 0 0 1 1.9,-1.92 z" class="st4" id="path45" style="fill:#999999;fill-opacity:0.5;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+				</g>
+				<g id="group16786-14" transform="translate(50.49,-38.015)">
+					<title id="title49">Sheet.16786</title>
+					<g id="shape16787-15">
+						<title id="title51">Sheet.16787</title>
+						<path d="m 0,106.03 h 4.3 a 1.90088,1.92097 0 0 1 1.9,1.92 v 10.11 a 0.967114,0.977335 0 0 1 -0.967114,0.97733 L 0.93,119.04 a 0.967114,0.977335 0 0 1 -0.933766,-0.97733 z" class="st3" id="path53" style="fill:#999999;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+					<g id="shape16788-17">
+						<title id="title56">Sheet.16788</title>
+						<path d="m 0,106.03 h 4.3 a 1.90088,1.92097 0 0 1 1.9,1.92 v 10.11 a 0.967114,0.977335 0 0 1 -0.967114,0.97733 L 0.93,119.04 a 0.967114,0.977335 0 0 1 -0.933766,-0.97733 z" class="st4" id="path58" style="fill:#999999;fill-opacity:0.5;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+				</g>
+				<g id="shape16789-19" transform="translate(0,-44.89)">
+					<title id="title62">Sheet.16789</title>
+					<path d="m 56.69,114.83 v 4.21 H 0 v -4.21 a 1.90088,1.92097 0 0 1 1.9,-1.92 h 52.93 a 1.90088,1.92097 0 0 1 1.86,1.92 z" class="st1" id="path64" style="fill:#949494;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+				<g id="group16790-21">
+					<title id="title67">Sheet.16790</title>
+					<g id="shape16791-22">
+						<title id="title69">Sheet.16791</title>
+						<path d="m 0.97,105.93 h 4.3 a 0.967114,0.977335 0 0 1 0.967114,0.97734 L 6.24,119.04 H 1.9 A 1.90088,1.92097 0 0 1 0,117.12 v -10.11 a 0.967114,0.977335 0 0 1 0.967114,-1.07844 z" class="st3" id="path71" style="fill:#999999;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+					<g id="shape16792-24">
+						<title id="title74">Sheet.16792</title>
+						<path d="m 0.97,105.93 h 4.3 a 0.967114,0.977335 0 0 1 0.967114,0.97734 L 6.24,119.04 H 1.9 A 1.90088,1.92097 0 0 1 0,117.12 v -10.11 a 0.967114,0.977335 0 0 1 0.967114,-1.07844 z" class="st4" id="path76" style="fill:#999999;fill-opacity:0.5;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+				</g>
+				<g id="group16793-26" transform="translate(50.49,-0.101104)">
+					<title id="title80">Sheet.16793</title>
+					<g id="shape16794-27">
+						<title id="title82">Sheet.16794</title>
+						<path d="m 0.93,106.03 h 4.31 a 0.967114,0.977335 0 0 1 0.967114,0.97733 L 6.2,117.12 a 1.90088,1.92097 0 0 1 -1.9,1.92 H 0 v -11.93 a 0.967114,0.977335 0 0 1 0.933766,-1.07844 z" class="st3" id="path84" style="fill:#999999;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+					<g id="shape16795-29">
+						<title id="title87">Sheet.16795</title>
+						<path d="m 0.93,106.03 h 4.31 a 0.967114,0.977335 0 0 1 0.967114,0.97733 L 6.2,117.12 a 1.90088,1.92097 0 0 1 -1.9,1.92 H 0 v -11.93 a 0.967114,0.977335 0 0 1 0.933766,-1.07844 z" class="st4" id="path89" style="fill:#999999;fill-opacity:0.5;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+					</g>
+				</g>
+				<g id="shape16796-31">
+					<title id="title93">Sheet.16796</title>
+					<path d="m 0,117.12 v -4.21 h 56.69 v 4.21 a 1.90088,1.92097 0 0 1 -1.9,1.92 H 1.9 A 1.90088,1.92097 0 0 1 0,117.12 Z" class="st1" id="path95" style="fill:#949494;stroke:none;stroke-width:34;stroke-linecap:butt"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

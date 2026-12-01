@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg55" version="1.1" class="st6" xml:space="preserve" viewBox="-7.089849472 0 56.69909668 56.69909668" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata59">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#e8e8e8;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:#198ab3;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:#f2f2f2;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(0.93191419,1.0730602)" y2="70.5925" x2="45.626519" y1="70.5925" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#005ba1" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0060a9" offset="0.07"/>
+			<stop id="stop8" stop-opacity="1" stop-color="#0071c8" offset="0.36"/>
+			<stop id="stop10" stop-opacity="1" stop-color="#0078d4" offset="0.52"/>
+			<stop id="stop12" stop-opacity="1" stop-color="#0074cd" offset="0.64"/>
+			<stop id="stop14" stop-opacity="1" stop-color="#006abb" offset="0.82"/>
+			<stop id="stop16" stop-opacity="1" stop-color="#005ba1" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.000303,-33.9952)" id="g53">
+		<title id="title20">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group22214-1">
+			<title id="title22">Azure Database for MariaDB.22214</title>
+			<g id="group22215-2">
+				<title id="title24">Icon-databases-123</title>
+				<g id="shape22216-3">
+					<title id="title26">Sheet.22216</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path28" class="st1" d="M 21.26,83.49 C 9.52,83.49 0,80.15 0,75.75 v 41.22 c 0,4.24 9.35,7.67 20.96,7.74 h 0.3 c 11.74,0 21.26,-3.34 21.26,-7.74 V 75.75 c 0,4.3 -9.52,7.74 -21.26,7.74 z"/>
+				</g>
+				<g transform="translate(0,-41.2191)" id="shape22217-7">
+					<title id="title31">Sheet.22217</title>
+					<path style="fill:#e8e8e8;stroke:none;stroke-width:34;stroke-linecap:butt" id="path33" class="st2" d="m 42.52,116.97 c 0,4.3 -9.52,7.74 -21.26,7.74 C 9.52,124.71 0,121.37 0,116.97 c 0,-4.4 9.52,-7.74 21.26,-7.74 11.74,0 21.26,3.34 21.26,7.74 z"/>
+				</g>
+				<g transform="translate(4.94184,-44.654)" id="shape22218-9">
+					<title id="title36">Sheet.22218</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:34;stroke-linecap:butt" id="path38" class="st3" d="m 32.64,119.77 c 0,2.74 -7.33,4.94 -16.32,4.94 -8.99,0 -16.32,-2.2 -16.32,-4.94 0,-2.73 7.33,-4.9 16.32,-4.9 8.99,0 16.32,2.2 16.32,4.9 z"/>
+				</g>
+				<g transform="translate(8.358,-44.654)" id="shape22219-11">
+					<title id="title41">Sheet.22219</title>
+					<path style="fill:#198ab3;stroke:none;stroke-width:34;stroke-linecap:butt" id="path43" class="st4" d="m 12.9,121.01 a 38.3075,38.5178 -180 0 0 -12.9,1.9 37.8763,38.0843 -180 0 0 12.9,1.8 36.9808,37.1839 -180 0 0 12.9,-1.94 39.2694,39.4849 -180 0 0 -12.9,-1.76 z"/>
+				</g>
+				<g transform="translate(3.4825,-13.7063)" id="shape22220-13">
+					<title id="title46">Sheet.22220</title>
+					<path style="fill:#f2f2f2;stroke:none;stroke-width:34;stroke-linecap:butt" id="path48" class="st5" d="m 35.19,101.13 c -1.09,0 0.2,0.83 -3.68,1 -3.88,0.17 -5.24,4.17 -7.76,7.54 a 16.3512,16.4409 0 0 1 -9.95,4.7 12.1722,12.239 -180 0 0 -6.24,4.64 3.05133,3.06809 0 0 1 -2.35,1.73 c -0.9,0 -2.86,0.27 -2.86,0.27 A 11.144,11.2052 -180 0 0 0,121.81 c 0.27,1.1 2.45,0.63 2.45,0.63 a 17.4125,17.5081 0 0 1 -1.72,1.57 9.28667,9.33766 -180 0 0 3.32,0.17 c 1.42,0 2.52,-1.37 5.14,-2.81 2.62,-1.43 8.65,0 9.62,0 0.96,0 2.38,-2.53 2.72,-3.33 0.26,1.8 -2.72,6.67 -2.72,6.67 a 6.99817,7.03659 -180 0 0 5.5,-3.34 c 0.27,-0.33 1.1,-2.06 1.2,-1.9 0.09,0.17 0.53,0.64 0.69,0.57 a 6.23534,6.26957 -180 0 0 0.83,-0.9 25.1403,25.2784 -180 0 0 3.78,-8.27 c 0.23,-0.8 0.23,-3.7 2.22,-4.9 1.99,-1.2 2.26,-2.3 2.26,-2.4 v -0.17 a 5.40617,5.43585 0 0 1 -1.29,-1.17 0.364833,0.366836 0 0 1 0,-0.36684 2.55383,2.56786 -180 0 0 1.59,1.26684 c 0,0 0.69,-2 -0.4,-2 z m -4.15,3.54 h -0.19 a 1.194,1.20056 0 0 1 -1,-0.27 1.592,1.60074 0 0 1 1.72,-1 0.995,1.00046 0 0 1 -0.530667,1.26725 z m 1.86,0 a 9.31984,9.37101 0 0 1 1.1,-1.94 10.348,10.4048 -180 0 0 -1.16,2.07 z m 1.2,-1.7 a 6.00317,6.03613 -180 0 0 -0.27,1.7 5.60517,5.63594 0 0 1 0,-1.27 4.64334,4.66883 -180 0 0 -0.53,1.3 4.44434,4.46874 0 0 1 0.73,-1.6 z m -5.68,15.5 c 0,0 -1.62,1.54 -1.69,2.07 -0.06,0.53 1.79,1.37 2.95,1.07 a 25.1403,25.2784 0 0 1 -1.26,-3.14 z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

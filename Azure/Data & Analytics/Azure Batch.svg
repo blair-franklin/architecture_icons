@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg136" version="1.1" class="st9" xml:space="preserve" viewBox="-8.773803711e-05 -0.1604261398 56.69210052 56.69210052" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata142">image/svg+xml</metadata><defs id="defs140"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#177acd;stroke:none;stroke-linecap:butt;stroke-width:0.100536}
+		.st2 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.0943546}
+		.st3 {fill:#a7a8a9;stroke:none;stroke-linecap:butt;stroke-width:0.0847624}
+		.st4 {fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-linecap:butt;stroke-width:0.0955156}
+		.st5 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.109072}
+		.st6 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.0772262}
+		.st7 {fill:#509ccc;stroke:none;stroke-linecap:butt;stroke-width:0.100536}
+		.st8 {fill:#59afd5;stroke:none;stroke-linecap:butt;stroke-width:0.100536}
+		.st9 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-5.6693772,-5.6659)" id="g134">
+		<title id="title4">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group22312-1">
+			<title id="title6">Azure Batch.22312</title>
+			<g transform="translate(0,-22.4809)" id="shape22313-2">
+				<title id="title8">path7</title>
+				<path style="fill:#177acd;stroke:none;stroke-width:0.100536;stroke-linecap:butt" id="path10" class="st1" d="M 32.25,68.7 H 0 v 25.99 c 0,0.41 0.16,0.81 0.44,1.12 l -0.01,0.01 c 0.04,0.04 0.09,0.09 0.14,0.11 0.29,0.28 0.68,0.45 1.13,0.45 h 33.52 c 0.85,0 1.7,-0.7 1.7,-1.7 V 68.7 Z"/>
+			</g>
+			<g transform="translate(16.173,-28.0231)" id="shape22314-4">
+				<title id="title13">path9</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0943546;stroke-linecap:butt" id="path15" class="st2" d="m 0,84.02 h 14.84 v 2.9 H 0 Z m 0,9.46 h 14.84 v 2.9 H 0 Z"/>
+			</g>
+			<g transform="translate(0,-50.1584)" id="shape22315-6">
+				<title id="title18">path17</title>
+				<path style="fill:#a7a8a9;stroke:none;stroke-width:0.0847624;stroke-linecap:butt" id="path20" class="st3" d="m 4.68,96.38 h 32.23 v -5.33 c 0,-0.6 -0.7,-1.21 -1.7,-1.21 H 1.7 c -0.85,0 -1.7,0.5 -1.7,1.21 v 5.33 z"/>
+			</g>
+			<g transform="translate(0.0246706,-21.7456)" id="shape22316-8">
+				<title id="title23">path23</title>
+				<path style="fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-width:0.0955156;stroke-linecap:butt" id="path25" class="st4" d="M 28.15,67.97 H 0 v 26.87 c 0,0.43 0.15,0.88 0.42,1.21 0.26,0.33 31.8,-28.08 31.8,-28.08 z"/>
+			</g>
+			<g transform="translate(5.80265,-26.0482)" id="shape22317-10">
+				<title id="title28">path9-0</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.109072;stroke-linecap:butt" id="path30" class="st5" d="M 0,94.14 10.13,86.17 11.9,88.24 1.77,96.38 Z"/>
+			</g>
+			<g transform="translate(2.33932,-26.0482)" id="shape22318-12">
+				<title id="title33">path9-0-9</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0772262;stroke-linecap:butt" id="path35" class="st6" d="M 5.24,96.38 0,90.81 2.33,88.78 7.64,94.5 Z"/>
+			</g>
+			<g transform="translate(6.2869,-36.6612)" id="shape22319-14">
+				<title id="title38">path9-0-5</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.109072;stroke-linecap:butt" id="path40" class="st5" d="M 0,94.14 10.13,86.17 11.9,88.24 1.77,96.38 Z"/>
+			</g>
+			<g transform="translate(2.82357,-36.6612)" id="shape22320-16">
+				<title id="title43">path9-0-9-8</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0772262;stroke-linecap:butt" id="path45" class="st6" d="M 5.24,96.38 0,90.81 2.33,88.78 7.64,94.5 Z"/>
+			</g>
+			<g transform="translate(9.88607,-11.6081)" id="shape22321-18">
+				<title id="title48">path7-1</title>
+				<path style="fill:#509ccc;stroke:none;stroke-width:0.100536;stroke-linecap:butt" id="path50" class="st7" d="M 32.25,68.7 H 0 v 25.99 c 0,0.41 0.16,0.81 0.44,1.12 l -0.01,0.01 c 0.04,0.04 0.09,0.09 0.14,0.11 0.29,0.28 0.68,0.45 1.13,0.45 h 33.52 c 0.85,0 1.7,-0.7 1.7,-1.7 V 68.7 Z"/>
+			</g>
+			<g transform="translate(26.059,-17.1503)" id="shape22322-20">
+				<title id="title53">path9-3</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0943546;stroke-linecap:butt" id="path55" class="st2" d="m 0,84.02 h 14.84 v 2.9 H 0 Z m 0,9.46 h 14.84 v 2.9 H 0 Z"/>
+			</g>
+			<g transform="translate(9.88607,-39.2855)" id="shape22323-22">
+				<title id="title58">path17-6</title>
+				<path style="fill:#a7a8a9;stroke:none;stroke-width:0.0847624;stroke-linecap:butt" id="path60" class="st3" d="m 4.68,96.38 h 32.23 v -5.33 c 0,-0.6 -0.7,-1.21 -1.7,-1.21 H 1.7 c -0.85,0 -1.7,0.5 -1.7,1.21 v 5.33 z"/>
+			</g>
+			<g transform="translate(9.91074,-10.8728)" id="shape22324-24">
+				<title id="title63">path23-4</title>
+				<path style="fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-width:0.0955156;stroke-linecap:butt" id="path65" class="st4" d="M 28.15,67.97 H 0 v 26.87 c 0,0.43 0.15,0.88 0.42,1.21 0.26,0.33 31.8,-28.08 31.8,-28.08 z"/>
+			</g>
+			<g transform="translate(15.6887,-15.1754)" id="shape22325-26">
+				<title id="title68">path9-0-2</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.109072;stroke-linecap:butt" id="path70" class="st5" d="M 0,94.14 10.13,86.17 11.9,88.24 1.77,96.38 Z"/>
+			</g>
+			<g transform="translate(12.2254,-15.1754)" id="shape22326-28">
+				<title id="title73">path9-0-9-5</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0772262;stroke-linecap:butt" id="path75" class="st6" d="M 5.24,96.38 0,90.81 2.33,88.78 7.64,94.5 Z"/>
+			</g>
+			<g transform="translate(16.173,-25.7884)" id="shape22327-30">
+				<title id="title78">path9-0-5-1</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.109072;stroke-linecap:butt" id="path80" class="st5" d="M 0,94.14 10.13,86.17 11.9,88.24 1.77,96.38 Z"/>
+			</g>
+			<g transform="translate(12.7096,-25.7884)" id="shape22328-32">
+				<title id="title83">path9-0-9-8-4</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0772262;stroke-linecap:butt" id="path85" class="st6" d="M 5.24,96.38 0,90.81 2.33,88.78 7.64,94.5 Z"/>
+			</g>
+			<g transform="translate(26.059,-17.1503)" id="shape22329-34">
+				<title id="title88">path9-6</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0943546;stroke-linecap:butt" id="path90" class="st2" d="m 0,84.02 h 14.84 v 2.9 H 0 Z m 0,9.46 h 14.84 v 2.9 H 0 Z"/>
+			</g>
+			<g transform="translate(19.7721,-0.73524)" id="shape22330-36">
+				<title id="title93">path7-1-9</title>
+				<path style="fill:#59afd5;stroke:none;stroke-width:0.100536;stroke-linecap:butt" id="path95" class="st8" d="M 32.25,68.7 H 0 v 25.99 c 0,0.41 0.16,0.81 0.44,1.12 l -0.01,0.01 c 0.04,0.04 0.09,0.09 0.14,0.11 0.29,0.28 0.68,0.45 1.13,0.45 h 33.52 c 0.85,0 1.7,-0.7 1.7,-1.7 V 68.7 Z"/>
+			</g>
+			<g transform="translate(35.9451,-6.27752)" id="shape22331-38">
+				<title id="title98">path9-3-0</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0943546;stroke-linecap:butt" id="path100" class="st2" d="m 0,84.02 h 14.84 v 2.9 H 0 Z m 0,9.46 h 14.84 v 2.9 H 0 Z"/>
+			</g>
+			<g transform="translate(19.7721,-28.4127)" id="shape22332-40">
+				<title id="title103">path17-6-4</title>
+				<path style="fill:#a7a8a9;stroke:none;stroke-width:0.0847624;stroke-linecap:butt" id="path105" class="st3" d="m 4.68,96.38 h 32.23 v -5.33 c 0,-0.6 -0.7,-1.21 -1.7,-1.21 H 1.7 c -0.85,0 -1.7,0.5 -1.7,1.21 v 5.33 z"/>
+			</g>
+			<g transform="translate(19.7968)" id="shape22333-42">
+				<title id="title108">path23-4-1</title>
+				<path style="fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-width:0.0955156;stroke-linecap:butt" id="path110" class="st4" d="M 28.15,67.97 H 0 v 26.87 c 0,0.43 0.15,0.88 0.42,1.21 0.26,0.33 31.8,-28.08 31.8,-28.08 z"/>
+			</g>
+			<g transform="translate(25.5748,-4.3026)" id="shape22334-44">
+				<title id="title113">path9-0-2-5</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.109072;stroke-linecap:butt" id="path115" class="st5" d="M 0,94.14 10.13,86.17 11.9,88.24 1.77,96.38 Z"/>
+			</g>
+			<g transform="translate(22.1115,-4.3026)" id="shape22335-46">
+				<title id="title118">path9-0-9-5-3</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0772262;stroke-linecap:butt" id="path120" class="st6" d="M 5.24,96.38 0,90.81 2.33,88.78 7.64,94.5 Z"/>
+			</g>
+			<g transform="translate(26.059,-14.9156)" id="shape22336-48">
+				<title id="title123">path9-0-5-1-4</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.109072;stroke-linecap:butt" id="path125" class="st5" d="M 0,94.14 10.13,86.17 11.9,88.24 1.77,96.38 Z"/>
+			</g>
+			<g transform="translate(22.5957,-14.9156)" id="shape22337-50">
+				<title id="title128">path9-0-9-8-4-1</title>
+				<path style="fill:#ffffff;stroke:none;stroke-width:0.0772262;stroke-linecap:butt" id="path130" class="st6" d="M 5.24,96.38 0,90.81 2.33,88.78 7.64,94.5 Z"/>
+			</g>
+		</g>
+	</g>
+</svg>

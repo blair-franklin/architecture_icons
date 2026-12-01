@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg31" version="1.1" class="st3" xml:space="preserve" viewBox="-1.311513901 -2.861022949e-06 56.48283005 56.48283005" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata37">image/svg+xml</metadata><defs id="defs35"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st2 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st3 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-5.3859292,-5.6668)" id="g29">
+		<title id="title4">Page-1</title>
+		<g transform="translate(5.38583,-34.0157)" id="group20901-1">
+			<title id="title6">Cognitive Services QnA Bot.20901</title>
+			<g transform="translate(0,-2.7075)" id="shape20902-2">
+				<title id="title8">Sheet.20902</title>
+				<path style="fill:#0078d4;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path10" class="st1" d="m 26.93,96.38 c 14.87,0 26.93,-12.09 26.93,-26.99 0,-14.91 -12.06,-27 -26.93,-27 C 12.06,42.39 0,54.48 0,69.39 0,84.29 12.06,96.38 26.93,96.38 Z"/>
+			</g>
+			<g transform="translate(4.5346)" id="shape20903-4">
+				<title id="title13">Sheet.20903</title>
+				<path style="fill:#0078d4;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path15" class="st1" d="M 11.66,77.26 4.1,85.67 0.27,95.04 C 0,95.71 0.67,96.38 1.34,96.1 l 14.01,-5.83 5.18,-8.13 z"/>
+			</g>
+			<g transform="translate(14.6506,-17.3871)" id="shape20904-6">
+				<title id="title18">Sheet.20904</title>
+				<path style="fill:#50e6ff;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path20" class="st2" d="m 0,96.38 c 0,-6.81 5.49,-12.31 12.28,-12.31 6.79,0 12.28,5.5 12.28,12.31 z"/>
+			</g>
+			<g transform="translate(19.9626,-31.6427)" id="shape20905-8">
+				<title id="title23">Sheet.20905</title>
+				<path style="fill:#50e6ff;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path25" class="st2" d="m 13.93,89.4 c 0,3.85 -3.12,6.98 -6.96,6.98 C 3.12,96.38 0,93.25 0,89.4 c 0,-3.86 3.12,-6.99 6.97,-6.99 3.84,0 6.96,3.13 6.96,6.99 z"/>
+			</g>
+		</g>
+	</g>
+</svg>

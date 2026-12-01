@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Cloud Router" preserveAspectRatio="xMidYMid meet">
+<title>Cloud Router — custom architecture symbol, not official Google artwork</title>
+<rect x="2" y="2" width="44" height="44" rx="10" fill="#ffffff" stroke="#4285F4" stroke-opacity=".32" stroke-width="1"/>
+<g fill="none" stroke="#4285F4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="23" width="28" height="13" rx="3"/><path d="M15 23V12m18 11V12M11 11h8m10 0h8M17 30h1m6 0h1"/></g>
+</svg>

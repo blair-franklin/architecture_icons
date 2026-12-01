@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg64" version="1.1" class="st5" xml:space="preserve" viewBox="-1.421141624 -3.814697266e-06 56.69782639 56.69782639" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata70">image/svg+xml</metadata><defs id="defs68"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#3999c6;stroke:none;stroke-linecap:butt;stroke-width:12.24}
+		.st2 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:12.24}
+		.st3 {fill:#59b4d9;fill-opacity:0.4;stroke:none;stroke-linecap:butt;stroke-width:12.24}
+		.st4 {fill:#804998;stroke:none;stroke-linecap:butt;stroke-width:12.24}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-12.240131,-12.2351)" id="g62">
+		<title id="title4">Page-1</title>
+		<g transform="translate(12.24,-34.0157)" id="group20718-1">
+			<title id="title6">Spatial Anchors Account.20718</title>
+			<g id="group20719-2">
+				<title id="title8">Sheet.20719</title>
+				<g transform="translate(1.34778,-2.49654)" id="shape20720-3">
+					<title id="title10">Sheet.20720</title>
+					<path style="fill:#3999c6;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="path12" class="st1" d="m 0,85.07 23.39,-16.74 23.4,16.74 -23.4,17.88 z"/>
+				</g>
+				<g transform="translate(7.07445,-6.7838)" id="shape20721-5">
+					<title id="title15">Sheet.20721</title>
+					<path style="fill:#ffffff;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="path17" class="st2" d="M 0,89.44 17.67,76.8 35.33,89.44 17.67,102.95 Z"/>
+				</g>
+				<g transform="translate(7.07445,-6.7838)" id="shape20722-7">
+					<title id="title20">Sheet.20722</title>
+					<path style="fill:#59b4d9;fill-opacity:0.4;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="path22" class="st3" d="M 0,89.44 17.67,76.8 35.33,89.44 17.67,102.95 Z"/>
+				</g>
+				<g transform="translate(36.1518,-12.5225)" id="shape20723-9">
+					<title id="title25">Sheet.20723</title>
+					<ellipse style="fill:#ffffff;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="ellipse27" class="st2" ry="7.8550401" rx="7.7952299" cy="95.093597" cx="7.7952299"/>
+				</g>
+				<g transform="translate(36.1518,-12.5225)" id="shape20724-11">
+					<title id="title30">Sheet.20724</title>
+					<path style="fill:#3999c6;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="path32" class="st1" d="m 7.8,90.65 c 2.42,0 4.4,2 4.4,4.44 0,2.45 -1.98,4.44 -4.4,4.44 -2.43,0 -4.41,-1.99 -4.41,-4.44 0,-2.44 1.98,-4.44 4.41,-4.44 z m 0,-3.41 a 7.79523,7.85504 -180 1 0 0,15.71 7.79523,7.85504 -180 0 0 0,-15.71 z"/>
+				</g>
+				<g transform="translate(34.0358,-19.2392)" id="shape20725-13">
+					<title id="title35">Sheet.20725</title>
+					<path style="fill:#804998;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="path37" class="st4" d="M 19.82,76.25 C 19.82,70.38 15.38,65.49 9.91,65.49 4.44,65.49 0,70.18 0,76.25 c 0,6.08 9.91,22.71 9.91,26.7 0,-3.99 9.91,-20.82 9.91,-26.7 z"/>
+				</g>
+				<g transform="translate(39.541,-42.1212)" id="shape20726-15">
+					<title id="title40">Sheet.20726</title>
+					<ellipse style="fill:#ffffff;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="ellipse42" class="st2" ry="4.4398098" rx="4.4060001" cy="98.508904" cx="4.4060001"/>
+				</g>
+				<g transform="translate(19.2056,-28.4603)" id="shape20727-17">
+					<title id="title45">Sheet.20727</title>
+					<ellipse style="fill:#804998;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="ellipse47" class="st4" ry="5.5782199" rx="5.5357399" cy="97.370399" cx="5.5357399"/>
+				</g>
+				<g transform="translate(0,-14.7994)" id="shape20728-19">
+					<title id="title50">Sheet.20728</title>
+					<ellipse style="fill:#804998;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="ellipse52" class="st4" ry="5.5782199" rx="5.5357399" cy="97.370399" cx="5.5357399"/>
+				</g>
+				<g transform="translate(19.2056)" id="shape20729-21">
+					<title id="title55">Sheet.20729</title>
+					<ellipse style="fill:#804998;stroke:none;stroke-width:12.23999977;stroke-linecap:butt" id="ellipse57" class="st4" ry="5.5782199" rx="5.5357399" cy="97.370399" cx="5.5357399"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

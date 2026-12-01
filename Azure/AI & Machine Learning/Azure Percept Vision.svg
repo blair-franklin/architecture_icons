@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg55" version="1.1" class="st7" xml:space="preserve" viewBox="-8.773803711e-05 -3.337860107e-06 56.69689941 56.69689941" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata59">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#0078d4;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st2 {fill:#50e6ff;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st3 {fill:url(#grad0-12);stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st4 {fill:#5ea0ef;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st5 {fill:#005ba1;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st6 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:0.75}
+		.st7 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" y2="52.831499" x2="43.546398" y1="52.831499" x1="0" id="grad0-12">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-5.6693772,-5.6674)" id="g53">
+		<title id="title10">Page-1</title>
+		<g transform="translate(5.66929,-34.0157)" id="group21213-1">
+			<title id="title12">Azure Percept Vision.21213</title>
+			<g id="group21214-2">
+				<title id="title14">aecfdb5d-21ee-4a1d-bdd3-f59c1b4</title>
+				<g transform="translate(3.07717,-3.14961)" id="shape21215-3">
+					<title id="title16">Sheet.21215</title>
+					<circle style="fill:#0078d4;stroke:none;stroke-width:0.75;stroke-linecap:butt" r="25.196899" id="ellipse18" class="st1" cy="71.181099" cx="25.196899"/>
+				</g>
+				<g transform="translate(25.1969)" id="shape21216-5">
+					<title id="title21">Sheet.21216</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path23" class="st2" d="m 3.15,96.38 a 3.15,3.15 0 1 1 0,-6.3 22.0724,22.0724 -180 0 0 22.05,-22.05 3.15,3.15 0 0 1 6.3,0 28.378,28.378 0 0 1 -28.35,28.35 z"/>
+				</g>
+				<g transform="translate(0,-25.1969)" id="shape21217-7">
+					<title id="title26">Sheet.21217</title>
+					<path style="fill:#50e6ff;stroke:none;stroke-width:0.75;stroke-linecap:butt" id="path28" class="st2" d="M 3.15,96.38 A 3.14961,3.14961 0 0 1 0,93.23 28.378,28.378 0 0 1 28.35,64.88 a 3.15,3.15 0 1 1 0,6.3 A 22.0724,22.0724 -180 0 0 6.3,93.23 3.14961,3.14961 0 0 1 3.15,96.38 Z"/>
+				</g>
+				<g transform="translate(6.50079,-6.09134)" id="shape21218-9">
+					<title id="title31">Sheet.21218</title>
+					<circle style="fill:url(#grad0-12);stroke:none;stroke-width:0.75;stroke-linecap:butt" r="21.773199" id="ellipse33" class="st3" cy="74.604698" cx="21.773199"/>
+				</g>
+				<g transform="translate(10.4976,-10.4504)" id="shape21219-13">
+					<title id="title36">Sheet.21219</title>
+					<circle style="fill:#5ea0ef;stroke:none;stroke-width:0.75;stroke-linecap:butt" r="17.7764" id="ellipse38" class="st4" cy="78.601601" cx="17.7764"/>
+				</g>
+				<g transform="translate(18.5575,-18.4378)" id="shape21220-15">
+					<title id="title41">Sheet.21220</title>
+					<circle style="fill:#005ba1;stroke:none;stroke-width:0.75;stroke-linecap:butt" r="9.7889795" id="ellipse43" class="st5" cy="86.588997" cx="9.7889795"/>
+				</g>
+				<g transform="translate(29.1307,-22.778)" id="shape21221-17">
+					<title id="title46">Sheet.21221</title>
+					<circle style="fill:#ffffff;stroke:none;stroke-width:0.75;stroke-linecap:butt" r="2.5669301" id="ellipse48" class="st6" cy="93.810997" cx="2.5669301"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

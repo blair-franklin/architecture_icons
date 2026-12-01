@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg40" version="1.1" class="st5" xml:space="preserve" viewBox="-0.0004425048828 0 56.69290161 56.69290161" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata44">image/svg+xml</metadata>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:url(#grad0-6);stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st2 {fill:#f2f2f2;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st3 {fill:#83b9f9;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st4 {fill:none;stroke:none;stroke-linecap:butt;stroke-width:34}
+		.st5 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<defs id="Patterns_And_Gradients">
+		<linearGradient gradientUnits="userSpaceOnUse" gradientTransform="scale(1.1723302,0.85300199)" y2="97.838826" x2="48.356683" y1="97.838826" x1="0" id="grad0-6">
+			<stop id="stop4" stop-opacity="1" stop-color="#5ea0ef" offset="0.18"/>
+			<stop id="stop6" stop-opacity="1" stop-color="#0078d4" offset="1"/>
+		</linearGradient>
+	</defs>
+	<g transform="translate(-34.000441,-34.000001)" id="g38">
+		<title id="title10">Page-1</title>
+		<g transform="translate(34,-34.0157)" id="group20730-1">
+			<title id="title12">Search Service.20730</title>
+			<g id="group20731-2">
+				<title id="title14">Azure-Search</title>
+				<g transform="translate(0,-8.13293)" id="shape20732-3">
+					<title id="title16">Sheet.20732</title>
+					<path style="fill:url(#grad0-6);stroke:none;stroke-width:34;stroke-linecap:butt" id="path18" class="st1" d="M 56.69,111.8 A 12.9764,12.9764 -180 0 0 45.64,99.2 16.2205,16.2205 -180 0 0 29.1,83.46 16.5354,16.5354 -180 0 0 13.35,94.45 15.3071,15.3071 -180 0 0 0,109.5 15.748,15.748 -180 0 0 15.97,124.68 h 27.24 a 2.45669,2.45669 -180 0 0 0.7,0 13.0079,13.0079 -180 0 0 12.78,-12.88 z"/>
+				</g>
+				<g transform="translate(14.1015,-14.3937)" id="shape20733-7">
+					<title id="title21">Sheet.20733</title>
+					<path style="fill:#f2f2f2;stroke:none;stroke-width:34;stroke-linecap:butt" id="path23" class="st2" d="m 24.73,103.17 a 9.66929,9.66929 -180 0 0 -17.67,2.67 9.95276,9.95276 -180 0 0 1.04,7.15 l -7.37,7.47 a 2.48819,2.48819 -180 0 0 0,3.52 2.45669,2.45669 -180 0 0 1.77,0.73 2.3937,2.3937 -180 0 0 1.76,-0.73 l 7.34,-7.43 a 9.88976,9.88976 -180 0 0 2.55,1.04 9.70079,9.70079 -180 0 0 10.58,-14.42 z m -1.7,6.61 a 6.80315,6.80315 0 0 1 -6.58,5.2 5.6378,5.6378 0 0 1 -1.61,-0.22 5.88976,5.88976 0 0 1 -2.2,-1.01 6.70866,6.70866 0 0 1 -1.77,-1.77 6.83465,6.83465 0 0 1 -0.97,-5.44 6.74016,6.74016 0 0 1 6.55,-5.23 7.27559,7.27559 0 0 1 1.64,0.19 6.86614,6.86614 0 0 1 4.15,3.15 6.70866,6.70866 0 0 1 0.79,5.13 z"/>
+				</g>
+				<g transform="translate(23.748,-24.126)" id="shape20734-9">
+					<title id="title26">Sheet.20734</title>
+					<ellipse style="fill:#83b9f9;stroke:none;stroke-width:34;stroke-linecap:butt" id="ellipse28" class="st3" ry="6.8031502" rx="6.7716498" cy="117.906" cx="6.7716498"/>
+				</g>
+				<g id="shape20735-11">
+					<title id="title31">Sheet.20735</title>
+					<rect style="fill:none;stroke:none;stroke-width:34;stroke-linecap:butt" id="rect33" class="st4" height="56.692902" width="56.692902" y="68.015701" x="0"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>

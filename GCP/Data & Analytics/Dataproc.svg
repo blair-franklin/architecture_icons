@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Dataproc" preserveAspectRatio="xMidYMid meet">
+<title>Dataproc — custom architecture symbol, not official Google artwork</title>
+<rect x="2" y="2" width="44" height="44" rx="10" fill="#ffffff" stroke="#34A853" stroke-opacity=".32" stroke-width="1"/>
+<g fill="none" stroke="#34A853" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="8"/><circle cx="24" cy="24" r="3"/><path d="M24 10v6m0 16v6m-14-14h6m16 0h6m-24-10 5 5m10 10 5 5m0-20-5 5m-10 10-5 5"/></g>
+</svg>

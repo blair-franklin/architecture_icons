@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" style="font-size:12px;overflow:visible;color-interpolation-filters:sRGB;fill:none;fill-rule:evenodd;stroke-linecap:square;stroke-miterlimit:3" id="svg44" version="1.1" class="st7" xml:space="preserve" viewBox="-0.0002994537354 -3.814697266e-06 56.6934967 56.6934967" height="48" width="48" preserveAspectRatio="xMidYMid meet"><metadata id="metadata50">image/svg+xml</metadata><defs id="defs48"/>
+	<style id="style2" type="text/css">
+	
+		.st1 {fill:#a0a1a2;stroke:none;stroke-linecap:butt;stroke-width:40.8}
+		.st2 {fill:#7a7a7a;stroke:none;stroke-linecap:butt;stroke-width:40.8}
+		.st3 {fill:#3999c6;stroke:none;stroke-linecap:butt;stroke-width:40.8}
+		.st4 {fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-linecap:butt;stroke-width:40.8}
+		.st5 {fill:#0072c6;stroke:none;stroke-linecap:butt;stroke-width:40.8}
+		.st6 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:40.8}
+		.st7 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	
+	</style>
+
+	<g transform="translate(-40.8,-40.799702)" id="g42">
+		<title id="title4">Page-1</title>
+		<g transform="translate(40.8,-40.8)" id="group22360-1">
+			<title id="title6">Apache Spark Package.22360</title>
+			<g id="group22361-2">
+				<title id="title8">Sheet.22361</title>
+				<g transform="translate(3.77953,-15.1181)" id="shape22362-3">
+					<title id="title10">Sheet.22362</title>
+					<rect style="fill:#a0a1a2;stroke:none;stroke-width:40.79999924;stroke-linecap:butt" id="rect12" class="st1" height="30.2362" width="37.7953" y="108.057" x="0"/>
+				</g>
+				<g transform="translate(0,-45.3543)" id="shape22363-5">
+					<title id="title15">Sheet.22363</title>
+					<rect style="fill:#7a7a7a;stroke:none;stroke-width:40.79999924;stroke-linecap:butt" id="rect17" class="st2" height="11.3386" width="45.354301" y="126.954" x="0"/>
+				</g>
+				<g transform="translate(15.1181)" id="shape22364-7">
+					<title id="title20">Sheet.22364</title>
+					<rect style="fill:#3999c6;stroke:none;stroke-width:40.79999924;stroke-linecap:butt" id="rect22" class="st3" height="30.2362" width="37.7953" y="108.057" x="0"/>
+				</g>
+				<g transform="translate(15.1181)" id="shape22365-9">
+					<title id="title25">Sheet.22365</title>
+					<path style="fill:#ffffff;fill-opacity:0.2;stroke:none;stroke-width:40.79999924;stroke-linecap:butt" id="path27" class="st4" d="M 0,108.06 H 37.8 L 0,138.29 Z"/>
+				</g>
+				<g transform="translate(11.3386,-30.2362)" id="shape22366-11">
+					<title id="title30">Sheet.22366</title>
+					<rect style="fill:#0072c6;stroke:none;stroke-width:40.79999924;stroke-linecap:butt" id="rect32" class="st5" height="11.3386" width="45.354301" y="126.954" x="0"/>
+				</g>
+				<g transform="translate(22.6772,-7.55906)" id="shape22367-13">
+					<title id="title35">Sheet.22367</title>
+					<path style="fill:#ffffff;stroke:none;stroke-width:40.79999924;stroke-linecap:butt" id="path37" class="st6" d="m 0,134.51 h 11.34 v 3.78 H 0 Z m 0,-7.56 h 15.12 v 3.78 H 0 Z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</svg>
